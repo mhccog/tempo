@@ -1,5 +1,5 @@
 /* Tempo service worker. BUMP THE CACHE NAME ON EVERY DEPLOY (e.g. tempo-v1 -> tempo-v2). */
-const CACHE = "tempo-v1";
+const CACHE = "tempo-v2";
 const ASSETS = [
   "./",
   "./app.js",

@@ -1,6 +1,6 @@
 # Tempo · Social media: what people say about speed reading
 
-*Draft 16 Dec 2026. Covers X (via the X connector's full-archive search), Reddit (via search snippets, because Reddit blocks direct fetches), and Instagram, TikTok and YouTube (via search and public pages).*
+*Draft 16 Dec 2026. Covers X (via X full-archive search), Reddit (via search snippets, because Reddit blocks direct fetches), and Instagram, TikTok and YouTube (via search and public pages).*
 
 **How to read this:** social posts are **Low**-rated evidence. They're useful for what people try, believe and experience, not for hard numbers. Self-reported wpm gains are 🧪 *estimates*. Many don't say how comprehension was checked.
 

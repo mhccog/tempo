@@ -1,7 +1,7 @@
 # Tempo
 
 **A speed-reading and faster-learning bot: it researches what the speed-reading videos promise, checks it against the science, and turns what works into practice.**
-Built for Cyrus · 16 Dec 2026 · Tempo (agent id `bba5d50f-556e-4dcd-9f1d-7e91449fd1c3`).
+Built for Cyrus · 16 Dec 2026.
 
 ## Why Tempo exists
 Cyrus saved an Instagram reel from **capiomind × pace.reading**: [instagram.com/p/DcmUG0vNBEK](https://www.instagram.com/p/DcmUG0vNBEK/).
@@ -38,16 +38,14 @@ He asked for a bot that works on what that video tries to do, researches more in
 | [`plan.md`](plan.md) | 30-day plan, about 10–15 minutes a day. |
 | [`social.md`](social.md) | What people say on X, Reddit, Instagram, TikTok and YouTube, with links. |
 | [`repos.md`](repos.md) | Open-source GitHub repos: RSVP readers, reading tests, Anki and spaced repetition, memory tools, eye-tracking research code. |
-| `reviews/capiomind-pace.md`, `research/speed-reading-evidence.md`, `drills/baseline-test.md`, `progress/log.md` | Written by a **parallel Tempo run** on 16 Dec, not by this build. They overlap with `evidence.md` and `drills.md`. The baseline test comes with a 422-word passage and questions, and the log is ready to fill in. Nothing there was changed. |
-| `_runs/` | Raw research: `fr` deep-research reports, GPT Researcher report, fetched papers and pages, X search results, and link-check output. |
+| `reviews/capiomind-pace.md`, `research/speed-reading-evidence.md`, `drills/baseline-test.md`, `progress/log.md` | Written separately on 16 Dec. They overlap with `evidence.md` and `drills.md`. The baseline test comes with a 422-word passage and questions, and the log is ready to fill in. Nothing there was changed. |
 
 ## How it was researched
-- `fr` (Friday's toolkit) ran first: three `fr deep` runs plus searches, fetches and `fr repos`. `FR_ENABLE_LLM` was not set.
-- GPT Researcher (`/workspace/repos/gpt-researcher`) ran once with its existing config. Its report is in `_runs/gpt-researcher-report.md`. It leaned mostly on one blog, so it was used only as a cross-check.
-- Web search and fetches were used for papers, apps and social pages. X was searched through the X connector.
+- Deep-research runs, searches and repo searches ran first.
+- GPT Researcher ran once. Its report leaned mostly on one blog, so it was used only as a cross-check.
+- Web search and fetches were used for papers, apps and social pages. X was searched with full-archive search.
 - Instagram, TikTok and YouTube were checked through public pages and oEmbed data. No browser was used.
 
 ## Rules
 - Only real sources that were actually found. Weak numbers are tagged 🧪 *estimate*. Social posts are Low-rated evidence.
 - Always report speed **and** comprehension together.
-- Signal, Bedrock and Soma folders are read-only for Tempo. Link to them, don't edit them.

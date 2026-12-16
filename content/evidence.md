@@ -1,6 +1,6 @@
 # Tempo · Evidence: what the science actually says about speed reading
 
-*Tempo is Cyrus's speed-reading and faster-learning bot, built from the capiomind × PACE speed-reading reel he saved. First draft 16 Dec 2026. Same style as `/workspace/soma/` and `/workspace/bedrock/`.*
+*Tempo is Cyrus's speed-reading and faster-learning bot, built from the capiomind × PACE speed-reading reel he saved. First draft 16 Dec 2026.*
 
 **Flags:** ✅ SOLID · ⚠️ CONTESTED · 🚩 MYTH · 🧪 *estimate* (weak or self-reported number). Numbers in square brackets point to the sources at the bottom.
 

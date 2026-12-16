@@ -136,7 +136,7 @@
 </section>
 
 <details class="sec"><summary><span>About Tempo: files, research and rules</span></summary><div class="sec-body"><p><strong>A speed-reading and faster-learning bot: it researches what the speed-reading videos promise, checks it against the science, and turns what works into practice.</strong>
-Built for Cyrus · 16 Dec 2026 · Tempo (agent id <code>bba5d50f-556e-4dcd-9f1d-7e91449fd1c3</code>).</p>
+Built for Cyrus · 16 Dec 2026.</p>
 <h2 id="files">Files</h2>
 <div class="tw"><table>
 <thead>
@@ -184,26 +184,21 @@ Built for Cyrus · 16 Dec 2026 · Tempo (agent id <code>bba5d50f-556e-4dcd-9f1d-
 </tr>
 <tr>
 <td><code>reviews/capiomind-pace.md</code>, <code>research/speed-reading-evidence.md</code>, <code>drills/baseline-test.md</code>, <code>progress/log.md</code></td>
-<td>Written by a <strong>parallel Tempo run</strong> on 16 Dec, not by this build. They overlap with <code>evidence.md</code> and <code>drills.md</code>. The baseline test comes with a 422-word passage and questions, and the log is ready to fill in. Nothing there was changed.</td>
-</tr>
-<tr>
-<td><code>_runs/</code></td>
-<td>Raw research: <code>fr</code> deep-research reports, GPT Researcher report, fetched papers and pages, X search results, and link-check output.</td>
+<td>Written separately on 16 Dec. They overlap with <code>evidence.md</code> and <code>drills.md</code>. The baseline test comes with a 422-word passage and questions, and the log is ready to fill in. Nothing there was changed.</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="how-it-was-researched">How it was researched</h2>
 <ul>
-<li><code>fr</code> (Friday's toolkit) ran first: three <code>fr deep</code> runs plus searches, fetches and <code>fr repos</code>. <code>FR_ENABLE_LLM</code> was not set.</li>
-<li>GPT Researcher (<code>/workspace/repos/gpt-researcher</code>) ran once with its existing config. Its report is in <code>_runs/gpt-researcher-report.md</code>. It leaned mostly on one blog, so it was used only as a cross-check.</li>
-<li>Web search and fetches were used for papers, apps and social pages. X was searched through the X connector.</li>
+<li>Deep-research runs, searches and repo searches ran first.</li>
+<li>GPT Researcher ran once. Its report leaned mostly on one blog, so it was used only as a cross-check.</li>
+<li>Web search and fetches were used for papers, apps and social pages. X was searched with full-archive search.</li>
 <li>Instagram, TikTok and YouTube were checked through public pages and oEmbed data. No browser was used.</li>
 </ul>
 <h2 id="rules">Rules</h2>
 <ul>
 <li>Only real sources that were actually found. Weak numbers are tagged 🧪 <em>estimate</em>. Social posts are Low-rated evidence.</li>
 <li>Always report speed <strong>and</strong> comprehension together.</li>
-<li>Signal, Bedrock and Soma folders are read-only for Tempo. Link to them, don't edit them.</li>
 </ul>
 </div></details>
 

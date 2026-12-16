@@ -7,9 +7,9 @@
 From that core, Tempo can grow into the neighbouring skills that actually make you a faster, better learner.
 
 **Links to other bots:**
-- **Signal**: pattern-spotting coach (`/workspace/signal/`)
-- **Bedrock**: how-everything-works explainer (`/workspace/bedrock/`)
-- **Soma**: body-and-mind science (`/workspace/soma/`)
+- **Signal**: pattern-spotting coach
+- **Bedrock**: how-everything-works explainer
+- **Soma**: body-and-mind science
 
 ---
 
@@ -55,4 +55,4 @@ From that core, Tempo can grow into the neighbouring skills that actually make y
 ## Rules for expanding
 - Every new topic gets: what the science says, the claims on social media, an evidence rating, and a drill.
 - Social posts stay Low-rated evidence. Hard numbers need a High or Medium source.
-- Link to Signal, Bedrock and Soma. Don't edit their folders.
+- Link to Signal, Bedrock and Soma.
