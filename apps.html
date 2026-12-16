@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#059669">
+<meta name="description" content="Tempo: Cyrus's speed-reading and fast-learning coach. Speed and comprehension, always together.">
+<title>Apps and tools · Tempo</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="apps.html">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">T</span><span>Tempo</span></a><nav class="topnav" aria-label="Sections"><a href="index.html">Home</a><a href="evidence.html">Evidence</a><a href="drills.html">Test</a><a href="plan.html">Plan</a><a href="progress.html">Progress</a><a href="videos.html">Videos</a><a href="apps.html" aria-current="page">Apps</a><a href="map.html">Map</a><a href="repos.html">Repos</a><a href="social.html">Social</a></nav></div></header>
+<nav class="bottom" aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/></svg><span>Home</span></a><a href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg><span>Evidence</span></a><a href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><span>Test</span></a><a href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Plan</span></a><a href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="m7 15 4-5 3 3 5-7"/></svg><span>Progress</span></a><button type="button" id="moreBtn" aria-expanded="false" aria-controls="moreSheet" class="is-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>More</span></button></nav>
+<div class="sheet-bg" id="sheetBg" hidden></div>
+<div class="sheet" id="moreSheet" role="dialog" aria-label="More sections" hidden><div class="grab"></div><div class="sheet-grid"><a href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9 4.5 3-4.5 3z"/></svg><span>Videos</span></a><a href="apps.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Apps</span></a><a href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><span>Map</span></a><a href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>Repos</span></a><a href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"/></svg><span>Social</span></a><a href="review-capiomind-pace.html"><span>Reel review</span></a><a href="research-speed-reading.html"><span>Research notes</span></a><a href="baseline-test.html"><span>Baseline test (written)</span></a></div></div>
+<main id="main" class="wrap">
+<div class="page-head"><p class="eyebrow">Apps and tools</p><h1>Apps and tools</h1></div>
+<div class="card intro"><p><em>Draft 16 Dec 2026. Prices are as shown on the maker's page or App Store listing, or in search summaries where noted, on 16 Dec 2026. Prices change and vary by country, so check before buying. <strong>Nothing was bought or installed.</strong></em></p>
+<p><strong>Verdict key:</strong></p>
+<ul>
+<li>✅ <strong>Worth using</strong></li>
+<li>🟡 <strong>Useful for some jobs</strong>, with limits</li>
+<li>❌ <strong>Not supported</strong> by evidence for its speed claims</li>
+</ul>
+<hr />
+</div>
+<details class="sec" open><summary><span>Top 3 for Cyrus</span></summary><div class="sec-body"><ol>
+<li><strong>Anki</strong>: free on desktop, web and Android. Best-evidenced way to <em>remember</em> what you read, using spaced repetition and active recall.</li>
+<li><strong>PACE: Speed Reading Trainer</strong>: honest by design. It raises speed only while comprehension stays at 80% or more, caps the pacer at 400 wpm, and says it &quot;won't promise 1,000 words a minute&quot;. Paid after a 14-day trial.</li>
+<li><strong>Readwise / Readwise Reader</strong>: brings highlights back with spaced repetition, so you remember books and articles. Paid.</li>
+</ol>
+<p>Free alternative for speed practice: an open-source RSVP reader (see <code>repos.md</code>), used only for easy text and always followed by a comprehension check.</p>
+<hr />
+</div></details>
+<details class="sec"><summary><span>A. Speed-reading and reading-training apps</span></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>App</th>
+<th>URL</th>
+<th>Price (as shown)</th>
+<th>What it does</th>
+<th>Evidence-based verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PACE: Speed Reading Trainer</strong></td>
+<td><a href="https://pace.webmoose.io/" target="_blank" rel="noopener">https://pace.webmoose.io/</a> · <a href="https://apps.apple.com/us/app/pace-speed-reading-trainer/id6796383323" target="_blank" rel="noopener">https://apps.apple.com/us/app/pace-speed-reading-trainer/id6796383323</a></td>
+<td>14-day free trial, then <strong>$3.99/month</strong> or <strong>$24.99/year</strong> (USD)</td>
+<td>iPhone/iPad. Word pacer from <strong>80 to 400 wpm</strong>. Comprehension check after every reading. Target rises at most 5%, only at ≥80% comprehension. Independent &quot;Pace Checks&quot; without the pacer, at least 7 days apart. Delayed recall questions.</td>
+<td>✅ <strong>Best-designed of the speed apps.</strong> It measures speed and comprehension together, which is what the research says to do. Gains will be modest, as with any training. Probably the app behind the reel's pace.reading, but not confirmed.</td>
+</tr>
+<tr>
+<td><strong>Pace Reading</strong> (different app)</td>
+<td><a href="https://apps.apple.com/us/app/pace-reading/id6840920513" target="_blank" rel="noopener">https://apps.apple.com/us/app/pace-reading/id6840920513</a></td>
+<td>Free</td>
+<td>Reading-habit and book tracker. One-minute wpm test, daily minutes goal, finish dates.</td>
+<td>🟡 A habit tracker, not a speed trainer. Fine for reading more, which does help.</td>
+</tr>
+<tr>
+<td><strong>Spreeder</strong></td>
+<td><a href="https://www.spreeder.com/" target="_blank" rel="noopener">https://www.spreeder.com/</a></td>
+<td>Reported <strong>$67 one-time</strong> lifetime (web). iOS VIP about <strong>$6.99/month</strong> (search summary)</td>
+<td>RSVP speed reader, library, AI book summaries. Claims to teach &quot;30x faster&quot; (its own footnote compares summaries with full books).</td>
+<td>🟡 RSVP is fine for easy text. &quot;30x&quot; is about summaries, not reading. Comprehension drops at high RSVP speeds.</td>
+</tr>
+<tr>
+<td><strong>Spritz</strong></td>
+<td><a href="https://www.spritz.com/" target="_blank" rel="noopener">https://www.spritz.com/</a></td>
+<td>&quot;Free to download and use on all websites&quot; (site)</td>
+<td>The best-known RSVP app, with a highlighted &quot;optimal&quot; letter.</td>
+<td>❌ <strong>for speed claims.</strong> A 2015 study found lower literal comprehension than normal reading, and fewer blinks, which may add eye fatigue.</td>
+</tr>
+<tr>
+<td><strong>Outread</strong></td>
+<td><a href="https://outreadapp.com/" target="_blank" rel="noopener">https://outreadapp.com/</a></td>
+<td>Free basic. <strong>Outread+ $4.99/month or $29.99/year</strong> (search summary)</td>
+<td>Guided highlight or RSVP &quot;Flash&quot; mode for web pages, ebooks and documents. AI summaries and quizzes in the paid tier.</td>
+<td>🟡 Same RSVP limits. Quizzes are a plus if you use them.</td>
+</tr>
+<tr>
+<td><strong>Iris Reading</strong></td>
+<td><a href="https://irisreading.com/" target="_blank" rel="noopener">https://irisreading.com/</a></td>
+<td>Foundation course reported <strong>$50</strong> (normally $160). &quot;Speed Reading Tips&quot; app free (search summary)</td>
+<td>Online speed-reading course with exercises, plus an app.</td>
+<td>🟡 Courses can raise speed somewhat, usually by teaching skimming. Expect modest gains.</td>
+</tr>
+<tr>
+<td><strong>Speechify</strong></td>
+<td><a href="https://speechify.com/pricing/" target="_blank" rel="noopener">https://speechify.com/pricing/</a></td>
+<td>Free (standard voices, up to 1.5x). <strong>Premium $29/month or $139/year</strong></td>
+<td>Text-to-speech for PDFs, books and web pages, with faster playback.</td>
+<td>🟡 <strong>Good for access</strong> (listening while walking, dyslexia, tired eyes). Not a comprehension shortcut: efficient listening is about 270 wpm, and comprehension drops sharply around 315 wpm.</td>
+</tr>
+<tr>
+<td><strong>Bionic Reading</strong></td>
+<td><a href="https://bionic-reading.com/" target="_blank" rel="noopener">https://bionic-reading.com/</a></td>
+<td>Not shown on the fetched page</td>
+<td>Bolds the first letters of words.</td>
+<td>❌ A 2024 study found no significant speed or comprehension benefit.</td>
+</tr>
+<tr>
+<td><strong>BeeLine Reader</strong></td>
+<td><a href="https://www.beelinereader.com/" target="_blank" rel="noopener">https://www.beelinereader.com/</a> · App Store: <a href="https://apps.apple.com/us/app/beeline-reader/id938026867" target="_blank" rel="noopener">https://apps.apple.com/us/app/beeline-reader/id938026867</a></td>
+<td>iOS app reported <strong>$4.99</strong> (search summary)</td>
+<td>Colour gradient across lines to help the eye find the next line.</td>
+<td>🟡 Rayner et al.: return sweeps aren't the hard part of reading, so savings are likely minimal. One study found mixed effects in children. (beelinereader.com was not fetched, so the price comes from the App Store summary.)</td>
+</tr>
+<tr>
+<td><strong>Superead</strong></td>
+<td><a href="https://www.instagram.com/supereadapp/" target="_blank" rel="noopener">https://www.instagram.com/supereadapp/</a></td>
+<td>Not checked</td>
+<td>Speed-reading trainer. Its reel says to stop subvocalizing and see words as shapes.</td>
+<td>❌ The core advice conflicts with the evidence on inner speech.</td>
+</tr>
+<tr>
+<td><strong>ReadKinetic</strong></td>
+<td><a href="https://www.readkinetic.com/" target="_blank" rel="noopener">https://www.readkinetic.com/</a></td>
+<td>Free (as described in search)</td>
+<td>Free RSVP reader for your own books.</td>
+<td>🟡 Free RSVP. Same limits.</td>
+</tr>
+<tr>
+<td><strong>Open-source RSVP readers</strong></td>
+<td>see <code>repos.md</code></td>
+<td>Free</td>
+<td>LetoReader, Speeedy, Strobe and others.</td>
+<td>🟡 Free way to try RSVP on easy material.</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="sec"><summary><span>B. Memory and learning apps</span></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>App</th>
+<th>URL</th>
+<th>Price (as shown)</th>
+<th>What it does</th>
+<th>Evidence-based verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Anki</strong></td>
+<td><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">https://apps.ankiweb.net/</a></td>
+<td>Desktop, web and AnkiDroid <strong>free</strong>. <strong>AnkiMobile (iPhone) $24.99</strong> one-time (search summary)</td>
+<td>Spaced-repetition flashcards. Shows cards just before you'd forget them.</td>
+<td>✅ <strong>Top pick.</strong> Practice testing and distributed practice are &quot;high utility&quot; techniques (Dunlosky et al., 2013). Make 3–5 cards per chapter from ideas worth keeping.</td>
+</tr>
+<tr>
+<td><strong>Readwise / Reader</strong></td>
+<td><a href="https://readwise.io/pricing" target="_blank" rel="noopener">https://readwise.io/pricing</a></td>
+<td>30-day free trial. Full plan reported <strong>$12.99/month</strong>, or <strong>$9.99/month</strong> billed yearly (search summary)</td>
+<td>Saves articles, PDFs, ebooks. Resurfaces your highlights daily using spaced repetition.</td>
+<td>✅ Good for remembering what you read, if you'll actually do the daily review.</td>
+</tr>
+<tr>
+<td><strong>SuperMemo</strong></td>
+<td><a href="https://www.supermemo.guru/" target="_blank" rel="noopener">https://www.supermemo.guru/</a></td>
+<td>Not checked</td>
+<td>The original spaced-repetition software, from memory researcher Piotr Woźniak.</td>
+<td>✅ Method is well supported. Less convenient than Anki.</td>
+</tr>
+<tr>
+<td><strong>Quizlet</strong></td>
+<td><a href="https://quizlet.com/" target="_blank" rel="noopener">https://quizlet.com/</a></td>
+<td>Not checked (page returned 403)</td>
+<td>Flashcards, quizzes, games.</td>
+<td>✅ Flashcards are retrieval practice. Convenient for quick sets.</td>
+</tr>
+<tr>
+<td><strong>Memory-palace tools</strong></td>
+<td>see <code>repos.md</code></td>
+<td>—</td>
+<td>Most GitHub &quot;memory palace&quot; repos are AI-agent memory, not human memory training.</td>
+<td>🟡 Learn the method from the videos in <code>videos-and-creators.md</code> instead. The method itself is supported (meta-analysis g = 0.65).</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="sec"><summary><span>C. Free online reading-speed tests</span></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>URL</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SpeedReadTest</td>
+<td><a href="https://speedreadtest.com/" target="_blank" rel="noopener">https://speedreadtest.com/</a></td>
+<td>Advertised as measuring wpm and comprehension.</td>
+</tr>
+<tr>
+<td>Speed Reading Lounge test</td>
+<td><a href="https://www.speedreadinglounge.com/test-reading-speed" target="_blank" rel="noopener">https://www.speedreadinglounge.com/test-reading-speed</a></td>
+<td>Reading-speed test with questions.</td>
+</tr>
+<tr>
+<td>ReadnType</td>
+<td><a href="https://readntype.me/reading-speed-test" target="_blank" rel="noopener">https://readntype.me/reading-speed-test</a></td>
+<td>Reading-speed test with a comprehension check.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use any test only if it asks comprehension questions. A wpm number without comprehension is meaningless. Tempo's own protocol is in <code>drills.md</code>.</p>
+</div></details>
+<details class="sec"><summary><span>Sources</span></summary><div class="sec-body"><ul>
+<li>PACE: <a href="https://pace.webmoose.io/" target="_blank" rel="noopener">https://pace.webmoose.io/</a> · <a href="https://pace.webmoose.io/methodology/" target="_blank" rel="noopener">https://pace.webmoose.io/methodology/</a></li>
+<li>Spreeder: <a href="https://www.spreeder.com/" target="_blank" rel="noopener">https://www.spreeder.com/</a> · price summary via search</li>
+<li>Spritz: <a href="https://www.spritz.com/" target="_blank" rel="noopener">https://www.spritz.com/</a></li>
+<li>Speechify pricing: <a href="https://speechify.com/pricing/" target="_blank" rel="noopener">https://speechify.com/pricing/</a></li>
+<li>Anki: <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">https://apps.ankiweb.net/</a> · AnkiMobile: <a href="https://apps.apple.com/us/app/ankimobile-flashcards/id373493387" target="_blank" rel="noopener">https://apps.apple.com/us/app/ankimobile-flashcards/id373493387</a></li>
+<li>Readwise pricing: <a href="https://readwise.io/pricing" target="_blank" rel="noopener">https://readwise.io/pricing</a></li>
+<li>Evidence: Benedetto et al. 2015 (Spritz); Snell 2024 (Bionic Reading) <a href="https://doi.org/10.1016/j.actpsy.2024.104304" target="_blank" rel="noopener">https://doi.org/10.1016/j.actpsy.2024.104304</a>; Rayner et al. 2016; Dunlosky et al. 2013; listening rate <a href="https://pubmed.ncbi.nlm.nih.gov/34516216/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/34516216/</a></li>
+</ul>
+</div></details>
+<blockquote class="say added"><p class="say-title"><strong>Say it better</strong></p>
+<p><strong>Quick version:</strong> which app should i use</p>
+<p><strong>Clearer version:</strong> For remembering what I read, Anki. For speed practice, PACE, because it only speeds me up while comprehension stays at 80% or more.</p>
+<p><strong>Why:</strong> Name the specific thing. Say what you want the app to do, then which one fits.</p></blockquote>
+<section class="card words"><h2 id="words-to-own">Words to own</h2><ul>
+<li><strong>Worth using ✅:</strong> backed by evidence for what it does. <em>Say it:</em> "Anki is worth using for memory."</li>
+<li><strong>Useful for some jobs 🟡:</strong> works, but with limits. <em>Say it:</em> "RSVP is useful for some jobs, like easy text."</li>
+<li><strong>Not supported ❌:</strong> the evidence doesn&#x27;t back its speed claims. <em>Say it:</em> "Bionic Reading isn&#x27;t supported by the 2024 study."</li>
+<li><strong>Spaced repetition:</strong> reviewing at growing gaps. <em>Say it:</em> "I&#x27;ll use spaced repetition to keep what I read."</li>
+</ul></section>
+<p class="srcnote">Source: <a href="content/apps-and-tools.md">apps-and-tools.md</a></p>
+</main>
+<footer class="foot"><p>Tempo · speed and comprehension, always together. Source files are in <a href="sources.html">content/</a> as Markdown copies.</p></footer>
+<script src="store.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

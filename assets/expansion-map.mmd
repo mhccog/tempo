@@ -1,0 +1,54 @@
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Helvetica, Arial, sans-serif','fontSize':'19px','lineColor':'#334155'},'flowchart':{'nodeSpacing':28,'rankSpacing':55,'padding':12}}}%%
+flowchart TB
+  CORE["<span style='white-space:nowrap'>⏱️ <b>TEMPO · CORE</b> · Speed reading, tested honestly</span><br/><span style='white-space:nowrap'><i>reading-speed norms · speed–comprehension trade-off · RSVP apps · subvocalization</i></span>"]:::core
+
+  subgraph READ["📖 READING SMARTER"]
+    direction LR
+    C1["🧠 <b>Comprehension</b><br/>the score that keeps<br/>speed honest"]:::read
+    C2["👀 <b>Skimming & scanning</b><br/>the real skill behind<br/>most speed reading"]:::read
+    C3["📚 <b>Vocabulary &<br/>background knowledge</b><br/>biggest proven speed drivers"]:::read
+    C4["🔁 <b>Reading more</b><br/>daily habit beats tricks"]:::read
+  end
+
+  subgraph MEM["🧩 REMEMBERING"]
+    direction LR
+    M1["🏛️ <b>Memory palaces<br/>& mnemonics</b><br/>vivid images in places"]:::mem
+    M2["🗓️ <b>Spaced repetition</b><br/>review at growing gaps"]:::mem
+    M3["✍️ <b>Active recall</b><br/>test yourself after reading"]:::mem
+  end
+
+  subgraph LEARN["🚀 LEARNING FASTER"]
+    direction LR
+    L1["🎯 <b>Rapid skill learning</b><br/>(ultralearning)"]:::learn
+    L2["🗒️ <b>Note-taking</b><br/>short notes in<br/>your own words"]:::learn
+    L3["🔦 <b>Focus & attention</b><br/>cut mind-wandering<br/>and rereading"]:::learn
+  end
+
+  subgraph SPEED["⚡ OTHER SPEEDS"]
+    direction LR
+    S1["🎧 <b>Listening at speed</b><br/>about 1.25–1.75x"]:::speed
+    S2["⌨️ <b>Typing & input speed</b><br/>get ideas out fast"]:::speed
+  end
+
+  CORE ==> READ
+  CORE ==> MEM
+  CORE ==> LEARN
+  CORE -.-> SPEED
+
+  SIG["🔎 <b>Signal</b><br/>pattern spotting"]:::bot
+  BED["🪨 <b>Bedrock</b><br/>how everything works"]:::bot
+  SOM["🧬 <b>Soma</b><br/>body & mind science"]:::bot
+
+  C2 -.-> SIG
+  C3 -.-> BED
+  M3 -.-> SIG
+  M1 -.-> SOM
+  L3 -.-> SOM
+  L1 -.-> BED
+
+  classDef core fill:#0f172a,stroke:#0f172a,color:#ffffff,font-size:21px
+  classDef read fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef mem fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef learn fill:#dcfce7,stroke:#15803d,color:#0f172a
+  classDef speed fill:#f3e8ff,stroke:#7e22ce,color:#0f172a
+  classDef bot fill:#ffffff,stroke:#64748b,color:#0f172a,stroke-dasharray: 5 4

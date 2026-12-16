@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#059669">
+<meta name="description" content="Tempo: Cyrus's speed-reading and fast-learning coach. Speed and comprehension, always together.">
+<title>Baseline reading test · Tempo</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="baseline-test.html">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">T</span><span>Tempo</span></a><nav class="topnav" aria-label="Sections"><a href="index.html">Home</a><a href="evidence.html">Evidence</a><a href="drills.html">Test</a><a href="plan.html">Plan</a><a href="progress.html">Progress</a><a href="videos.html">Videos</a><a href="apps.html">Apps</a><a href="map.html">Map</a><a href="repos.html">Repos</a><a href="social.html">Social</a></nav></div></header>
+<nav class="bottom" aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/></svg><span>Home</span></a><a href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg><span>Evidence</span></a><a href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><span>Test</span></a><a href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Plan</span></a><a href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="m7 15 4-5 3 3 5-7"/></svg><span>Progress</span></a><button type="button" id="moreBtn" aria-expanded="false" aria-controls="moreSheet" class="is-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>More</span></button></nav>
+<div class="sheet-bg" id="sheetBg" hidden></div>
+<div class="sheet" id="moreSheet" role="dialog" aria-label="More sections" hidden><div class="grab"></div><div class="sheet-grid"><a href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9 4.5 3-4.5 3z"/></svg><span>Videos</span></a><a href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Apps</span></a><a href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><span>Map</span></a><a href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>Repos</span></a><a href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"/></svg><span>Social</span></a><a href="review-capiomind-pace.html"><span>Reel review</span></a><a href="research-speed-reading.html"><span>Research notes</span></a><a href="baseline-test.html"><span>Baseline test (written)</span></a></div></div>
+<main id="main" class="wrap">
+<div class="page-head"><p class="eyebrow">Written version</p><h1>Baseline reading test</h1></div>
+<div class="relrow"><a class="chip" href="drills.html#test">Do it interactively</a></div>
+<div class="card prose"><p>A short test to find your starting point: how fast you read, and how much you take in. It takes about 5 minutes on your phone.</p>
+<h2 id="before-you-start">Before you start</h2>
+<ul>
+<li>Find a quiet moment. Sit comfortably and read on your phone as you normally would.</li>
+<li>Read silently, at your normal pace. Don't try to go fast. This is a baseline, not a race.</li>
+<li>You'll read the passage once, then answer 5 questions without looking back at it.</li>
+<li>Have a timer ready. The stopwatch in your phone's Clock app works well.</li>
+</ul>
+<h2 id="how-to-do-it">How to do it</h2>
+<ol>
+<li>Scroll to <strong>The passage</strong> below.</li>
+<li>Start the timer as you begin reading the first word.</li>
+<li>Read the passage once, at your normal pace.</li>
+<li>Stop the timer as soon as you finish the last word. Note your time.</li>
+<li>Scroll past the passage to <strong>The questions</strong>. Answer all 5 from memory, without scrolling back.</li>
+<li>Check the answer key at the very bottom.</li>
+</ol>
+<h2 id="how-to-score-it">How to score it</h2>
+<ul>
+<li><strong>Words per minute (WPM)</strong> = 422 ÷ minutes taken.
+<ul>
+<li>If your time is in seconds: WPM = 422 × 60 ÷ seconds. For example, 1 minute 45 seconds = 105 seconds, so 422 × 60 ÷ 105 ≈ 241 WPM.</li>
+</ul>
+</li>
+<li><strong>Comprehension %</strong> = number correct ÷ 5 × 100. So 3 out of 5 = 60%, 4 out of 5 = 80%, 5 out of 5 = 100%.</li>
+<li><strong>Effective reading rate</strong> = WPM × comprehension (as a decimal).
+<ul>
+<li>For example, 241 WPM at 80% gives 241 × 0.8 ≈ 193.</li>
+</ul>
+</li>
+</ul>
+<p>The effective rate matters most. Reading faster only counts if you still understand what you read.</p>
+<p>For context: a large review found that adults reading English non-fiction silently average about 238 WPM, and most fall between about 175 and 300 WPM (Brysbaert, 2019, <em>Journal of Memory and Language</em>, <a href="https://doi.org/10.1016/j.jml.2019.104047" target="_blank" rel="noopener">https://doi.org/10.1016/j.jml.2019.104047</a>). Your own number is your starting point. What matters is how it changes over time while comprehension stays high.</p>
+<p>Send your time and answers to Tempo, or add them to <code>progress/log.md</code>.</p>
+<hr />
+<h2 id="the-passage">The passage</h2>
+<p><em>422 words, not counting the title.</em></p>
+<p>The Story of Tea</p>
+<p>Tea is one of the most popular drinks in the world, and its story is longer and stranger than most people realise. It begins in China, where tea has been drunk for many centuries. According to a well-known legend, the mythical emperor Shennong discovered tea by accident when leaves from a wild tree blew into his pot of boiling water. Legends like this are not reliable history, but they show how closely tea is tied to Chinese culture.</p>
+<p>All true tea comes from the leaves of a single plant, Camellia sinensis. The familiar types we know, such as green, black, white and oolong, are not different plants. They are made from the same leaves, treated in different ways after picking. The biggest difference is oxidation, a chemical change that happens when the leaves are exposed to air. To make green tea, the leaves are heated soon after picking, which stops oxidation and keeps their green colour. To make black tea, the leaves are rolled and left to oxidise fully, which turns them dark and gives the drink a stronger flavour. Oolong tea sits somewhere in between.</p>
+<p>For a long time, tea stayed mostly within Asia. It reached Europe in the early seventeenth century, carried by Dutch traders. In Britain it was at first an expensive luxury, enjoyed mainly by wealthy people. Over the following two centuries it became an everyday drink for people of all backgrounds, and Britain became famous for its tea-drinking habits.</p>
+<p>Tea also played a part in history. By the eighteenth century, Britain was importing large amounts of tea from China, but China wanted silver rather than British goods in return. To pay for tea, British traders sold opium, grown in India, to Chinese merchants, which led to serious tension. Meanwhile, Britain was keen to grow its own tea. In the nineteenth century, the Scottish botanist Robert Fortune travelled through China in disguise, collecting tea plants and learning the secrets of tea production. Tea growing then spread widely in India, especially in Assam and Darjeeling.</p>
+<p>A later change made tea easier to prepare. In 1908, according to a popular story, Thomas Sullivan, a tea merchant in New York, sent samples to customers in small silk bags. Some customers found it convenient to put the whole bag into hot water, and the tea bag was born. Today, tea is grown in many countries, including India, Sri Lanka, Kenya and China, and it is enjoyed in countless ways, from sweet milky tea in Britain to carefully prepared green tea in Japan.</p>
+<hr />
+<h2 id="the-questions">The questions</h2>
+<p>Don't scroll back to the passage. Pick one answer for each question.</p>
+<p><strong>1. According to the legend, how did the emperor Shennong discover tea?</strong></p>
+<ul>
+<li>A) A trader brought it to his palace from India</li>
+<li>B) Leaves from a wild tree blew into his pot of boiling water</li>
+<li>C) He found it while searching for a medicine for his soldiers</li>
+<li>D) A monk showed him how to dry the leaves</li>
+</ul>
+<p><strong>2. What is the main difference between green tea and black tea?</strong></p>
+<ul>
+<li>A) They come from two different plant species</li>
+<li>B) Black tea is grown only in India</li>
+<li>C) How much the leaves are oxidised after picking</li>
+<li>D) Green tea is picked in winter and black tea in summer</li>
+</ul>
+<p><strong>3. Who first carried tea to Europe, and when?</strong></p>
+<ul>
+<li>A) Portuguese sailors in the fifteenth century</li>
+<li>B) British merchants in the eighteenth century</li>
+<li>C) Dutch traders in the early seventeenth century</li>
+<li>D) French traders in the early nineteenth century</li>
+</ul>
+<p><strong>4. Why did British traders sell opium to Chinese merchants?</strong></p>
+<ul>
+<li>A) To pay for the tea they imported from China</li>
+<li>B) To stop the Dutch from trading in China</li>
+<li>C) To pay Robert Fortune for his journey</li>
+<li>D) To buy silk bags for tea samples</li>
+</ul>
+<p><strong>5. What was Thomas Sullivan's part in the story, according to the popular account?</strong></p>
+<ul>
+<li>A) He started the first tea plantation in Assam</li>
+<li>B) He brought the first tea to Britain</li>
+<li>C) He sent tea samples in small silk bags, which customers put straight into hot water</li>
+<li>D) He invented a machine for rolling tea leaves</li>
+</ul>
+<hr />
+<hr />
+<hr />
+<hr />
+<hr />
+</div>
+<details class="sec key"><summary><span>Answer key (don't look until you've answered)</span></summary><div class="sec-body"><p>(don't look until you've answered)</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Answer</th>
+<th>Where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>B</strong>: Leaves from a wild tree blew into his pot of boiling water</td>
+<td>Paragraph 1</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>C</strong>: How much the leaves are oxidised after picking</td>
+<td>Paragraph 2</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>C</strong>: Dutch traders in the early seventeenth century</td>
+<td>Paragraph 3</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>A</strong>: To pay for the tea they imported from China</td>
+<td>Paragraph 4</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>C</strong>: He sent tea samples in small silk bags, which customers put straight into hot water</td>
+<td>Paragraph 5</td>
+</tr>
+</tbody>
+</table></div>
+<p>Comprehension: 5/5 = 100%, 4/5 = 80%, 3/5 = 60%, 2/5 = 40%, 1/5 = 20%, 0/5 = 0%.</p>
+<h3 id="notes-on-the-passage">Notes on the passage</h3>
+<p>The passage is original, written for this test. Its facts were checked against: UK Tea &amp; Infusions Association, history of tea (<a href="https://tea.co.uk/history-of-tea?hl=en-GB" target="_blank" rel="noopener">https://tea.co.uk/history-of-tea?hl=en-GB</a>) and the tea bag (<a href="https://tea.co.uk/the-history-of-the-tea-bag" target="_blank" rel="noopener">https://tea.co.uk/the-history-of-the-tea-bag</a>); University of Cambridge on the Shennong legend (<a href="https://www.cam.ac.uk/research/discussion/just-your-cup-of-tea-the-history-and-health-claims-of-the-nations-favourite-brew" target="_blank" rel="noopener">https://www.cam.ac.uk/research/discussion/just-your-cup-of-tea-the-history-and-health-claims-of-the-nations-favourite-brew</a>); Smithsonian on Robert Fortune (<a href="https://www.smithsonianmag.com/history/the-great-british-tea-heist-9866709/" target="_blank" rel="noopener">https://www.smithsonianmag.com/history/the-great-british-tea-heist-9866709/</a>); Boston Tea Party Ships &amp; Museum on the Dutch bringing tea to Europe in 1610 (<a href="https://www.bostonteapartyship.com/tea-blog/the-dutch-east-india-company-imported-the-first-tea-into-europe" target="_blank" rel="noopener">https://www.bostonteapartyship.com/tea-blog/the-dutch-east-india-company-imported-the-first-tea-into-europe</a>). The Sullivan tea-bag story is widely repeated but poorly documented, so the passage calls it &quot;a popular story&quot;.</p>
+</div></details>
+<blockquote class="say added"><p class="say-title"><strong>Say it better</strong></p>
+<p><strong>Quick version:</strong> i did the test</p>
+<p><strong>Clearer version:</strong> I read the 422-word passage in ___ seconds, which is ___ WPM, and got ___ out of 5, so ___% comprehension.</p>
+<p><strong>Why:</strong> Name the specific thing. Time, speed and comprehension together.</p></blockquote>
+<section class="card words"><h2 id="words-to-own">Words to own</h2><ul>
+<li><strong>WPM:</strong> words per minute. <em>Say it:</em> "My WPM on the baseline was ___."</li>
+<li><strong>Effective reading rate:</strong> WPM × comprehension (as a decimal). <em>Say it:</em> "My effective rate was about 193."</li>
+<li><strong>Answer key:</strong> the correct answers, checked only after answering. <em>Say it:</em> "I&#x27;ll check the answer key after I&#x27;ve answered."</li>
+</ul></section>
+<p class="srcnote">Source: <a href="content/drills/baseline-test.md">drills/baseline-test.md</a></p>
+</main>
+<footer class="foot"><p>Tempo · speed and comprehension, always together. Source files are in <a href="sources.html">content/</a> as Markdown copies.</p></footer>
+<script src="store.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
