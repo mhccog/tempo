@@ -266,24 +266,86 @@
   }
 
   function researchLead() {
-    if (page !== "research-speed-reading.html" && page !== "review-capiomind-pace.html") return;
-    var html = page === "review-capiomind-pace.html"
-      ? '<section class="card viz"><h2>What the reel claims</h2><div class="verdicts">' +
-        '<div class="vchip"><b>✅</b><span>200–300 wpm average: supported.</span></div>' +
-        '<div class="vchip"><b>❌</b><span>Stop the inner voice: not supported.</span></div>' +
-        '<div class="vchip"><b>❌</b><span>Double speed in weeks: not supported as full reading.</span></div>' +
-        '<div class="vchip"><b>🟡</b><span>500–1,000+ wpm: speed without full understanding.</span></div>' +
-        '</div><p class="fine">Full notes stay below. The reel did not name an app in the visible caption.</p></section>'
-      : '<section class="card viz"><h2>The trade-off</h2>' +
-        '<p>Rayner et al. (2016): speed and accuracy trade off. Doubling speed while keeping full understanding is unlikely.</p>' +
-        '<p class="fine">Illustrative sketch, not measured data. Sources stay in the notes below.</p>' +
-        '<svg class="trade" viewBox="0 0 320 140" role="img" aria-label="Illustrative speed and comprehension trade-off">' +
-        '<text x="16" y="16" font-size="11" fill="#6e6e73">more understood</text>' +
-        '<polyline points="24,36 90,44 150,58 210,84 290,108" fill="none" stroke="#059669" stroke-width="3"/>' +
-        '<text x="24" y="132" font-size="11" fill="#6e6e73">slower</text>' +
-        '<text x="250" y="132" font-size="11" fill="#6e6e73">faster</text>' +
-        "</svg></section>";
-    insertAfter(main.querySelector(".page-head"), el(html));
+    if (page === "review-capiomind-pace.html") claimJudge();
+    if (page === "research-speed-reading.html") researchCheck();
+  }
+
+  function claimJudge() {
+    var claims = [
+      { q: "“Most people read at around 200–300 words per minute.”", key: "Backed", verdict: "Backed", why: "Roughly right. Adults read English non-fiction silently at about 238 WPM on average, with most between about 175 and 300 WPM (Brysbaert, 2019)." },
+      { q: "Two things slow you down: subvocalization and slow eye movements.", key: "Hype", verdict: "Hype", why: "Reading speed is driven mainly by language processing, not eye control (Rayner et al., 2016)." },
+      { q: "“You don’t actually need to ‘speak’ words in your head to understand them.”", key: "Hype", verdict: "Hype", why: "Inner speech plays a real part in identifying words and understanding them. Attempts to remove it impaired comprehension of reasonably difficult texts." },
+      { q: "“If you stop the internal voice and let your eyes move faster, you can easily read 500–1,000 words per minute or more.”", key: "Hype", verdict: "Hype", why: "Doubling or tripling speed while understanding as well as at normal speed is unlikely. Rates above that mostly mean skimming." },
+      { q: "Flashing words one at a time makes “your brain naturally stop the internal voice and just process what it sees.”", key: "Hype", verdict: "Hype", why: "RSVP removes preview and rereading. Even at 720 WPM, readers appeared to form sound-based representations of the words." },
+      { q: "“Within a few weeks you’ll double your reading speed.”", key: "Hype", verdict: "Hype (some modest gains are possible)", why: "Practice helps, but “slowly and does not cause drastic increases in speed” (Rayner et al., 2016)." },
+      { q: "Cover: text displayed one word at a time with one letter highlighted, labelled “360 wpm”.", key: "Partly", verdict: "Partly: usable at around normal speed, but not a route to much faster reading with full understanding", why: "At about normal speed, Spritz gave lower literal comprehension than normal reading (60% vs 72%) (Benedetto et al., 2015)." }
+    ];
+    var i = 0;
+    var claimBox = document.getElementById("judgeClaim");
+    var opts = document.getElementById("judgeOpts");
+    var reveal = document.getElementById("judgeReveal");
+    var next = document.getElementById("judgeNext");
+    var overall = document.getElementById("judgeOverall");
+    var progress = document.getElementById("judgeProgress");
+    if (!claimBox || !opts || !reveal || !next || !overall) return;
+    function paint() {
+      var c = claims[i];
+      progress.textContent = "Claim " + (i + 1) + " of " + claims.length;
+      claimBox.innerHTML = "<p>" + c.q + "</p>";
+      reveal.hidden = true;
+      reveal.innerHTML = "";
+      next.hidden = true;
+      opts.hidden = false;
+      opts.querySelectorAll("button").forEach(function (b) { b.disabled = false; b.classList.remove("picked"); });
+    }
+    opts.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var c = claims[i];
+        var guess = b.getAttribute("data-guess");
+        var match = guess === c.key;
+        opts.querySelectorAll("button").forEach(function (x) { x.disabled = true; });
+        b.classList.add("picked");
+        reveal.hidden = false;
+        reveal.className = "judge-reveal " + (match ? "ok" : "miss");
+        reveal.innerHTML = "<p><strong>Verdict: " + c.verdict + "</strong></p><p>" + c.why + "</p>" +
+          (match ? "<p class=\"fine\">Your call matches this review.</p>" : "<p class=\"fine\">This review’s verdict is " + c.verdict + ".</p>");
+        next.hidden = false;
+        next.textContent = i === claims.length - 1 ? "See overall verdict" : "Next claim";
+      });
+    });
+    next.addEventListener("click", function () {
+      if (i < claims.length - 1) {
+        i += 1;
+        paint();
+      } else {
+        opts.hidden = true;
+        next.hidden = true;
+        overall.hidden = false;
+        progress.textContent = "All 7 claims judged";
+      }
+    });
+    paint();
+  }
+
+  function researchCheck() {
+    var box = document.getElementById("researchCheck");
+    var fb = document.getElementById("researchFb");
+    if (!box || !fb) return;
+    box.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var ok = b.getAttribute("data-ok") === "1";
+        box.querySelectorAll("button").forEach(function (x) {
+          x.disabled = true;
+          if (x.getAttribute("data-ok") === "1") x.classList.add("hit");
+          else if (x === b) x.classList.add("miss");
+        });
+        fb.hidden = false;
+        fb.className = "fb " + (ok ? "ok" : "bad");
+        fb.textContent = ok
+          ? "Yes. Literal comprehension was 72% for normal reading and 60% with Spritz (Benedetto et al., 2015)."
+          : "Normal reading was higher: 72% vs 60% with Spritz, at similar speeds of 200 vs 209 WPM (Benedetto et al., 2015).";
+      });
+    });
   }
 
   function mapLead() {
@@ -428,19 +490,23 @@
   }
 
   function baselineLead() {
-    if (page !== "baseline-test.html" && page !== "drills.html") return;
-    if (page === "drills.html") return;
-    var block = el(
-      '<section class="card viz"><h2>The test, in four moves</h2>' +
-      '<div class="how-steps">' +
-      "<div><b>1</b><span>Read once, normal pace</span></div>" +
-      "<div><b>2</b><span>Stop the timer</span></div>" +
-      "<div><b>3</b><span>Answer 5 from memory</span></div>" +
-      "<div><b>4</b><span>Keep wpm and %</span></div>" +
-      "</div>" +
-      '<p class="fine">The timed passage stays plain text, so the measurement stays fair. Speed and comprehension stay together. The 80% line is a practical threshold.</p></section>'
-    );
-    insertAfter(main.querySelector(".page-head"), block);
+    if (page !== "baseline-test.html") return;
+    var form = document.getElementById("scoreForm");
+    if (!form) return;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var secs = Number(document.getElementById("scoreSecs").value);
+      var ok = Number(document.getElementById("scoreOk").value);
+      var out = document.getElementById("scoreOut");
+      if (!secs || secs < 1 || ok < 0 || ok > 5 || isNaN(ok)) return;
+      var wpm = Math.round(422 * 60 / secs);
+      var pct = Math.round(ok / 5 * 100);
+      var eff = Math.round(wpm * (ok / 5));
+      document.getElementById("outWpm").textContent = String(wpm);
+      document.getElementById("outPct").textContent = pct + "%";
+      document.getElementById("outEff").textContent = String(eff);
+      out.hidden = false;
+    });
   }
 
   function closeLeadText() {
