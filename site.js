@@ -278,7 +278,7 @@
       { q: "“If you stop the internal voice and let your eyes move faster, you can easily read 500–1,000 words per minute or more.”", key: "Hype", verdict: "Hype", why: "Doubling or tripling speed while understanding as well as at normal speed is unlikely. Rates above that mostly mean skimming." },
       { q: "Flashing words one at a time makes “your brain naturally stop the internal voice and just process what it sees.”", key: "Hype", verdict: "Hype", why: "RSVP removes preview and rereading. Even at 720 WPM, readers appeared to form sound-based representations of the words." },
       { q: "“Within a few weeks you’ll double your reading speed.”", key: "Hype", verdict: "Hype (some modest gains are possible)", why: "Practice helps, but “slowly and does not cause drastic increases in speed” (Rayner et al., 2016)." },
-      { q: "Cover: text displayed one word at a time with one letter highlighted, labelled “360 wpm”.", key: "Partly", verdict: "Partly: usable at around normal speed, but not a route to much faster reading with full understanding", why: "At about normal speed, Spritz gave lower literal comprehension than normal reading (60% vs 72%) (Benedetto et al., 2015)." }
+      { q: "Reading one flashing word at a time, as on the reel’s cover, works as well as normal reading.", key: "Partly", verdict: "Partly: usable at around normal speed, but not a route to much faster reading with full understanding", why: "At about normal speed, Spritz gave lower literal comprehension than normal reading (60% vs 72%) (Benedetto et al., 2015)." }
     ];
     var i = 0;
     var claimBox = document.getElementById("judgeClaim");
@@ -296,14 +296,15 @@
       reveal.innerHTML = "";
       next.hidden = true;
       opts.hidden = false;
-      opts.querySelectorAll("button").forEach(function (b) { b.disabled = false; b.classList.remove("picked"); });
+      opts.querySelectorAll("button").forEach(function (b) { b.removeAttribute("aria-disabled"); b.classList.remove("picked"); });
     }
     opts.querySelectorAll("button").forEach(function (b) {
       b.addEventListener("click", function () {
+        if (b.getAttribute("aria-disabled") === "true") return;
         var c = claims[i];
         var guess = b.getAttribute("data-guess");
         var match = guess === c.key;
-        opts.querySelectorAll("button").forEach(function (x) { x.disabled = true; });
+        opts.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-disabled", "true"); });
         b.classList.add("picked");
         reveal.hidden = false;
         reveal.className = "judge-reveal " + (match ? "ok" : "miss");
@@ -330,15 +331,19 @@
   function researchCheck() {
     var box = document.getElementById("researchCheck");
     var fb = document.getElementById("researchFb");
-    if (!box || !fb) return;
+    var reveal = document.getElementById("spritzReveal");
+    if (!box || !fb || !reveal) return;
+    reveal.hidden = true;
     box.querySelectorAll("button").forEach(function (b) {
       b.addEventListener("click", function () {
+        if (b.getAttribute("aria-disabled") === "true") return;
         var ok = b.getAttribute("data-ok") === "1";
         box.querySelectorAll("button").forEach(function (x) {
-          x.disabled = true;
+          x.setAttribute("aria-disabled", "true");
           if (x.getAttribute("data-ok") === "1") x.classList.add("hit");
           else if (x === b) x.classList.add("miss");
         });
+        reveal.hidden = false;
         fb.hidden = false;
         fb.className = "fb " + (ok ? "ok" : "bad");
         fb.textContent = ok

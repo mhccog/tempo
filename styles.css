@@ -332,7 +332,8 @@ td a { word-break: break-word; }
 .flow .gap { background: #fff7e6; border-color: #f0d9a0; font-weight: 700; }
 #vdLooked { margin-top: 10px; }
 .choice-row button { display: block; width: 100%; text-align: left; min-height: 48px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; }
-.choice-row button:disabled { opacity: 1; color: var(--ink); }
+.choice-row button:disabled,
+.choice-row button[aria-disabled="true"] { opacity: 1; color: var(--ink); cursor: default; }
 .choice-row button.hit { outline: 3px solid #10b981; }
 .choice-row button.miss { outline: 3px solid #f97066; }
 .board button { border-bottom: 1px solid rgba(255,255,255,.08); }
@@ -395,7 +396,8 @@ td a { word-break: break-word; }
 .judge-claim p { margin: 0; font-size: 17px; font-weight: 600; line-height: 1.4; }
 .judge-opts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
 .judge-opts .btn { min-height: 48px; padding: 0 8px; }
-.judge-opts .btn.picked { border-color: var(--accent); background: var(--accent-soft); }
+.judge-opts .btn.picked { border-color: var(--accent); background: var(--accent-soft); color: var(--ink); }
+.judge-opts .btn[aria-disabled="true"] { opacity: 1; color: var(--ink); cursor: default; }
 .judge-reveal { margin-top: 12px; padding: 12px 14px; border-radius: 14px; }
 .judge-reveal.ok { background: var(--accent-soft); }
 .judge-reveal.miss { background: #fff4f2; }
