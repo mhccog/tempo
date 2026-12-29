@@ -43,6 +43,35 @@
     refresh();
   }
 
+  function addVisualsNav() {
+    var page = document.body.getAttribute("data-page") || "";
+    var top = document.querySelector(".topnav");
+    if (top && !top.querySelector('a[href="visuals.html"]')) {
+      var a = document.createElement("a");
+      a.href = "visuals.html";
+      a.textContent = "Visuals";
+      if (page === "visuals.html") a.setAttribute("aria-current", "page");
+      var test = top.querySelector('a[href="drills.html"]');
+      if (test && test.nextSibling) top.insertBefore(a, test.nextSibling);
+      else top.appendChild(a);
+    }
+    var grid = document.querySelector(".sheet-grid");
+    if (grid && !grid.querySelector('a[href="visuals.html"]')) {
+      var b = document.createElement("a");
+      b.href = "visuals.html";
+      b.innerHTML = "<span>Visual drills</span>";
+      if (page === "visuals.html") b.setAttribute("aria-current", "page");
+      grid.insertBefore(b, grid.firstChild);
+    }
+  }
+  addVisualsNav();
+
+  if (!document.querySelector('script[src="site.js"]')) {
+    var s = document.createElement("script");
+    s.src = "site.js";
+    document.body.appendChild(s);
+  }
+
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
     window.addEventListener("load", function () {
       navigator.serviceWorker.register("sw.js").catch(function () {});

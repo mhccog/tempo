@@ -8,6 +8,33 @@
   var count = document.getElementById("histCount");
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
+  function drawScatter(items) {
+    var box = document.getElementById("histScatter");
+    if (!box) return;
+    if (!items.length) {
+      box.hidden = false;
+      box.innerHTML = '<div class="empty-viz"><svg viewBox="0 0 180 120" aria-hidden="true"><rect x="18" y="18" width="144" height="84" rx="12" fill="#e8f8f1"/><text x="90" y="68" text-anchor="middle" font-size="12" fill="#047857">No results yet</text></svg><p class="fine">No results yet. Take the <a href="drills.html#test">baseline test</a>, or add one by hand below. Speed and comprehension will show here together.</p></div>';
+      return;
+    }
+    var W = 340, H = 190, L = 36, R = 14, T = 12, B = 28;
+    var maxW = 500;
+    var x = function (v) { return L + (W - L - R) * Math.min(v, maxW) / maxW; };
+    var y = function (v) { return T + (H - T - B) * (1 - v / 100); };
+    var dots = items.map(function (e) {
+      return '<circle cx="' + x(e.wpm).toFixed(1) + '" cy="' + y(e.comp).toFixed(1) + '" r="5" fill="#059669"/>';
+    }).join("");
+    box.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Speed against comprehension">' +
+      '<rect x="' + x(175).toFixed(1) + '" y="' + T + '" width="' + (x(320) - x(175)).toFixed(1) + '" height="' + (H - T - B) + '" fill="#e8f8f1"/>' +
+      '<line x1="' + L + '" y1="' + y(80).toFixed(1) + '" x2="' + (W - R) + '" y2="' + y(80).toFixed(1) + '" stroke="#94a3b8" stroke-dasharray="3 3"/>' +
+      '<text x="4" y="' + (y(100) + 4).toFixed(1) + '" font-size="10" fill="#6e6e73">100</text>' +
+      '<text x="4" y="' + (y(80) + 4).toFixed(1) + '" font-size="10" fill="#6e6e73">80</text>' +
+      '<text x="' + (W - 78) + '" y="' + (y(80) - 4).toFixed(1) + '" font-size="10" fill="#6e6e73">80% threshold</text>' + dots +
+      '<text x="' + x(175).toFixed(1) + '" y="' + (H - 8) + '" font-size="10" fill="#6e6e73">175</text>' +
+      '<text x="' + (x(320) - 16).toFixed(1) + '" y="' + (H - 8) + '" font-size="10" fill="#6e6e73">320</text>' +
+      "</svg><p class=\"fine\">Shaded band: typical adult range, about 175–320 wpm. The 80% line is a practical threshold, not a scientific constant.</p>";
+    box.hidden = false;
+  }
+
   function drawChart(items) {
     if (items.length < 2) { chart.hidden = true; chart.innerHTML = ""; return; }
     var W = 340, H = 170, L = 34, R = 34, T = 12, B = 22;
@@ -31,12 +58,16 @@
   }
 
   function render() {
-    var items = S.load().slice().sort(function (a, b) { return new Date(a.date) - new Date(b.date); });
+    var items = S.load().filter(function (e) { return typeof e.wpm === "number" && e.type !== "visual"; }).slice().sort(function (a, b) { return new Date(a.date) - new Date(b.date); });
     count.textContent = items.length ? items.length + (items.length === 1 ? " result" : " results") : "";
+    drawScatter(items);
+    renderVisuals();
+    var actions = document.querySelector("#history .btnrow");
+    if (actions) actions.hidden = !items.length;
     if (!items.length) {
       summary.innerHTML = "";
       chart.hidden = true;
-      list.innerHTML = '<p class="empty">No results yet. Take the <a href="drills.html#test">baseline test</a>, or add one by hand below.</p>';
+      list.innerHTML = "";
       return;
     }
     var first = items[0], last = items[items.length - 1];
@@ -54,6 +85,20 @@
     list.querySelectorAll(".del").forEach(function (b) {
       b.addEventListener("click", function () { if (confirm("Delete this result?")) { S.remove(b.dataset.id); render(); } });
     });
+  }
+
+  function renderVisuals() {
+    var box = document.getElementById("visualList");
+    if (!box) return;
+    var items = S.loadVisuals();
+    if (!items.length) {
+      box.innerHTML = '<p class="empty">No visual drill sessions yet. Try the <a href="visuals.html">visual drills</a>.</p>';
+      return;
+    }
+    box.innerHTML = '<ul class="hist">' + items.slice().reverse().map(function (e) {
+      return "<li><div><strong>Visual drills</strong><div class=\"meta\">" + esc(S.fmtDate(e.date)) + " · " + esc(e.seconds) + " s</div></div>" +
+        '<div class="nums">' + esc(e.correct) + "/" + esc(e.total) + " · " + esc(e.acc) + "%</div></li>";
+    }).join("") + "</ul>";
   }
 
   document.getElementById("histClear").addEventListener("click", function () {

@@ -87,6 +87,24 @@
     top();
   }
 
+  function scatterSvg(wpm, comp) {
+    var W = 320, H = 180, L = 36, R = 12, T = 12, B = 28;
+    var maxW = 500;
+    var x = function (v) { return L + (W - L - R) * Math.min(v, maxW) / maxW; };
+    var y = function (v) { return T + (H - T - B) * (1 - v / 100); };
+    var x175 = x(175), x320 = x(320), y80 = y(80);
+    return '<div class="scatter"><svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Speed against comprehension">' +
+      '<rect x="' + x175.toFixed(1) + '" y="' + T + '" width="' + (x320 - x175).toFixed(1) + '" height="' + (H - T - B) + '" fill="#e8f8f1"/>' +
+      '<line x1="' + L + '" y1="' + y80.toFixed(1) + '" x2="' + (W - R) + '" y2="' + y80.toFixed(1) + '" stroke="#94a3b8" stroke-dasharray="3 3"/>' +
+      '<text x="4" y="' + (y(100) + 4).toFixed(1) + '" font-size="10" fill="#6e6e73">100</text>' +
+      '<text x="4" y="' + (y80 + 4).toFixed(1) + '" font-size="10" fill="#6e6e73">80</text>' +
+      '<text x="' + (W - R - 78) + '" y="' + (y80 - 4).toFixed(1) + '" font-size="10" fill="#6e6e73">80% threshold</text>' +
+      '<circle cx="' + x(wpm).toFixed(1) + '" cy="' + y(comp).toFixed(1) + '" r="6" fill="#059669"/>' +
+      '<text x="' + x175.toFixed(1) + '" y="' + (H - 8) + '" font-size="10" fill="#6e6e73">175</text>' +
+      '<text x="' + (x320 - 16).toFixed(1) + '" y="' + (H - 8) + '" font-size="10" fill="#6e6e73">320</text>' +
+      "</svg><p class=\"fine\">Shaded band: typical adult range, about 175–320 wpm. The 80% line is a practical threshold, not a scientific constant.</p></div>";
+  }
+
   function band(comp) {
     if (comp >= 80) return "You understood it. This speed is a real reading speed.";
     if (comp >= 60) return "Partial understanding. Try a slightly slower pace next time.";
@@ -108,6 +126,7 @@
     state.result = { wpm: wpm, comp: comp, eff: eff, correct: correct };
     app.innerHTML = steps(4) + '<p class="t-kicker">Your result</p><h2 class="t-title">Speed and comprehension, together</h2>' +
       '<div class="result-grid"><div><b>' + S.round(wpm) + '</b><span>WPM</span></div><div><b>' + S.round(comp) + '%</b><span>comprehension (' + correct + '/5)</span></div><div><b>' + S.round(eff) + '</b><span>effective rate</span></div></div>' +
+      scatterSvg(wpm, comp) +
       '<p class="fine">Time: ' + fmt(state.seconds) + ' · WPM = ' + D.words + ' × 60 ÷ seconds · Effective reading rate = WPM × comprehension (as a decimal).</p>' +
       '<p class="verdict-line">' + band(comp) + '</p>' +
       '<p class="fine">Adults average about 238 WPM (non-fiction) and 260 WPM (fiction). Most fall between about 175 and 320 WPM (Brysbaert, 2019). The 80% line matches the goal PACE uses. It\'s a practical threshold, not a scientific constant.</p>' +

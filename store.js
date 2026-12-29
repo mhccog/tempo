@@ -16,5 +16,16 @@ window.TempoStore = (function () {
     catch (e) { return iso; }
   }
   function round(n, d) { var p = Math.pow(10, d || 0); return Math.round(n * p) / p; }
-  return { load: load, save: save, add: add, remove: remove, clear: clear, fmtDate: fmtDate, round: round };
+  var VKEY = "tempo.visuals.v1";
+  function loadVisuals() {
+    try { var v = JSON.parse(localStorage.getItem(VKEY) || "[]"); return Array.isArray(v) ? v : []; }
+    catch (e) { return []; }
+  }
+  function saveVisuals(list) {
+    try { localStorage.setItem(VKEY, JSON.stringify(list)); return true; } catch (e) { return false; }
+  }
+  function addVisual(entry) { var l = loadVisuals(); l.push(entry); saveVisuals(l); return l; }
+  function clearVisuals() { saveVisuals([]); }
+  return { load: load, save: save, add: add, remove: remove, clear: clear, fmtDate: fmtDate, round: round,
+    loadVisuals: loadVisuals, saveVisuals: saveVisuals, addVisual: addVisual, clearVisuals: clearVisuals };
 })();
