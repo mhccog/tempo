@@ -50,74 +50,76 @@
       return '<button type="button" class="' + (cls || "") + '" data-id="' + esc(r.id) + '">' + r.label + "</button>";
     }).join("");
   }
+  function lines(list) {
+    return list.map(function (r) {
+      return '<button type="button" data-id="' + esc(r.id) + '">' + r.label + "</button>";
+    }).join("");
+  }
+  function pick(a, b) { return variant % 2 === 0 ? a : b; }
 
   var created = {
     timetable: function () {
-      var a = variant % 2 === 0;
-      var list = a ? [
-        { id: "d1", label: "07:42 · Leeds · arr 09:01 · Plat 2" },
-        { id: "d2", label: "08:05 · York · arr 08:48 · cancelled" },
-        { id: "hit", label: "08:18 · Sheffield · arr 08:54 · Plat 4" },
-        { id: "d3", label: "08:22 · Sheffield · dep 08:22 · Plat 1" },
-        { id: "d4", label: "08:31 · Hull · arr 09:06 · Plat 3" },
-        { id: "d5", label: "08:40 · York · arr 09:12 · Plat 2" },
-        { id: "d6", label: "08:47 · Leeds · arr 08:59 · cancelled" },
-        { id: "d7", label: "08:52 · Lincoln · arr 09:40 · Plat 5" },
-        { id: "d8", label: "08:58 · Manchester · arr 09:21 · Plat 1" },
-        { id: "d9", label: "09:04 · York · arr 09:48 · Plat 3" },
-        { id: "d10", label: "09:11 · Hull · arr 09:55 · Plat 2" },
-        { id: "d11", label: "09:16 · Leeds · arr 10:02 · Plat 4" }
-      ] : [
-        { id: "d1", label: "07:36 · Bristol · arr 09:05 · Plat 1" },
-        { id: "d2", label: "07:58 · Cardiff · arr 08:39 · cancelled" },
-        { id: "hit", label: "08:11 · Exeter · arr 08:47 · Plat 3" },
-        { id: "d3", label: "08:15 · Exeter · dep 08:15 · Plat 2" },
-        { id: "d4", label: "08:24 · Plymouth · arr 09:08 · Plat 4" },
-        { id: "d5", label: "08:33 · Cardiff · arr 08:58 · cancelled" },
-        { id: "d6", label: "08:41 · Bristol · arr 09:16 · Plat 1" },
-        { id: "d7", label: "08:49 · Taunton · arr 09:02 · Plat 5" },
-        { id: "d8", label: "08:55 · Swansea · arr 09:33 · Plat 2" },
-        { id: "d9", label: "09:02 · Exeter · arr 09:41 · Plat 3" },
-        { id: "d10", label: "09:10 · Bristol · arr 09:50 · Plat 4" },
-        { id: "d11", label: "09:18 · Plymouth · arr 10:12 · Plat 1" }
-      ];
+      var list = pick([
+        { id: "d1", label: "08:12 · York · Plat 2 · cancelled" },
+        { id: "d2", label: "08:28 · Leeds · Plat 1 · on time" },
+        { id: "hit", label: "08:41 · York · Plat 4 · on time" },
+        { id: "d3", label: "08:54 · Hull · Plat 3 · delayed" },
+        { id: "d4", label: "09:06 · York · Plat 2 · on time" },
+        { id: "d5", label: "09:18 · Sheffield · Plat 5 · on time" },
+        { id: "d6", label: "09:31 · Leeds · Plat 1 · cancelled" },
+        { id: "d7", label: "09:44 · Hull · Plat 3 · on time" },
+        { id: "d8", label: "09:57 · York · Plat 4 · on time" },
+        { id: "d9", label: "10:08 · Sheffield · Plat 2 · delayed" },
+        { id: "d10", label: "10:21 · Leeds · Plat 1 · on time" },
+        { id: "d11", label: "10:36 · Hull · Plat 5 · on time" }
+      ], [
+        { id: "d1", label: "08:16 · Cardiff · Plat 1 · cancelled" },
+        { id: "d2", label: "08:29 · Bristol · Plat 3 · on time" },
+        { id: "d3", label: "08:44 · Exeter · Plat 2 · cancelled" },
+        { id: "d4", label: "08:51 · Cardiff · Plat 4 · on time" },
+        { id: "hit", label: "09:03 · Exeter · Plat 2 · on time" },
+        { id: "d5", label: "09:17 · Plymouth · Plat 5 · delayed" },
+        { id: "d6", label: "09:28 · Bristol · Plat 1 · on time" },
+        { id: "d7", label: "09:41 · Exeter · Plat 3 · on time" },
+        { id: "d8", label: "09:55 · Cardiff · Plat 4 · cancelled" },
+        { id: "d9", label: "10:06 · Plymouth · Plat 2 · on time" },
+        { id: "d10", label: "10:19 · Bristol · Plat 3 · delayed" },
+        { id: "d11", label: "10:32 · Exeter · Plat 1 · on time" }
+      ]);
       return '<div class="board dense" role="group" aria-label="Example arrivals board">' +
-        "<h3>" + (a ? "Northgate" : "Harbour Exchange") + " · Arrivals · example board</h3>" +
-        '<p class="board-head">Time · service · arrival · platform</p>' +
-        rows(list) + "</div>";
+        "<h3>" + pick("Northgate", "Harbour Exchange") + " · Arrivals · example board</h3>" +
+        '<p class="board-head">Arrival · from · platform · status</p>' +
+        lines(list) + "</div>";
     },
     invoice: function () {
-      var a = variant % 2 === 0;
-      var list = a ? [
+      var list = pick([
+        { id: "i10", label: "Invoice 1842 · 12 March" },
+        { id: "i9", label: "Account · H. Cole Joinery" },
         { id: "i1", label: "Oak worktop, 2.4 m · £186.00" },
         { id: "i2", label: "Fitting, half day · £140.00" },
         { id: "i3", label: "Splashback tiles · £64.50" },
-        { id: "hit", label: "Balance due · £248.50" },
-        { id: "i4", label: "Deposit received · £150.00" },
+        { id: "i7", label: "Delivery · £8.00" },
         { id: "i5", label: "Subtotal · £398.50" },
         { id: "i6", label: "VAT included · £66.42" },
-        { id: "i7", label: "Delivery · £8.00" },
-        { id: "i8", label: "Old quote total · £412.00" },
-        { id: "i9", label: "Account · H. Cole Joinery" },
-        { id: "i10", label: "Invoice 1842 · 12 March" }
-      ] : [
+        { id: "i4", label: "Deposit received · £150.00" },
+        { id: "hit", label: "Balance due · £248.50" }
+      ], [
+        { id: "i10", label: "Invoice 2207 · 4 April" },
+        { id: "i9", label: "Account · Marsh Plumbing" },
         { id: "i1", label: "Copper pipe, 18 m · £92.40" },
         { id: "i2", label: "Call-out · £75.00" },
         { id: "i3", label: "Valves, 4 · £38.00" },
-        { id: "hit", label: "Balance due · £96.40" },
-        { id: "i4", label: "Deposit received · £120.00" },
+        { id: "i7", label: "Parking · £11.00" },
         { id: "i5", label: "Subtotal · £216.40" },
         { id: "i6", label: "VAT included · £36.07" },
-        { id: "i7", label: "Parking · £11.00" },
-        { id: "i8", label: "Estimate · £240.00" },
-        { id: "i9", label: "Account · Marsh Plumbing" },
-        { id: "i10", label: "Invoice 2207 · 4 April" }
-      ];
+        { id: "i4", label: "Deposit received · £120.00" },
+        { id: "hit", label: "Balance due · £96.40" }
+      ]);
       return '<div class="shop dense" role="group" aria-label="Example invoice">' +
-        "<h3>Example invoice</h3>" + rows(list) + "</div>";
+        "<h3>Example invoice</h3>" + lines(list) + "</div>";
     },
     contract: function () {
-      var list = [
+      var list = pick([
         { id: "c1", label: "1. The fee is £1,800, payable in two parts." },
         { id: "c2", label: "2. Work starts on the Monday after the deposit clears." },
         { id: "hit", label: "3. Either side may end this agreement by writing, with one month's warning." },
@@ -130,9 +132,22 @@
         { id: "c9", label: "10. This summary is an example, not a real contract." },
         { id: "c10", label: "11. The trader holds public liability cover." },
         { id: "c11", label: "12. Photos of finished work may be shown, without the address." }
-      ];
+      ], [
+        { id: "c1", label: "1. The fee is £2,400, payable in three parts." },
+        { id: "c2", label: "2. Work starts on the Monday after the deposit clears." },
+        { id: "c3", label: "3. Extra work needs a written price before it starts." },
+        { id: "c4", label: "4. The client supplies access and parking." },
+        { id: "c5", label: "5. Delay caused by weather moves the finish date." },
+        { id: "c6", label: "6. Materials stay the trader's until the balance is paid." },
+        { id: "hit", label: "7. Either side may end this agreement by writing, with one month's warning." },
+        { id: "c7", label: "8. A snagging visit is included within 14 days." },
+        { id: "c8", label: "9. Disputes go first to a local mediator." },
+        { id: "c9", label: "10. This summary is an example, not a real contract." },
+        { id: "c10", label: "11. The trader holds public liability cover." },
+        { id: "c11", label: "12. Photos of finished work may be shown, without the address." }
+      ]);
       return '<div class="paper dense" role="group" aria-label="Example contract summary">' +
-        "<h3>Workshop refit · example summary</h3>" + rows(list) + "</div>";
+        "<h3>Workshop refit · example summary</h3>" + lines(list) + "</div>";
     },
     wholesale: function () {
       var a = variant % 2 === 0;
@@ -165,7 +180,7 @@
       ];
       return '<div class="menu dense" role="group" aria-label="Example wholesale list">' +
         "<h3>" + (a ? "Tuesday fruit pitch" : "Tuesday vegetable pitch") + " · example prices</h3>" +
-        rows(list) + "</div>";
+        lines(list) + "</div>";
     },
     missing: function () {
       var list = [
@@ -182,10 +197,10 @@
         { id: "m11", label: "Yard closes · 16:00" }
       ];
       return '<div class="notice dense" role="group" aria-label="Example collection notice">' +
-        "<h3>Covered market yard · example notice</h3>" + rows(list) + "</div>";
+        "<h3>Covered market yard · example notice</h3>" + lines(list) + "</div>";
     },
     agenda: function () {
-      var list = [
+      var list = pick([
         { id: "a1", label: "1. Apologies · chair" },
         { id: "a2", label: "2. Minutes of 3 February · agreed" },
         { id: "a3", label: "3. Stall fees · held at last year's rate" },
@@ -195,12 +210,21 @@
         { id: "a6", label: "7. Waste contract · renewal in September" },
         { id: "a7", label: "8. Christmas hours · draft circulated" },
         { id: "a8", label: "9. Any other business · none raised" },
-        { id: "a9", label: "10. Next meeting · 7 April, 18:30" },
-        { id: "a10", label: "Sunday trial · first raised in January" },
-        { id: "a11", label: "Fees · last changed two years ago" }
-      ];
+        { id: "a9", label: "10. Next meeting · 7 April, 18:30" }
+      ], [
+        { id: "a1", label: "1. Apologies · chair" },
+        { id: "a2", label: "2. Minutes of 3 March · agreed" },
+        { id: "a3", label: "3. Stall fees · held at last year's rate" },
+        { id: "a4", label: "4. Roof leak over aisle C · contractor booked" },
+        { id: "a5", label: "5. New trader applications · four received" },
+        { id: "hit", label: "6. Sunday trial · moved to the July meeting" },
+        { id: "a6", label: "7. Waste contract · renewal in September" },
+        { id: "a7", label: "8. Christmas hours · draft circulated" },
+        { id: "a8", label: "9. Any other business · none raised" },
+        { id: "a9", label: "10. Next meeting · 5 May, 18:30" }
+      ]);
       return '<div class="paper dense" role="group" aria-label="Example meeting agenda">' +
-        "<h3>Market traders · example agenda</h3>" + rows(list) + "</div>";
+        "<h3>Market traders · example agenda</h3>" + lines(list) + "</div>";
     },
     previewPage: function () {
       var list = [
@@ -212,7 +236,7 @@
       return '<div class="paper dense preview-page" role="group" aria-label="Example market note">' +
         "<h3>Covered market note · example page</h3>" +
         '<p class="fine">Example page. Not a real council note.</p>' +
-        rows(list) + "</div>";
+        lines(list) + "</div>";
     },
     previewPeek: function () {
       return '<div class="paper peek dense" id="peekPage">' +
@@ -231,7 +255,7 @@
         { id: "q3", label: "<strong>What it costs</strong><span>A bench session is £35. Materials are extra and priced on the day.</span>" }
       ];
       return '<div class="paper dense preview-page" role="group" aria-label="Example workshop note">' +
-        "<h3>Repair workshop · example page</h3>" + rows(list) + "</div>";
+        "<h3>Repair workshop · example page</h3>" + lines(list) + "</div>";
     },
     previewSkim: function () {
       return '<div class="paper peek dense" id="peekPage">' +
@@ -291,17 +315,15 @@
     deal: function () {
       var a = variant % 2 === 0;
       var steps = a ? [
-        { id: "s1", label: "Heads of terms agreed" },
         { id: "hit", label: "Lender asks for a new valuation" },
-        { id: "s2", label: "Survey comes back" },
-        { id: "s3", label: "Contracts exchanged" },
-        { id: "s4", label: "Completion" }
+        { id: "s2", label: "Survey finds damp in the roof" },
+        { id: "s3", label: "Buyer asks to delay exchange" },
+        { id: "s4", label: "Seller wants a later completion" }
       ] : [
-        { id: "s1", label: "Offer accepted" },
         { id: "hit", label: "Buyer asks for a roof report" },
-        { id: "s2", label: "Searches come back" },
-        { id: "s3", label: "Contracts exchanged" },
-        { id: "s4", label: "Keys handed over" }
+        { id: "s2", label: "Searches show a missing drain" },
+        { id: "s3", label: "Seller asks to delay exchange" },
+        { id: "s4", label: "Buyer wants the keys a week later" }
       ];
       return '<div class="timeline"><p class="fine">Example deal. Put the missing step back on the line.</p>' +
         '<div class="flow">' + (a
@@ -312,10 +334,10 @@
     process: function () {
       var steps = [
         { id: "hit", label: "Stall checks the stock" },
-        { id: "p1", label: "Buyer places the order" },
-        { id: "p2", label: "Buyer pays the deposit" },
-        { id: "p3", label: "Goods are released" },
-        { id: "p4", label: "Invoice is filed" }
+        { id: "p1", label: "Buyer asks for a later delivery" },
+        { id: "p2", label: "Stall sends the invoice" },
+        { id: "p3", label: "Buyer confirms the price" },
+        { id: "p4", label: "Stall books a courier" }
       ];
       return '<div class="timeline"><p class="fine">Example trade flow. Fill the gap.</p>' +
         '<div class="flow"><span>Order in</span><span class="gap">?</span><span>Deposit</span><span>Release</span></div>' +
@@ -371,50 +393,50 @@
   }
 
   rounds = [
-    { type: "Scanning", kind: "created", prompt: "Which running arrival is the earliest one before 9?", answer: "hit", html: created.timetable, why: "The earlier York and Cardiff arrivals are cancelled. The Sheffield and Exeter departures are not arrivals. The running arrival before 9 is the one to tap." },
-    { type: "Scanning", kind: "photo", prompt: "Read the board. Then choose the weekday that closes earliest.", answer: "hit", viewThenChoose: true, choices: [
-      { id: "hit", label: "Thursday, 1:00 pm" }, { id: "c1", label: "Wednesday, 5:00 pm" }, { id: "c2", label: "Friday, 5:00 pm" }, { id: "c3", label: "Saturday, 1:00 pm" }
+    { type: "Scanning", kind: "created", prompt: function () { return pick("Earliest running arrival from York?", "Earliest running arrival from Exeter?"); }, answer: "hit", html: created.timetable, why: function () { return pick("York at 08:12 is cancelled. The next running York arrival is 08:41.", "Exeter at 08:44 is cancelled. The next running Exeter arrival is 09:03."); } },
+    { type: "Scanning", kind: "photo", prompt: "When does Alsager Library close on Wednesday?", answer: "hit", viewThenChoose: true, choices: [
+      { id: "hit", label: "5:00 pm" }, { id: "c1", label: "6:00 pm" }, { id: "c2", label: "1:00 pm" }, { id: "c3", label: "10:00 am" }
     ], html: function () {
       return photo("assets/photos/alsager-library.jpg", "Alsager Library opening times", null);
-    }, credit: creditAlsager(), why: "Thursday closes at 1:00 pm. Saturday also closes at 1:00 pm, but the question asks for a weekday." },
-    { type: "Preview", kind: "created", prompt: "A trader asks whether the weekly charge went up. Which part answers that?", answer: "hit", html: created.previewPage, why: "The rent section says the pitch charge stayed at £42. The new cost is only the optional socket." },
-    { type: "Scanning", kind: "photo", prompt: "Read the special. Then choose its price.", answer: "hit", viewThenChoose: true, choices: [
-      { id: "hit", label: "21,00 / 26,00" }, { id: "c1", label: "16,00" }, { id: "c2", label: "21,00" }, { id: "c3", label: "26,00" }
+    }, credit: creditAlsager(), why: "Wednesday closes at 5:00 pm. Tuesday closes at 6:00 pm." },
+    { type: "Preview", kind: "created", prompt: "Did the weekly pitch charge go up? Which part says?", answer: "hit", html: created.previewPage, why: "The rent section says the pitch charge stayed at £42." },
+    { type: "Scanning", kind: "photo", prompt: "What price is printed for Scoglio?", answer: "hit", viewThenChoose: true, choices: [
+      { id: "hit", label: "21,00 / 26,00" }, { id: "c1", label: "16,00" }, { id: "c2", label: "18,00 / 22,00" }, { id: "c3", label: "24,00 / 28,00" }
     ], html: function () {
       return photo("assets/photos/crocodile-menu.jpg", "Crocodile Cafe specials menu", null, 170);
-    }, credit: '<a href="https://commons.wikimedia.org/wiki/File:Menu_of_Crocodile_Cafe,_Saltdean_(5)_2024-08-20.jpg">Crocodile Cafe menu</a> · Andy Li · CC0 · cropped', why: "Scoglio is 21,00 / 26,00. The burrata above it is 16,00." },
+    }, credit: '<a href="https://commons.wikimedia.org/wiki/File:Menu_of_Crocodile_Cafe,_Saltdean_(5)_2024-08-20.jpg">Crocodile Cafe menu</a> · Andy Li · CC0 · cropped', why: "Scoglio is printed as 21,00 / 26,00. Burrata cheese is 16,00." },
     { type: "Memory palace", kind: "created", prompt: "Place each item on the route. Then you will walk it back.", answer: "palace", html: function () { return created.palace("place", {}); }, palace: true, why: "The route only works if each item stays where you put it." },
-    { type: "Scanning", kind: "created", prompt: "After the deposit, what is still owed?", answer: "hit", html: created.invoice, why: "The balance due is the subtotal minus the deposit. The old quote and the subtotal are not the amount still owed." },
-    { type: "Scanning", kind: "photo", prompt: "Read the weekday times. Then choose the first departure from Ventnor Boots.", answer: "hit", viewThenChoose: true, choices: [
-      { id: "hit", label: "0945" }, { id: "c1", label: "1045" }, { id: "c2", label: "0949" }, { id: "c3", label: "1145" }
+    { type: "Scanning", kind: "created", prompt: "What is still owed?", answer: "hit", html: created.invoice, why: function () { return pick("The balance due is £248.50.", "The balance due is £96.40."); } },
+    { type: "Scanning", kind: "photo", prompt: "What is the second weekday departure from Ventnor Boots?", answer: "hit", viewThenChoose: true, choices: [
+      { id: "hit", label: "1045" }, { id: "c1", label: "0945" }, { id: "c2", label: "1145" }, { id: "c3", label: "1049" }
     ], html: function () {
       return photo("assets/photos/ventnor-bus.jpg", "Ventnor route 31 timetable", null, 140);
-    }, credit: '<a href="https://commons.wikimedia.org/wiki/File:Ventnor_Boots_bus_stop_route_31_timetable_in_December_2011.JPG">Ventnor Boots route 31 timetable</a> · Editor5807 · CC BY-SA 3.0 · cropped', why: "The Ventnor Boots row starts at 0945. 0949 is the next stop, not the first departure from Boots." },
+    }, credit: '<a href="https://commons.wikimedia.org/wiki/File:Ventnor_Boots_bus_stop_route_31_timetable_in_December_2011.JPG">Ventnor Boots route 31 timetable</a> · Editor5807 · CC BY-SA 3.0 · cropped', why: "Ventnor Boots departs at 0945, then 1045, then 1145. 1049 is Upper Bonchurch." },
     { type: "Recall", kind: "created", prompt: "Read the deal. Then put back the step that delayed completion.", answer: "hit", passage: function () {
       return variant % 2 === 0
         ? "Example only. North Quay agreed heads of terms on 3 March. The survey came back on 18 March. On 26 March the lender asked for a fresh valuation, so exchange waited until 2 April. Completion moved to 29 April."
         : "Example only. The offer on Mill Lane was accepted on 6 May. Searches came back on 20 May. On 28 May the buyer asked for a roof report, so exchange waited until 11 June. The keys were handed over on 3 July.";
-    }, html: created.deal, why: "Completion slipped because of the extra check after the survey or searches, before exchange." },
-    { type: "Scanning", kind: "photo", prompt: "Read the sign. Then choose the Saturday hours.", answer: "hit", viewThenChoose: true, choices: [
+    }, html: created.deal, why: function () { return pick("The lender asked for a fresh valuation on 26 March, so exchange waited until 2 April.", "The buyer asked for a roof report on 28 May, so exchange waited until 11 June."); } },
+    { type: "Scanning", kind: "photo", prompt: "What are the Saturday hours on the Penzance sign?", answer: "hit", viewThenChoose: true, choices: [
       { id: "hit", label: "10.00am – 1.00pm" }, { id: "c1", label: "9.00am – 5.00pm" }, { id: "c2", label: "9.00am – 1.00pm" }, { id: "c3", label: "10.00am – 5.00pm" }
     ], html: function () {
       return photo("assets/photos/penzance-library.jpg", "Penzance library sign", null);
-    }, credit: '<a href="https://commons.wikimedia.org/wiki/File:Penzance_library_sign_(33226076648).jpg">Penzance library sign</a> · Libraries Team / Sheila Bennet, DCMS · CC BY 2.0 · cropped', why: "Saturday is 10.00am – 1.00pm. Monday to Friday is 9.00am – 5.00pm." },
-    { type: "Preview", kind: "created", prompt: "Look for 6 seconds. Then pick the gist.", answer: "late", peek: 6000, html: created.previewPeek, gist: true, why: "The trial keeps independent shops open until 8 pm on Thursdays. The supermarket is outside it, and the last bus still leaves at 7:40." },
-    { type: "Scanning", kind: "created", prompt: "Which clause lets the job stop without a breach?", answer: "hit", html: created.contract, why: "Clause 3 lets either side end the agreement in writing, with a month's warning." },
+    }, credit: '<a href="https://commons.wikimedia.org/wiki/File:Penzance_library_sign_(33226076648).jpg">Penzance library sign</a> · Libraries Team / Sheila Bennet, DCMS · CC BY 2.0 · cropped', why: "The sign gives Saturday as 10.00am – 1.00pm. Monday to Friday is 9.00am – 5.00pm." },
+    { type: "Preview", kind: "created", prompt: "Pick the gist.", answer: "late", peek: 14000, html: created.previewPeek, gist: true, why: "Independent shops may stay open until 8 pm on Thursdays. The supermarket is not in the trial." },
+    { type: "Scanning", kind: "created", prompt: "Which clause lets either side end the job?", answer: "hit", html: created.contract, why: function () { return pick("Clause 3 lets either side end the agreement in writing, with one month's warning.", "Clause 7 lets either side end the agreement in writing, with one month's warning."); } },
     { type: "Scanning", kind: "photo", prompt: "Tap the weekday hours.", answer: "hit", html: function () {
       return photo("assets/photos/garden-cafe.jpg", "Garden Cafe opening hours", { x: 16, y: 46, w: 68, h: 28 });
     }, credit: '<a href="https://commons.wikimedia.org/wiki/File:Menu_of_The_Garden_Caf%C3%A9_2023-05-21.jpg">The Garden Café board</a> · Andy Li · CC0 · cropped', why: "Monday to Friday is 8 to 4.30. Saturday and Sunday hours are not written." },
     { type: "Recall", kind: "created", prompt: "Read the flow. Then fill the missing step.", answer: "hit", passage: "Example only. A market buyer places the order. The stall then checks that the stock is there. Only after that does the buyer pay the deposit. The goods are released once the deposit shows.", html: created.process, why: "The stall checks stock after the order and before the deposit." },
-    { type: "Scanning", kind: "created", prompt: "Which collection is missing from this yard notice?", answer: "none", html: created.missing, why: "The notice runs from Monday to Saturday. It never gives a Sunday collection." },
+    { type: "Scanning", kind: "created", prompt: "When is glass collected on Sunday?", answer: "none", html: created.missing, why: "The notice lists Monday glass and cans. It gives no Sunday collection." },
     { type: "Scanning", kind: "photo", prompt: "Tap the Piccadilly line.", answer: "none", html: function () {
       return photo("assets/photos/mile-end.jpg", "Mile End Underground signs", null);
     }, credit: '<a href="https://commons.wikimedia.org/wiki/File:Mile_End_Underground_signs.jpg">Mile End Underground signs</a> · Colin McLaughlin · CC0 · cropped', why: "The photo shows Mile End and Underground, not the Piccadilly line." },
     { type: "Preview", kind: "created", prompt: "You need the rule for moving a booking. Which part holds it?", answer: "hit", html: created.previewAsk, why: "The change rule sits under If plans change: one move, up to 48 hours before." },
-    { type: "Scanning", kind: "created", prompt: "Which pack beats the loose price for the same goods?", answer: "hit", html: created.wholesale, why: "Compare the crate price with the loose price per kilo. One crate comes out cheaper." },
+    { type: "Scanning", kind: "created", prompt: "Which pack is cheaper per kilo than buying loose?", answer: "hit", html: created.wholesale, why: function () { return pick("The Bramley crate is £11.00 for 10 kg, which is £1.10 a kg. Loose Bramleys are £1.40 a kg.", "The Charlotte sack is £6.50 for 10 kg, which is £0.65 a kg. Loose Charlottes are £0.90 a kg."); } },
     { type: "Recall", kind: "created", prompt: "Read the note. Then say who the Sunday trial covers.", answer: "hit", passage: "Example only. The council will trial Sunday trading in the covered market from June, but only for food stalls. Craft stalls stay closed on Sundays until a review in September.", html: created.briefing, why: "The June trial is for food stalls. Craft stalls stay closed until the September review." },
-    { type: "Scanning", kind: "created", prompt: "Which item was put off until a later meeting?", answer: "hit", html: created.agenda, why: "The Sunday trial was moved to the June meeting. It was first raised in January, which is not the same thing." },
-    { type: "Preview", kind: "created", prompt: "Look for 6 seconds. Then pick the gist.", answer: "price", peek: 6000, html: created.previewSkim, gist: true, why: "Landings fell, but the price per box rose. Cafes are buying later, and the ice plant is the repair worry." }
+    { type: "Scanning", kind: "created", prompt: "Which item was put off to a later meeting?", answer: "hit", html: created.agenda, why: function () { return pick("Item 4 moves the Sunday trial to the June meeting.", "Item 6 moves the Sunday trial to the July meeting."); } },
+    { type: "Preview", kind: "created", prompt: "Pick the gist.", answer: "price", peek: 14000, html: created.previewSkim, gist: true, why: "Fewer boxes landed, but the price per box rose." }
   ];
 
   function intro() {
@@ -464,7 +486,7 @@
     app.innerHTML = '<div class="vd-top"><p class="vd-kicker">' + esc(r.type) + " · " + n + " / " + BLOCK +
       " · session " + (Math.floor(i / BLOCK) + 1) +
       '</p><span class="fine" id="vdTimer">0:00</span></div>' +
-      '<p class="vd-prompt">' + esc(r.prompt) + "</p>" + extra +
+      '<p class="vd-prompt">' + esc(typeof r.prompt === "function" ? r.prompt() : r.prompt) + "</p>" + extra +
       '<div class="vd-stage" id="vdStage">' + (pass || r.peek ? "" : body) + "</div>" +
       (r.gist || r.palace || r.passage ? "" : '<div class="btnrow"><button type="button" class="btn" id="vdNone">Not here</button></div>') +
       '<div id="vdFb"></div>';
@@ -592,7 +614,8 @@
     var more = i + 1 < rounds.length;
     var label = !more ? "See score" : endBlock ? "Session score" : "Next";
     var fb = document.getElementById("vdFb");
-    fb.innerHTML = '<div class="fb ' + (ok ? "ok" : "bad") + '">' + (ok ? "Yes." : "Not that.") + " " + esc(extra || r.why) +
+    var why = typeof r.why === "function" ? r.why() : r.why;
+    fb.innerHTML = '<div class="fb ' + (ok ? "ok" : "bad") + '">' + (ok ? "Yes." : "Not that.") + " " + esc(extra || why) +
       "</div>" + (r.credit ? '<p class="credit">' + r.credit + "</p>" : "") +
       '<button type="button" class="btn primary big" id="vdNext">' + label + "</button>";
     var next = document.getElementById("vdNext");

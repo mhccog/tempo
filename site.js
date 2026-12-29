@@ -214,18 +214,21 @@
       '<div class="range" aria-label="Typical adult reading range">' +
       '<div class="track"></div><div class="band" style="left:25%;width:48.3%"></div>' +
       '<div class="mark" style="left:46%"></div><div class="lab up" style="left:46%">238</div>' +
-      '<div class="mark" style="left:53.3%"></div><div class="lab" style="left:62%">260</div>' +
+      '<div class="mark" style="left:53.3%"></div><div class="lab" style="left:53.3%">260</div>' +
       '<div class="lab" style="left:25%">175</div><div class="lab" style="left:73.3%">320</div>' +
       "</div>" +
       '<p class="fine">Most adults fall between about 175 and 320 wpm. Averages: 238 non-fiction, 260 fiction (Brysbaert, 2019). [1]</p>' +
       '<div class="eyes" style="margin-top:14px">' +
       "<strong>How eyes move</strong>" +
       '<svg class="eyesvg" viewBox="0 0 340 128" role="img" aria-label="Eyes jump from word to word, pause, and sometimes look back">' +
-      '<text x="12" y="22" font-size="14" fill="#1d1d1f">The harbour lights come on</text>' +
-      '<circle cx="28" cy="52" r="5" fill="#059669"/><circle cx="108" cy="52" r="5" fill="#059669"/><circle cx="188" cy="52" r="5" fill="#059669"/><circle cx="278" cy="52" r="5" fill="#059669"/>' +
-      '<path d="M36 52h64" stroke="#059669" stroke-width="2"/><path d="M116 52h64" stroke="#059669" stroke-width="2"/>' +
-      '<path d="M196 52h74" stroke="#059669" stroke-width="2"/>' +
-      '<path d="M180 68c-22 18-58 18-80 0" fill="none" stroke="#d97706" stroke-width="2"/>' +
+      '<text x="36" y="28" text-anchor="middle" font-size="13" fill="#1d1d1f">The</text>' +
+      '<text x="108" y="28" text-anchor="middle" font-size="13" fill="#1d1d1f">harbour</text>' +
+      '<text x="188" y="28" text-anchor="middle" font-size="13" fill="#1d1d1f">lights</text>' +
+      '<text x="268" y="28" text-anchor="middle" font-size="13" fill="#1d1d1f">come on</text>' +
+      '<circle cx="36" cy="52" r="5" fill="#059669"/><circle cx="108" cy="52" r="5" fill="#059669"/><circle cx="188" cy="52" r="5" fill="#059669"/><circle cx="268" cy="52" r="5" fill="#059669"/>' +
+      '<path d="M44 52h56" stroke="#059669" stroke-width="2"/><path d="M116 52h64" stroke="#059669" stroke-width="2"/>' +
+      '<path d="M196 52h64" stroke="#059669" stroke-width="2"/>' +
+      '<path d="M180 68c-22 18-50 18-72 0" fill="none" stroke="#d97706" stroke-width="2"/>' +
       '<text x="12" y="104" font-size="13" fill="#3a3a3c">Green: jump, then a pause of about 250 ms</text>' +
       '<text x="12" y="122" font-size="13" fill="#3a3a3c">Amber: look back, 10–15% of eye movements</text>' +
       "</svg>" +
