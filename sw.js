@@ -1,5 +1,5 @@
 /* Tempo service worker. BUMP THE CACHE NAME ON EVERY DEPLOY (e.g. tempo-v1 -> tempo-v2). */
-const CACHE = "tempo-v2";
+const CACHE = "tempo-v8";
 const ASSETS = [
   "./",
   "./app.js",
@@ -7,6 +7,12 @@ const ASSETS = [
   "./apps.html",
   "./assets/expansion-map.mmd",
   "./assets/expansion-map.png",
+  "./assets/photos/alsager-library.jpg",
+  "./assets/photos/crocodile-menu.jpg",
+  "./assets/photos/garden-cafe.jpg",
+  "./assets/photos/mile-end.jpg",
+  "./assets/photos/penzance-library.jpg",
+  "./assets/photos/ventnor-bus.jpg",
   "./baseline-test.html",
   "./content/README.md",
   "./content/apps-and-tools.md",
@@ -36,6 +42,7 @@ const ASSETS = [
   "./plan.html",
   "./progress.html",
   "./progress.js",
+  "./site.js",
   "./repos.html",
   "./research-speed-reading.html",
   "./review-capiomind-pace.html",
@@ -44,7 +51,9 @@ const ASSETS = [
   "./store.js",
   "./styles.css",
   "./test.js",
-  "./videos.html"
+  "./videos.html",
+  "./visuals.html",
+  "./visuals.js"
 ];
 
 self.addEventListener("install", (event) => {
