@@ -214,36 +214,42 @@
       '<div class="range" aria-label="Typical adult reading range">' +
       '<div class="track"></div><div class="band" style="left:25%;width:48.3%"></div>' +
       '<div class="mark" style="left:46%"></div><div class="lab up" style="left:46%">238</div>' +
-      '<div class="mark" style="left:53.3%"></div><div class="lab" style="left:53.3%">260</div>' +
+      '<div class="mark" style="left:53.3%"></div><div class="lab" style="left:62%">260</div>' +
       '<div class="lab" style="left:25%">175</div><div class="lab" style="left:73.3%">320</div>' +
       "</div>" +
       '<p class="fine">Most adults fall between about 175 and 320 wpm. Averages: 238 non-fiction, 260 fiction (Brysbaert, 2019). [1]</p>' +
-      '<div class="verdicts">' +
-      '<div class="vchip"><b>✅</b><span>200–300 wpm is supported.</span></div>' +
-      '<div class="vchip"><b>❌</b><span>“You don’t read fast” is not supported.</span></div>' +
-      '<div class="vchip"><b>❌</b><span>Silence the inner voice: not supported as a fix.</span></div>' +
-      '<div class="vchip"><b>🟡</b><span>Eye movements matter, but they are a small slice of reading time.</span></div>' +
-      '<div class="vchip"><b>🟡</b><span>500–1,000+ wpm with full understanding is not supported.</span></div>' +
-      "</div>" +
       '<div class="eyes" style="margin-top:14px">' +
       "<strong>How eyes move</strong>" +
-      '<svg class="eyesvg" viewBox="0 0 320 108" role="img" aria-label="Eyes jump from word to word, pause, and sometimes look back">' +
-      '<text x="16" y="28" font-size="13" fill="#1d1d1f">The harbour lights come on</text>' +
-      '<circle cx="28" cy="48" r="5" fill="#059669"/><circle cx="92" cy="48" r="5" fill="#059669"/><circle cx="156" cy="48" r="5" fill="#059669"/><circle cx="230" cy="48" r="5" fill="#059669"/>' +
-      '<path d="M34 48h52" stroke="#059669" stroke-width="2"/><path d="M98 48h52" stroke="#059669" stroke-width="2"/>' +
-      '<path d="M162 48h62" stroke="#059669" stroke-width="2"/>' +
-      '<path d="M150 62c-18 16-48 16-66 0" fill="none" stroke="#d97706" stroke-width="2"/>' +
-      '<text x="16" y="96" font-size="13" fill="#3a3a3c">jump · pause ~250 ms · look back 10–15%</text>' +
+      '<svg class="eyesvg" viewBox="0 0 340 128" role="img" aria-label="Eyes jump from word to word, pause, and sometimes look back">' +
+      '<text x="12" y="22" font-size="14" fill="#1d1d1f">The harbour lights come on</text>' +
+      '<circle cx="28" cy="52" r="5" fill="#059669"/><circle cx="108" cy="52" r="5" fill="#059669"/><circle cx="188" cy="52" r="5" fill="#059669"/><circle cx="278" cy="52" r="5" fill="#059669"/>' +
+      '<path d="M36 52h64" stroke="#059669" stroke-width="2"/><path d="M116 52h64" stroke="#059669" stroke-width="2"/>' +
+      '<path d="M196 52h74" stroke="#059669" stroke-width="2"/>' +
+      '<path d="M180 68c-22 18-58 18-80 0" fill="none" stroke="#d97706" stroke-width="2"/>' +
+      '<text x="12" y="104" font-size="13" fill="#3a3a3c">Green: jump, then a pause of about 250 ms</text>' +
+      '<text x="12" y="122" font-size="13" fill="#3a3a3c">Amber: look back, 10–15% of eye movements</text>' +
       "</svg>" +
       '<p class="fine">Eye movements take no more than about 10% of reading time. [2][3][4]</p>' +
       "</div>" +
-      '<p class="fine">Speed and understanding trade off. An illustrative sketch, not measured data: as speed rises, comprehension usually falls. [2][3]</p>' +
-      '<svg class="trade" viewBox="0 0 320 140" role="img" aria-label="Illustrative speed and comprehension trade-off">' +
-      '<text x="16" y="16" font-size="11" fill="#6e6e73">more understood</text>' +
-      '<polyline points="24,36 90,44 150,58 210,84 290,108" fill="none" stroke="#059669" stroke-width="3"/>' +
-      '<text x="24" y="132" font-size="11" fill="#6e6e73">slower</text>' +
-      '<text x="250" y="132" font-size="11" fill="#6e6e73">faster</text>' +
+      '<p class="fine">Illustrative sketch, not measured data. As speed rises, comprehension usually falls. [2][3]</p>' +
+      '<svg class="trade" viewBox="0 0 340 150" role="img" aria-label="Illustrative speed and comprehension trade-off">' +
+      '<text x="12" y="16" font-size="12" fill="#6e6e73">More understood</text>' +
+      '<text x="12" y="118" font-size="12" fill="#6e6e73">Less understood</text>' +
+      '<polyline points="28,36 100,46 168,62 236,90 312,112" fill="none" stroke="#059669" stroke-width="3"/>' +
+      '<text x="28" y="142" font-size="12" fill="#6e6e73">Slower</text>' +
+      '<text x="286" y="142" font-size="12" fill="#6e6e73">Faster</text>' +
       "</svg>" +
+      '<div class="verdicts">' +
+      '<div class="vrow"><span>Most people read 200–300 wpm</span><b class="badge ok">Supported</b></div>' +
+      '<div class="vrow"><span>“You think you read fast? You don’t.”</span><b class="badge no">Not supported</b></div>' +
+      '<div class="vrow"><span>“Subvocalization holds you back”</span><b class="badge no">Not supported as a fix</b></div>' +
+      '<div class="vrow"><span>“Slow eye movements hold you back”</span><b class="badge mix">Partly supported</b></div>' +
+      '<div class="vrow"><span>“Your brain can handle way more”</span><b class="badge mix">Partly supported</b></div>' +
+      '<div class="vrow"><span>“You don’t actually need to speak words in your head”</span><b class="badge no">Not supported</b></div>' +
+      '<div class="vrow"><span>Flashing-word apps stop the internal voice</span><b class="badge no">Not supported</b></div>' +
+      '<div class="vrow"><span>“Within a few weeks you’ll double your reading speed”</span><b class="badge no">Not supported as full reading</b></div>' +
+      '<div class="vrow"><span>“With practice you can reach 500–1,000+ wpm”</span><b class="badge mix">Partly on speed, not on understanding</b></div>' +
+      "</div>" +
       '<div class="help-tiles" style="margin-top:12px">' +
       "<div><strong>Vocabulary</strong><span>Familiar words are read faster. [2]</span></div>" +
       "<div><strong>Background</strong><span>Knowing the topic helps. [2]</span></div>" +
@@ -313,18 +319,27 @@
       btn.type = "button";
       btn.textContent = b.dataset.day;
       btn.addEventListener("click", function () {
-        b.checked = !b.checked;
-        b.dispatchEvent(new Event("change"));
+        showDay(b);
         paint();
-        var day = b.closest(".day");
-        if (day) day.scrollIntoView({ block: "center", behavior: "smooth" });
       });
       path.appendChild(btn);
     });
+    var detail = document.createElement("div");
+    detail.className = "plan-day";
+    detail.id = "planDay";
+    var selected = null;
+    function showDay(b) {
+      selected = b;
+      var task = b.closest(".day");
+      var text = task ? task.querySelector(".dt") : null;
+      detail.innerHTML = "<strong>Day " + b.dataset.day + "</strong><p>" + (text ? text.innerHTML : "") + "</p>";
+      paint();
+    }
     function paint() {
       var firstOpen = null;
       boxes.forEach(function (b, idx) {
         path.children[idx].classList.toggle("done", b.checked);
+        path.children[idx].classList.toggle("picked", b === selected);
         if (!b.checked && firstOpen === null) firstOpen = idx;
       });
       Array.prototype.forEach.call(path.children, function (c) { c.classList.remove("now"); });
@@ -332,7 +347,13 @@
     }
     boxes.forEach(function (b) { b.addEventListener("change", paint); });
     var bar = document.querySelector(".planbar");
-    if (bar) bar.appendChild(path);
+    if (bar) {
+      bar.appendChild(path);
+      bar.appendChild(detail);
+    }
+    var start = null;
+    boxes.forEach(function (b) { if (!start && !b.checked) start = b; });
+    showDay(start || boxes[0]);
     paint();
   }
 
