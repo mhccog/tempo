@@ -354,11 +354,24 @@
     }
   };
 
+  var PHOTO_SIZE = {
+    "assets/photos/alsager-library.jpg": [1000, 952],
+    "assets/photos/crocodile-menu.jpg": [1000, 389],
+    "assets/photos/ventnor-bus.jpg": [1000, 232],
+    "assets/photos/penzance-library.jpg": [807, 260],
+    "assets/photos/garden-cafe.jpg": [700, 758],
+    "assets/photos/mile-end.jpg": [1075, 768]
+  };
+
   function photo(src, alt, hit, zoom) {
     var box = hit
       ? '<button type="button" class="photo-hit" data-id="hit" data-x="' + hit.x + '" data-y="' + hit.y + '" data-w="' + hit.w + '" data-h="' + hit.h + '" aria-label="Answer row"></button>'
       : "";
-    return '<div class="photo-wrap"' + (zoom ? ' data-zoom="' + zoom + '"' : "") + '><div class="photo-stage"><img src="' + src + '" alt="' + esc(alt) + '">' + box + "</div></div>" +
+    var size = PHOTO_SIZE[src] || [];
+    var dim = size.length ? ' width="' + size[0] + '" height="' + size[1] + '"' : "";
+    var webp = src.replace(/\.jpg$/i, ".webp");
+    var avif = src.replace(/\.jpg$/i, ".avif");
+    return '<div class="photo-wrap"' + (zoom ? ' data-zoom="' + zoom + '"' : "") + '><div class="photo-stage"><picture><source type="image/avif" srcset="' + avif + '"><source type="image/webp" srcset="' + webp + '"><img src="' + src + '" alt="' + esc(alt) + '"' + dim + ' decoding="async"></picture>' + box + "</div></div>" +
       (zoom ? '<p class="fine photo-pan">Swipe the photo to see the rest.</p>' : "");
   }
 

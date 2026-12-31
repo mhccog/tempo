@@ -10,7 +10,7 @@
 
 ## Before every deploy
 1. **Bump the service worker cache name** in `sw.js`: `const CACHE = "tempo-v1";` becomes `tempo-v2`, then `tempo-v3`, and so on. If you skip this, phones that saved the site may keep showing old files.
-2. If you add or rename a file, add it to the `ASSETS` list in `sw.js` too, so it works offline.
+2. If you add or rename a file, add it to the `SHELL` or `WARM` list in `sw.js` too, so it works offline.
 3. If you change the content, the pages are generated from `content/` (copies of Tempo's research files) by the build script kept outside this repo. That script is optional: the site itself is plain static files.
 
 ## Deploy steps (for later updates)
