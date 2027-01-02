@@ -1,6 +1,4 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
+<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
@@ -10,32 +8,34 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style id="tempo-critical">html,body{background:#f5f5f7;color:#1d1d1f;margin:0}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}</style>
+<link rel="preload" href="styles.css" as="style">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="repos.html">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="top-in"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">T</span><span>Tempo</span></a><nav class="topnav" aria-label="Sections"><a href="index.html">Home</a><a href="evidence.html">Evidence</a><a href="drills.html">Test</a><a href="plan.html">Plan</a><a href="progress.html">Progress</a><a href="videos.html">Videos</a><a href="apps.html">Apps</a><a href="map.html">Map</a><a href="repos.html" aria-current="page">Repos</a><a href="social.html">Social</a></nav></div></header>
-<nav class="bottom" aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/></svg><span>Home</span></a><a href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg><span>Evidence</span></a><a href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><span>Test</span></a><a href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Plan</span></a><a href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="m7 15 4-5 3 3 5-7"/></svg><span>Progress</span></a><button type="button" id="moreBtn" aria-expanded="false" aria-controls="moreSheet" class="is-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>More</span></button></nav>
-<div class="sheet-bg" id="sheetBg" hidden></div>
-<div class="sheet" id="moreSheet" role="dialog" aria-label="More sections" hidden><div class="grab"></div><div class="sheet-grid"><a href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9 4.5 3-4.5 3z"/></svg><span>Videos</span></a><a href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Apps</span></a><a href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><span>Map</span></a><a href="repos.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>Repos</span></a><a href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"/></svg><span>Social</span></a><a href="review-capiomind-pace.html"><span>Reel review</span></a><a href="research-speed-reading.html"><span>Research notes</span></a><a href="baseline-test.html"><span>Baseline test (written)</span></a></div></div>
+<header class="top"><div class="top-in"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">T</span><span>Tempo</span></a><nav class="topnav" aria-label="Sections"><a href="index.html">Home</a><a href="evidence.html">Evidence</a><a href="drills.html">Test</a><a href="visuals.html">Visuals</a><a href="plan.html">Plan</a><a href="progress.html">Progress</a><a href="videos.html">Videos</a><a href="apps.html">Apps</a><a href="map.html">Map</a><a href="repos.html" aria-current="page">Repos</a><a href="social.html">Social</a></nav></div></header>
+<nav class="bottom" aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M5.5 10v10h13V10"></path></svg><span>Home</span></a><a href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"></path></svg><span>Evidence</span></a><a href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M9.5 2.5h5"></path></svg><span>Test</span></a><a href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><span>Plan</span></a><a href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"></path><path d="M4 20h16"></path><path d="m7 15 4-5 3 3 5-7"></path></svg><span>Progress</span></a><button type="button" id="moreBtn" aria-expanded="false" aria-controls="moreSheet" class="is-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"></circle><circle cx="12" cy="12" r="1.6"></circle><circle cx="19" cy="12" r="1.6"></circle></svg><span>More</span></button></nav>
+<div class="sheet-bg" id="sheetBg" hidden=""></div>
+<div class="sheet" id="moreSheet" role="dialog" aria-label="More sections" hidden=""><div class="grab"></div><div class="sheet-grid"><a href="visuals.html"><span>Visual drills</span></a><a href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m10.5 9 4.5 3-4.5 3z"></path></svg><span>Videos</span></a><a href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"></rect><rect x="13" y="4" width="7" height="7" rx="2"></rect><rect x="4" y="13" width="7" height="7" rx="2"></rect><rect x="13" y="13" width="7" height="7" rx="2"></rect></svg><span>Apps</span></a><a href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"></path><path d="M9 4v14M15 6v14"></path></svg><span>Map</span></a><a href="repos.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"></path></svg><span>Repos</span></a><a href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"></path></svg><span>Social</span></a><a href="review-capiomind-pace.html"><span>Reel review</span></a><a href="research-speed-reading.html"><span>Research notes</span></a><a href="baseline-test.html"><span>Baseline test (written)</span></a></div></div>
 <main id="main" class="wrap">
-<div class="page-head"><p class="eyebrow">Repos</p><h1>Repos</h1></div>
-<div class="card intro"><p><em>Draft 16 Dec 2026. Found with <code>fr repos</code>. Stars and last push are as reported by <code>fr repos --check</code> or the search listing on 16 Dec 2026.</em></p>
+<div class="page-head"><p class="eyebrow">Repos</p><h1>Repos</h1></div><section class="card"><h2>Browse</h2><div class="filters" id="catFilters"><button type="button" data-f="all" class="on">All</button><button type="button" data-f="ok">Supported / worth using</button><button type="button" data-f="mix">Mixed</button><button type="button" data-f="no">Not supported</button></div><label class="kindpick" id="catKinds">Kind <select id="catKind"><option value="all">All kinds</option><option value="A. RSVP and speed readers">A. RSVP and speed readers</option><option value="B. Bionic / fixation-style readers">B. Bionic / fixation-style readers</option><option value="C. Reading-speed tests">C. Reading-speed tests</option><option value="D. Spaced repetition and Anki add-ons">D. Spaced repetition and Anki add-ons</option><option value="E. Memory palace and mnemonics">E. Memory palace and mnemonics</option><option value="F. Eye-tracking reading research code and data">F. Eye-tracking reading research code and data</option><option value="G. E-book readers (reading more, which does help)">G. E-book readers (reading more, which does help)</option></select></label><p class="fine" id="catEmpty" hidden="">No cards match these filters.</p><div class="cards" id="catCards"><article class="pcard" data-rate="ok" data-cat="A. RSVP and speed readers"><h3><a href="https://github.com/DavideWiest/LetoReader" target="_blank" rel="noopener">DavideWiest/LetoReader</a></h3><p class="meta">A. RSVP and speed readers</p><p class="meta"><span class="rate ok">✅ Yes, in a browser</span></p><p>320 stars</p><p>Free self-hostable speed reader. RSVP chunking, pacing, highlighting. Local storage only.</p></article><article class="pcard" data-rate="ok" data-cat="A. RSVP and speed readers"><h3><a href="https://github.com/sami-29/speeedy" target="_blank" rel="noopener">sami-29/speeedy</a></h3><p class="meta">A. RSVP and speed readers</p><p class="meta"><span class="rate ok">✅ Yes</span></p><p>70 stars</p><p>RSVP reader for PDFs and EPUBs. Fixed focal point. OpenDyslexic support.</p></article><article class="pcard" data-rate="mix" data-cat="A. RSVP and speed readers"><h3><a href="https://github.com/karpushchenko/fastreader.koplugin" target="_blank" rel="noopener">karpushchenko/fastreader.koplugin</a></h3><p class="meta">A. RSVP and speed readers</p><p class="meta"><span class="rate mix">🟡 Only on a KOReader device</span></p><p>52 stars</p><p>RSVP plugin for KOReader e-readers.</p></article><article class="pcard" data-rate="mix" data-cat="A. RSVP and speed readers"><h3><a href="https://github.com/daniel-pimenta-cc/ledor" target="_blank" rel="noopener">daniel-pimenta-cc/ledor</a></h3><p class="meta">A. RSVP and speed readers</p><p class="meta"><span class="rate mix">🟡 Needs a Flutter build</span></p><p>20 stars</p><p>RSVP with highlighted letter, e-reader, scroll and text-to-speech modes. EPUB and web articles.</p></article><article class="pcard" data-rate="mix" data-cat="A. RSVP and speed readers"><h3><a href="https://github.com/abdeen-labs/rapid-serial-visual-presentation" target="_blank" rel="noopener">abdeen-labs/rapid-serial-visual-presentation</a> (Strobe)</h3><p class="meta">A. RSVP and speed readers</p><p class="meta"><span class="rate mix">🟡 Apple devices only</span></p><p>16 stars</p><p>Free RSVP app for iPhone, iPad and Mac.</p></article><article class="pcard" data-rate="ok" data-cat="A. RSVP and speed readers"><h3><a href="https://github.com/snowfluke/rsvp-speed-reader" target="_blank" rel="noopener">snowfluke/rsvp-speed-reader</a></h3><p class="meta">A. RSVP and speed readers</p><p class="meta"><span class="rate ok">✅ Yes</span></p><p>21 stars</p><p>Generates RSVP speed-reading exercise text.</p></article><article class="pcard" data-rate="mix" data-cat="A. RSVP and speed readers"><h3><a href="https://github.com/inattendu/dashreader" target="_blank" rel="noopener">inattendu/dashreader</a></h3><p class="meta">A. RSVP and speed readers</p><p class="meta"><span class="rate mix">🟡 Depends on host app</span></p><p>16 stars</p><p>RSVP speed-reading plugin.</p></article><article class="pcard" data-rate="ok" data-cat="A. RSVP and speed readers"><h3><a href="https://github.com/pasky/speedread" target="_blank" rel="noopener">pasky/speedread</a></h3><p class="meta">A. RSVP and speed readers</p><p class="meta"><span class="rate ">2024-06-11 · DEAD</span></p><p>1.3k stars</p><p>Terminal Spritz-alike in Perl. Popular, but unmaintained.</p></article><article class="pcard" data-rate="mix" data-cat="A. RSVP and speed readers"><h3><a href="https://github.com/davidhampgonsalves/rsvp-bookmarklet" target="_blank" rel="noopener">davidhampgonsalves/rsvp-bookmarklet</a></h3><p class="meta">A. RSVP and speed readers</p><p class="meta"><span class="rate ">2015-05-30 · DEAD</span></p><p>22 stars</p><p>Bookmarklet that RSVP-reads a web page.</p></article><article class="pcard" data-rate="ok" data-cat="B. Bionic / fixation-style readers"><h3><a href="https://github.com/crisanlucid/primusread" target="_blank" rel="noopener">crisanlucid/primusread</a></h3><p class="meta">B. Bionic / fixation-style readers</p><p class="meta"><span class="rate ">2026-05-13 · quiet</span></p><p>541 stars</p><p>Open-source fixation-point (bionic-style) reader. Imports TXT, PDF, DOCX, EPUB.</p></article><article class="pcard" data-rate="ok" data-cat="B. Bionic / fixation-style readers"><h3><a href="https://github.com/Gumball12/text-vide" target="_blank" rel="noopener">Gumball12/text-vide</a></h3><p class="meta">B. Bionic / fixation-style readers</p><p class="meta"><span class="rate ok">✅ Yes, as a library</span></p><p>288 stars</p><p>JavaScript library that applies bionic-style bolding.</p></article><article class="pcard" data-rate="mix" data-cat="C. Reading-speed tests"><h3><a href="https://github.com/sandipan-x/readpulse" target="_blank" rel="noopener">sandipan-x/readpulse</a></h3><p class="meta">C. Reading-speed tests</p><p class="meta"><span class="rate mix">🟡 Maybe. Unproven, no licence</span></p><p>0 stars</p><p>Reading-speed test with graded passages and a comprehension-discounted score.</p></article><article class="pcard" data-rate="mix" data-cat="C. Reading-speed tests"><h3><a href="https://github.com/music4740-sys/moojung-wpm" target="_blank" rel="noopener">music4740-sys/moojung-wpm</a></h3><p class="meta">C. Reading-speed tests</p><p class="meta"><span class="rate mix">🟡 Maybe</span></p><p>0 stars</p><p>WPM test with comprehension check, English and Korean.</p></article><article class="pcard" data-rate="ok" data-cat="D. Spaced repetition and Anki add-ons"><h3><a href="https://github.com/ankitects/anki" target="_blank" rel="noopener">ankitects/anki</a></h3><p class="meta">D. Spaced repetition and Anki add-ons</p><p class="meta"><span class="rate ok">✅ Yes (desktop app)</span></p><p>33.5k stars</p><p>Spaced-repetition flashcards.</p></article><article class="pcard" data-rate="mix" data-cat="D. Spaced repetition and Anki add-ons"><h3><a href="https://github.com/open-spaced-repetition/fsrs4anki" target="_blank" rel="noopener">open-spaced-repetition/fsrs4anki</a></h3><p class="meta">D. Spaced repetition and Anki add-ons</p><p class="meta"><span class="rate mix">🟡 Reference</span></p><p>4.2k stars</p><p>Research-based scheduler. FSRS is now built into Anki, so this is mainly for reference.</p></article><article class="pcard" data-rate="ok" data-cat="D. Spaced repetition and Anki add-ons"><h3><a href="https://github.com/open-spaced-repetition/py-fsrs" target="_blank" rel="noopener">open-spaced-repetition/py-fsrs</a></h3><p class="meta">D. Spaced repetition and Anki add-ons</p><p class="meta"><span class="rate ok">✅ Yes</span></p><p>549 stars</p><p>Python library for FSRS scheduling. Could power Tempo's day 1/3/7/21 reviews.</p></article><article class="pcard" data-rate="mix" data-cat="D. Spaced repetition and Anki add-ons"><h3><a href="https://github.com/st3v3nmw/obsidian-spaced-repetition" target="_blank" rel="noopener">st3v3nmw/obsidian-spaced-repetition</a></h3><p class="meta">D. Spaced repetition and Anki add-ons</p><p class="meta"><span class="rate mix">🟡 Needs Obsidian</span></p><p>2.6k stars</p><p>Review flashcards and whole notes inside Obsidian.</p></article><article class="pcard" data-rate="mix" data-cat="D. Spaced repetition and Anki add-ons"><h3><a href="https://github.com/open-spaced-repetition/fsrs4anki-helper" target="_blank" rel="noopener">open-spaced-repetition/fsrs4anki-helper</a></h3><p class="meta">D. Spaced repetition and Anki add-ons</p><p class="meta"><span class="rate mix">🟡 Needs Anki</span></p><p>328 stars</p><p>Anki add-on: postpone, advance, load balance.</p></article><article class="pcard" data-rate="ok" data-cat="D. Spaced repetition and Anki add-ons"><h3><a href="https://github.com/eudoxia0/hashcards" target="_blank" rel="noopener">eudoxia0/hashcards</a></h3><p class="meta">D. Spaced repetition and Anki add-ons</p><p class="meta"><span class="rate ok">✅ Yes</span></p><p>1.2k stars</p><p>Plain-text spaced repetition.</p></article><article class="pcard" data-rate="mix" data-cat="D. Spaced repetition and Anki add-ons"><h3><a href="https://github.com/ankimcp/anki-mcp-server" target="_blank" rel="noopener">ankimcp/anki-mcp-server</a></h3><p class="meta">D. Spaced repetition and Anki add-ons</p><p class="meta"><span class="rate mix">🟡 Needs Anki running</span></p><p>614 stars</p><p>Lets AI assistants work with Anki.</p></article><article class="pcard" data-rate="no" data-cat="D. Spaced repetition and Anki add-ons"><h3><a href="https://github.com/glutanimate/review-heatmap" target="_blank" rel="noopener">glutanimate/review-heatmap</a></h3><p class="meta">D. Spaced repetition and Anki add-ons</p><p class="meta"><span class="rate ">2022-08-04 · DEAD</span></p><p>1.3k stars</p><p>Anki review heatmap.</p></article><article class="pcard" data-rate="no" data-cat="D. Spaced repetition and Anki add-ons"><h3><a href="https://github.com/jdlorimer/incremental-reading" target="_blank" rel="noopener">jdlorimer/incremental-reading</a></h3><p class="meta">D. Spaced repetition and Anki add-ons</p><p class="meta"><span class="rate ">2022-10-09 · DEAD</span></p><p>229 stars</p><p>Incremental reading in Anki.</p></article><article class="pcard" data-rate="mix" data-cat="E. Memory palace and mnemonics"><h3><a href="https://github.com/vidanov/number-magic-translate" target="_blank" rel="noopener">vidanov/number-magic-translate</a></h3><p class="meta">E. Memory palace and mnemonics</p><p class="meta"><span class="rate mix">🟡 Toy</span></p><p>0 stars</p><p>Converts numbers into memorable words (Major System style).</p></article><article class="pcard" data-rate="no" data-cat="E. Memory palace and mnemonics"><h3><a href="https://github.com/DOsinga/memory_app" target="_blank" rel="noopener">DOsinga/memory_app</a></h3><p class="meta">E. Memory palace and mnemonics</p><p class="meta"><span class="rate no">❌ Not worth it</span></p><p>0 stars</p><p>Flutter app for practising the Major System.</p></article><article class="pcard" data-rate="mix" data-cat="F. Eye-tracking reading research code and data"><h3><a href="https://github.com/lacclab/OneStop-Eye-Movements" target="_blank" rel="noopener">lacclab/OneStop-Eye-Movements</a></h3><p class="meta">F. Eye-tracking reading research code and data</p><p class="meta"><span class="rate mix">🟡 Needs Python analysis</span></p><p>21 stars</p><p>Eye-tracking data from 360 participants under different reading regimes. Could show how eye movements change when…</p></article><article class="pcard" data-rate="mix" data-cat="F. Eye-tracking reading research code and data"><h3><a href="https://github.com/DiLi-Lab/PoTeC" target="_blank" rel="noopener">DiLi-Lab/PoTeC</a></h3><p class="meta">F. Eye-tracking reading research code and data</p><p class="meta"><span class="rate mix">🟡 Research</span></p><p>16 stars</p><p>Potsdam Textbook Corpus: eye movements while reading textbook texts.</p></article><article class="pcard" data-rate="mix" data-cat="F. Eye-tracking reading research code and data"><h3><a href="https://github.com/sascha2schroeder/popEye" target="_blank" rel="noopener">sascha2schroeder/popEye</a></h3><p class="meta">F. Eye-tracking reading research code and data</p><p class="meta"><span class="rate mix">🟡 Needs R</span></p><p>25 stars</p><p>R package for analysing reading eye-tracking data.</p></article><article class="pcard" data-rate="mix" data-cat="F. Eye-tracking reading research code and data"><h3><a href="https://github.com/nalmadi/fix8" target="_blank" rel="noopener">nalmadi/fix8</a></h3><p class="meta">F. Eye-tracking reading research code and data</p><p class="meta"><span class="rate mix">🟡 Research</span></p><p>18 stars</p><p>GUI tool for eye-tracking data in reading tasks.</p></article><article class="pcard" data-rate="mix" data-cat="G. E-book readers (reading more, which does help)"><h3><a href="https://github.com/Acclorite/book-story" target="_blank" rel="noopener">Acclorite/book-story</a></h3><p class="meta">G. E-book readers (reading more, which does help)</p><p class="meta"><span class="rate mix">🟡 Android</span></p><p>1.5k stars</p><p>Free, ad-free Android e-book reader.</p></article><article class="pcard" data-rate="ok" data-cat="G. E-book readers (reading more, which does help)"><h3><a href="https://github.com/edrlab/thorium-web" target="_blank" rel="noopener">edrlab/thorium-web</a></h3><p class="meta">G. E-book readers (reading more, which does help)</p><p class="meta"><span class="rate ok">✅ Yes, in a browser</span></p><p>115 stars</p><p>Open-source web reader for ebooks and audiobooks.</p></article></div></section>
+<details class="sec"><summary><span>Notes on this page</span></summary><div class="sec-body"><p><em>Draft 16 Dec 2026. Found with <code>fr repos</code>. Stars and last push are as reported by <code>fr repos --check</code> or the search listing on 16 Dec 2026.</em></p>
 <p><strong>Flags:</strong></p>
 <ul>
 <li><strong>DEAD</strong> = no push in over 2 years.</li>
 <li><strong>quiet</strong> = no push in over 6 months.</li>
 <li><strong>no-clear-license</strong> = check before reusing code.</li>
 </ul>
-<p><strong>&quot;Tempo could run&quot;</strong> means it can run on the shared box or be opened in a browser without an account. Nothing was installed.</p>
-<hr />
-</div>
-<details class="sec" open><summary><span>Top picks Tempo could run</span></summary><div class="sec-body"><ol>
+<p><strong>"Tempo could run"</strong> means it can run on the shared box or be opened in a browser without an account. Nothing was installed.</p>
+<hr>
+</div></details>
+<details class="sec" open=""><summary><span>Top picks Tempo could run</span></summary><div class="sec-body"><ol>
 <li><strong>DavideWiest/LetoReader</strong>: free, self-hostable speed reader with RSVP chunking, pacing and highlighting. Active.</li>
 <li><strong>sami-29/speeedy</strong>: local-first RSVP reader for PDFs and EPUBs. Active.</li>
 <li><strong>ankitects/anki</strong>: the spaced-repetition engine behind the best-evidenced memory method.</li>
 </ol>
-<hr />
+<hr>
 </div></details>
 <details class="sec"><summary><span>A. RSVP and speed readers</span></summary><div class="sec-body"><div class="tw"><table>
 <thead>
@@ -49,67 +49,67 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/DavideWiest/LetoReader" target="_blank" rel="noopener">DavideWiest/LetoReader</a></td>
-<td>320</td>
-<td>2026-11-16</td>
-<td>Free self-hostable speed reader. RSVP chunking, pacing, highlighting. Local storage only.</td>
-<td>✅ Yes, in a browser</td>
+<td data-label="Repo"><a href="https://github.com/DavideWiest/LetoReader" target="_blank" rel="noopener">DavideWiest/LetoReader</a></td>
+<td data-label="Stars">320</td>
+<td data-label="Last push">2026-11-16</td>
+<td data-label="What it's good for">Free self-hostable speed reader. RSVP chunking, pacing, highlighting. Local storage only.</td>
+<td data-label="Tempo could run?">✅ Yes, in a browser</td>
 </tr>
 <tr>
-<td><a href="https://github.com/sami-29/speeedy" target="_blank" rel="noopener">sami-29/speeedy</a></td>
-<td>70</td>
-<td>2026-12-16</td>
-<td>RSVP reader for PDFs and EPUBs. Fixed focal point. OpenDyslexic support.</td>
-<td>✅ Yes</td>
+<td data-label="Repo"><a href="https://github.com/sami-29/speeedy" target="_blank" rel="noopener">sami-29/speeedy</a></td>
+<td data-label="Stars">70</td>
+<td data-label="Last push">2026-12-16</td>
+<td data-label="What it's good for">RSVP reader for PDFs and EPUBs. Fixed focal point. OpenDyslexic support.</td>
+<td data-label="Tempo could run?">✅ Yes</td>
 </tr>
 <tr>
-<td><a href="https://github.com/karpushchenko/fastreader.koplugin" target="_blank" rel="noopener">karpushchenko/fastreader.koplugin</a></td>
-<td>52</td>
-<td>2026-12-02</td>
-<td>RSVP plugin for KOReader e-readers.</td>
-<td>🟡 Only on a KOReader device</td>
+<td data-label="Repo"><a href="https://github.com/karpushchenko/fastreader.koplugin" target="_blank" rel="noopener">karpushchenko/fastreader.koplugin</a></td>
+<td data-label="Stars">52</td>
+<td data-label="Last push">2026-12-02</td>
+<td data-label="What it's good for">RSVP plugin for KOReader e-readers.</td>
+<td data-label="Tempo could run?">🟡 Only on a KOReader device</td>
 </tr>
 <tr>
-<td><a href="https://github.com/daniel-pimenta-cc/ledor" target="_blank" rel="noopener">daniel-pimenta-cc/ledor</a></td>
-<td>20</td>
-<td>2026-11-05</td>
-<td>RSVP with highlighted letter, e-reader, scroll and text-to-speech modes. EPUB and web articles.</td>
-<td>🟡 Needs a Flutter build</td>
+<td data-label="Repo"><a href="https://github.com/daniel-pimenta-cc/ledor" target="_blank" rel="noopener">daniel-pimenta-cc/ledor</a></td>
+<td data-label="Stars">20</td>
+<td data-label="Last push">2026-11-05</td>
+<td data-label="What it's good for">RSVP with highlighted letter, e-reader, scroll and text-to-speech modes. EPUB and web articles.</td>
+<td data-label="Tempo could run?">🟡 Needs a Flutter build</td>
 </tr>
 <tr>
-<td><a href="https://github.com/abdeen-labs/rapid-serial-visual-presentation" target="_blank" rel="noopener">abdeen-labs/rapid-serial-visual-presentation</a> (Strobe)</td>
-<td>16</td>
-<td>2026-12-16</td>
-<td>Free RSVP app for iPhone, iPad and Mac.</td>
-<td>🟡 Apple devices only</td>
+<td data-label="Repo"><a href="https://github.com/abdeen-labs/rapid-serial-visual-presentation" target="_blank" rel="noopener">abdeen-labs/rapid-serial-visual-presentation</a> (Strobe)</td>
+<td data-label="Stars">16</td>
+<td data-label="Last push">2026-12-16</td>
+<td data-label="What it's good for">Free RSVP app for iPhone, iPad and Mac.</td>
+<td data-label="Tempo could run?">🟡 Apple devices only</td>
 </tr>
 <tr>
-<td><a href="https://github.com/snowfluke/rsvp-speed-reader" target="_blank" rel="noopener">snowfluke/rsvp-speed-reader</a></td>
-<td>21</td>
-<td>2026-11-08</td>
-<td>Generates RSVP speed-reading exercise text.</td>
-<td>✅ Yes</td>
+<td data-label="Repo"><a href="https://github.com/snowfluke/rsvp-speed-reader" target="_blank" rel="noopener">snowfluke/rsvp-speed-reader</a></td>
+<td data-label="Stars">21</td>
+<td data-label="Last push">2026-11-08</td>
+<td data-label="What it's good for">Generates RSVP speed-reading exercise text.</td>
+<td data-label="Tempo could run?">✅ Yes</td>
 </tr>
 <tr>
-<td><a href="https://github.com/inattendu/dashreader" target="_blank" rel="noopener">inattendu/dashreader</a></td>
-<td>16</td>
-<td>2026-07-28</td>
-<td>RSVP speed-reading plugin.</td>
-<td>🟡 Depends on host app</td>
+<td data-label="Repo"><a href="https://github.com/inattendu/dashreader" target="_blank" rel="noopener">inattendu/dashreader</a></td>
+<td data-label="Stars">16</td>
+<td data-label="Last push">2026-07-28</td>
+<td data-label="What it's good for">RSVP speed-reading plugin.</td>
+<td data-label="Tempo could run?">🟡 Depends on host app</td>
 </tr>
 <tr>
-<td><a href="https://github.com/pasky/speedread" target="_blank" rel="noopener">pasky/speedread</a></td>
-<td>1.3k</td>
-<td>2024-06-11 · DEAD</td>
-<td>Terminal Spritz-alike in Perl. Popular, but unmaintained.</td>
-<td>✅ Yes (terminal), if Perl is present</td>
+<td data-label="Repo"><a href="https://github.com/pasky/speedread" target="_blank" rel="noopener">pasky/speedread</a></td>
+<td data-label="Stars">1.3k</td>
+<td data-label="Last push">2024-06-11 · DEAD</td>
+<td data-label="What it's good for">Terminal Spritz-alike in Perl. Popular, but unmaintained.</td>
+<td data-label="Tempo could run?">✅ Yes (terminal), if Perl is present</td>
 </tr>
 <tr>
-<td><a href="https://github.com/davidhampgonsalves/rsvp-bookmarklet" target="_blank" rel="noopener">davidhampgonsalves/rsvp-bookmarklet</a></td>
-<td>22</td>
-<td>2015-05-30 · DEAD</td>
-<td>Bookmarklet that RSVP-reads a web page.</td>
-<td>🟡 Old</td>
+<td data-label="Repo"><a href="https://github.com/davidhampgonsalves/rsvp-bookmarklet" target="_blank" rel="noopener">davidhampgonsalves/rsvp-bookmarklet</a></td>
+<td data-label="Stars">22</td>
+<td data-label="Last push">2015-05-30 · DEAD</td>
+<td data-label="What it's good for">Bookmarklet that RSVP-reads a web page.</td>
+<td data-label="Tempo could run?">🟡 Old</td>
 </tr>
 </tbody>
 </table></div>
@@ -126,18 +126,18 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/crisanlucid/primusread" target="_blank" rel="noopener">crisanlucid/primusread</a></td>
-<td>541</td>
-<td>2026-05-13 · quiet</td>
-<td>Open-source fixation-point (bionic-style) reader. Imports TXT, PDF, DOCX, EPUB.</td>
-<td>✅ Yes, in a browser</td>
+<td data-label="Repo"><a href="https://github.com/crisanlucid/primusread" target="_blank" rel="noopener">crisanlucid/primusread</a></td>
+<td data-label="Stars">541</td>
+<td data-label="Last push">2026-05-13 · quiet</td>
+<td data-label="What it's good for">Open-source fixation-point (bionic-style) reader. Imports TXT, PDF, DOCX, EPUB.</td>
+<td data-label="Tempo could run?">✅ Yes, in a browser</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Gumball12/text-vide" target="_blank" rel="noopener">Gumball12/text-vide</a></td>
-<td>288</td>
-<td>2026-10-12</td>
-<td>JavaScript library that applies bionic-style bolding.</td>
-<td>✅ Yes, as a library</td>
+<td data-label="Repo"><a href="https://github.com/Gumball12/text-vide" target="_blank" rel="noopener">Gumball12/text-vide</a></td>
+<td data-label="Stars">288</td>
+<td data-label="Last push">2026-10-12</td>
+<td data-label="What it's good for">JavaScript library that applies bionic-style bolding.</td>
+<td data-label="Tempo could run?">✅ Yes, as a library</td>
 </tr>
 </tbody>
 </table></div>
@@ -155,18 +155,18 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/sandipan-x/readpulse" target="_blank" rel="noopener">sandipan-x/readpulse</a></td>
-<td>0</td>
-<td>2026-10-24 · no-clear-license</td>
-<td>Reading-speed test with graded passages and a comprehension-discounted score.</td>
-<td>🟡 Maybe. Unproven, no licence</td>
+<td data-label="Repo"><a href="https://github.com/sandipan-x/readpulse" target="_blank" rel="noopener">sandipan-x/readpulse</a></td>
+<td data-label="Stars">0</td>
+<td data-label="Last push">2026-10-24 · no-clear-license</td>
+<td data-label="What it's good for">Reading-speed test with graded passages and a comprehension-discounted score.</td>
+<td data-label="Tempo could run?">🟡 Maybe. Unproven, no licence</td>
 </tr>
 <tr>
-<td><a href="https://github.com/music4740-sys/moojung-wpm" target="_blank" rel="noopener">music4740-sys/moojung-wpm</a></td>
-<td>0</td>
-<td>2026-12-07 · no-clear-license</td>
-<td>WPM test with comprehension check, English and Korean.</td>
-<td>🟡 Maybe</td>
+<td data-label="Repo"><a href="https://github.com/music4740-sys/moojung-wpm" target="_blank" rel="noopener">music4740-sys/moojung-wpm</a></td>
+<td data-label="Stars">0</td>
+<td data-label="Last push">2026-12-07 · no-clear-license</td>
+<td data-label="What it's good for">WPM test with comprehension check, English and Korean.</td>
+<td data-label="Tempo could run?">🟡 Maybe</td>
 </tr>
 </tbody>
 </table></div>
@@ -184,72 +184,72 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/ankitects/anki" target="_blank" rel="noopener">ankitects/anki</a></td>
-<td>33.5k</td>
-<td>2026-12-16</td>
-<td>Spaced-repetition flashcards.</td>
-<td>✅ Yes (desktop app)</td>
+<td data-label="Repo"><a href="https://github.com/ankitects/anki" target="_blank" rel="noopener">ankitects/anki</a></td>
+<td data-label="Stars">33.5k</td>
+<td data-label="Last push">2026-12-16</td>
+<td data-label="What it's good for">Spaced-repetition flashcards.</td>
+<td data-label="Tempo could run?">✅ Yes (desktop app)</td>
 </tr>
 <tr>
-<td><a href="https://github.com/open-spaced-repetition/fsrs4anki" target="_blank" rel="noopener">open-spaced-repetition/fsrs4anki</a></td>
-<td>4.2k</td>
-<td>2026-08-14</td>
-<td>Research-based scheduler. FSRS is now built into Anki, so this is mainly for reference.</td>
-<td>🟡 Reference</td>
+<td data-label="Repo"><a href="https://github.com/open-spaced-repetition/fsrs4anki" target="_blank" rel="noopener">open-spaced-repetition/fsrs4anki</a></td>
+<td data-label="Stars">4.2k</td>
+<td data-label="Last push">2026-08-14</td>
+<td data-label="What it's good for">Research-based scheduler. FSRS is now built into Anki, so this is mainly for reference.</td>
+<td data-label="Tempo could run?">🟡 Reference</td>
 </tr>
 <tr>
-<td><a href="https://github.com/open-spaced-repetition/py-fsrs" target="_blank" rel="noopener">open-spaced-repetition/py-fsrs</a></td>
-<td>549</td>
-<td>2026-11-29</td>
-<td>Python library for FSRS scheduling. Could power Tempo's day 1/3/7/21 reviews.</td>
-<td>✅ Yes</td>
+<td data-label="Repo"><a href="https://github.com/open-spaced-repetition/py-fsrs" target="_blank" rel="noopener">open-spaced-repetition/py-fsrs</a></td>
+<td data-label="Stars">549</td>
+<td data-label="Last push">2026-11-29</td>
+<td data-label="What it's good for">Python library for FSRS scheduling. Could power Tempo's day 1/3/7/21 reviews.</td>
+<td data-label="Tempo could run?">✅ Yes</td>
 </tr>
 <tr>
-<td><a href="https://github.com/st3v3nmw/obsidian-spaced-repetition" target="_blank" rel="noopener">st3v3nmw/obsidian-spaced-repetition</a></td>
-<td>2.6k</td>
-<td>2026-12-05</td>
-<td>Review flashcards and whole notes inside Obsidian.</td>
-<td>🟡 Needs Obsidian</td>
+<td data-label="Repo"><a href="https://github.com/st3v3nmw/obsidian-spaced-repetition" target="_blank" rel="noopener">st3v3nmw/obsidian-spaced-repetition</a></td>
+<td data-label="Stars">2.6k</td>
+<td data-label="Last push">2026-12-05</td>
+<td data-label="What it's good for">Review flashcards and whole notes inside Obsidian.</td>
+<td data-label="Tempo could run?">🟡 Needs Obsidian</td>
 </tr>
 <tr>
-<td><a href="https://github.com/open-spaced-repetition/fsrs4anki-helper" target="_blank" rel="noopener">open-spaced-repetition/fsrs4anki-helper</a></td>
-<td>328</td>
-<td>2026-12-02</td>
-<td>Anki add-on: postpone, advance, load balance.</td>
-<td>🟡 Needs Anki</td>
+<td data-label="Repo"><a href="https://github.com/open-spaced-repetition/fsrs4anki-helper" target="_blank" rel="noopener">open-spaced-repetition/fsrs4anki-helper</a></td>
+<td data-label="Stars">328</td>
+<td data-label="Last push">2026-12-02</td>
+<td data-label="What it's good for">Anki add-on: postpone, advance, load balance.</td>
+<td data-label="Tempo could run?">🟡 Needs Anki</td>
 </tr>
 <tr>
-<td><a href="https://github.com/eudoxia0/hashcards" target="_blank" rel="noopener">eudoxia0/hashcards</a></td>
-<td>1.2k</td>
-<td>2026-12-14</td>
-<td>Plain-text spaced repetition.</td>
-<td>✅ Yes</td>
+<td data-label="Repo"><a href="https://github.com/eudoxia0/hashcards" target="_blank" rel="noopener">eudoxia0/hashcards</a></td>
+<td data-label="Stars">1.2k</td>
+<td data-label="Last push">2026-12-14</td>
+<td data-label="What it's good for">Plain-text spaced repetition.</td>
+<td data-label="Tempo could run?">✅ Yes</td>
 </tr>
 <tr>
-<td><a href="https://github.com/ankimcp/anki-mcp-server" target="_blank" rel="noopener">ankimcp/anki-mcp-server</a></td>
-<td>614</td>
-<td>2026-11-29</td>
-<td>Lets AI assistants work with Anki.</td>
-<td>🟡 Needs Anki running</td>
+<td data-label="Repo"><a href="https://github.com/ankimcp/anki-mcp-server" target="_blank" rel="noopener">ankimcp/anki-mcp-server</a></td>
+<td data-label="Stars">614</td>
+<td data-label="Last push">2026-11-29</td>
+<td data-label="What it's good for">Lets AI assistants work with Anki.</td>
+<td data-label="Tempo could run?">🟡 Needs Anki running</td>
 </tr>
 <tr>
-<td><a href="https://github.com/glutanimate/review-heatmap" target="_blank" rel="noopener">glutanimate/review-heatmap</a></td>
-<td>1.3k</td>
-<td>2022-08-04 · DEAD</td>
-<td>Anki review heatmap.</td>
-<td>❌ Outdated</td>
+<td data-label="Repo"><a href="https://github.com/glutanimate/review-heatmap" target="_blank" rel="noopener">glutanimate/review-heatmap</a></td>
+<td data-label="Stars">1.3k</td>
+<td data-label="Last push">2022-08-04 · DEAD</td>
+<td data-label="What it's good for">Anki review heatmap.</td>
+<td data-label="Tempo could run?">❌ Outdated</td>
 </tr>
 <tr>
-<td><a href="https://github.com/jdlorimer/incremental-reading" target="_blank" rel="noopener">jdlorimer/incremental-reading</a></td>
-<td>229</td>
-<td>2022-10-09 · DEAD</td>
-<td>Incremental reading in Anki.</td>
-<td>❌ Outdated</td>
+<td data-label="Repo"><a href="https://github.com/jdlorimer/incremental-reading" target="_blank" rel="noopener">jdlorimer/incremental-reading</a></td>
+<td data-label="Stars">229</td>
+<td data-label="Last push">2022-10-09 · DEAD</td>
+<td data-label="What it's good for">Incremental reading in Anki.</td>
+<td data-label="Tempo could run?">❌ Outdated</td>
 </tr>
 </tbody>
 </table></div>
 </div></details>
-<details class="sec"><summary><span>E. Memory palace and mnemonics</span></summary><div class="sec-body"><p>Most &quot;memory palace&quot; repos on GitHub are <strong>AI-agent memory systems</strong>, not human memory training. For example, codesstar/loci (512★) describes itself as a &quot;Memory Palace for AI&quot;. They aren't useful for Tempo's memory-palace topic.</p>
+<details class="sec"><summary><span>E. Memory palace and mnemonics</span></summary><div class="sec-body"><p>Most "memory palace" repos on GitHub are <strong>AI-agent memory systems</strong>, not human memory training. For example, codesstar/loci (512★) describes itself as a "Memory Palace for AI". They aren't useful for Tempo's memory-palace topic.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -262,18 +262,18 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/vidanov/number-magic-translate" target="_blank" rel="noopener">vidanov/number-magic-translate</a></td>
-<td>0</td>
-<td>2026-11-21</td>
-<td>Converts numbers into memorable words (Major System style).</td>
-<td>🟡 Toy</td>
+<td data-label="Repo"><a href="https://github.com/vidanov/number-magic-translate" target="_blank" rel="noopener">vidanov/number-magic-translate</a></td>
+<td data-label="Stars">0</td>
+<td data-label="Last push">2026-11-21</td>
+<td data-label="What it's good for">Converts numbers into memorable words (Major System style).</td>
+<td data-label="Tempo could run?">🟡 Toy</td>
 </tr>
 <tr>
-<td><a href="https://github.com/DOsinga/memory_app" target="_blank" rel="noopener">DOsinga/memory_app</a></td>
-<td>0</td>
-<td>2026-11-07 · no-clear-license</td>
-<td>Flutter app for practising the Major System.</td>
-<td>❌ Not worth it</td>
+<td data-label="Repo"><a href="https://github.com/DOsinga/memory_app" target="_blank" rel="noopener">DOsinga/memory_app</a></td>
+<td data-label="Stars">0</td>
+<td data-label="Last push">2026-11-07 · no-clear-license</td>
+<td data-label="What it's good for">Flutter app for practising the Major System.</td>
+<td data-label="Tempo could run?">❌ Not worth it</td>
 </tr>
 </tbody>
 </table></div>
@@ -291,32 +291,32 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/lacclab/OneStop-Eye-Movements" target="_blank" rel="noopener">lacclab/OneStop-Eye-Movements</a></td>
-<td>21</td>
-<td>2026-10-20 · no-clear-license</td>
-<td>Eye-tracking data from 360 participants under different reading regimes. Could show how eye movements change when people skim vs read.</td>
-<td>🟡 Needs Python analysis</td>
+<td data-label="Repo"><a href="https://github.com/lacclab/OneStop-Eye-Movements" target="_blank" rel="noopener">lacclab/OneStop-Eye-Movements</a></td>
+<td data-label="Stars">21</td>
+<td data-label="Last push">2026-10-20 · no-clear-license</td>
+<td data-label="What it's good for">Eye-tracking data from 360 participants under different reading regimes. Could show how eye movements change when people skim vs read.</td>
+<td data-label="Tempo could run?">🟡 Needs Python analysis</td>
 </tr>
 <tr>
-<td><a href="https://github.com/DiLi-Lab/PoTeC" target="_blank" rel="noopener">DiLi-Lab/PoTeC</a></td>
-<td>16</td>
-<td>2026-10-30 · no-clear-license</td>
-<td>Potsdam Textbook Corpus: eye movements while reading textbook texts.</td>
-<td>🟡 Research</td>
+<td data-label="Repo"><a href="https://github.com/DiLi-Lab/PoTeC" target="_blank" rel="noopener">DiLi-Lab/PoTeC</a></td>
+<td data-label="Stars">16</td>
+<td data-label="Last push">2026-10-30 · no-clear-license</td>
+<td data-label="What it's good for">Potsdam Textbook Corpus: eye movements while reading textbook texts.</td>
+<td data-label="Tempo could run?">🟡 Research</td>
 </tr>
 <tr>
-<td><a href="https://github.com/sascha2schroeder/popEye" target="_blank" rel="noopener">sascha2schroeder/popEye</a></td>
-<td>25</td>
-<td>2026-10-25 · no-clear-license</td>
-<td>R package for analysing reading eye-tracking data.</td>
-<td>🟡 Needs R</td>
+<td data-label="Repo"><a href="https://github.com/sascha2schroeder/popEye" target="_blank" rel="noopener">sascha2schroeder/popEye</a></td>
+<td data-label="Stars">25</td>
+<td data-label="Last push">2026-10-25 · no-clear-license</td>
+<td data-label="What it's good for">R package for analysing reading eye-tracking data.</td>
+<td data-label="Tempo could run?">🟡 Needs R</td>
 </tr>
 <tr>
-<td><a href="https://github.com/nalmadi/fix8" target="_blank" rel="noopener">nalmadi/fix8</a></td>
-<td>18</td>
-<td>2026-08-29</td>
-<td>GUI tool for eye-tracking data in reading tasks.</td>
-<td>🟡 Research</td>
+<td data-label="Repo"><a href="https://github.com/nalmadi/fix8" target="_blank" rel="noopener">nalmadi/fix8</a></td>
+<td data-label="Stars">18</td>
+<td data-label="Last push">2026-08-29</td>
+<td data-label="What it's good for">GUI tool for eye-tracking data in reading tasks.</td>
+<td data-label="Tempo could run?">🟡 Research</td>
 </tr>
 </tbody>
 </table></div>
@@ -333,18 +333,18 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/Acclorite/book-story" target="_blank" rel="noopener">Acclorite/book-story</a></td>
-<td>1.5k</td>
-<td>2026-11-05</td>
-<td>Free, ad-free Android e-book reader.</td>
-<td>🟡 Android</td>
+<td data-label="Repo"><a href="https://github.com/Acclorite/book-story" target="_blank" rel="noopener">Acclorite/book-story</a></td>
+<td data-label="Stars">1.5k</td>
+<td data-label="Last push">2026-11-05</td>
+<td data-label="What it's good for">Free, ad-free Android e-book reader.</td>
+<td data-label="Tempo could run?">🟡 Android</td>
 </tr>
 <tr>
-<td><a href="https://github.com/edrlab/thorium-web" target="_blank" rel="noopener">edrlab/thorium-web</a></td>
-<td>115</td>
-<td>2026-12-16</td>
-<td>Open-source web reader for ebooks and audiobooks.</td>
-<td>✅ Yes, in a browser</td>
+<td data-label="Repo"><a href="https://github.com/edrlab/thorium-web" target="_blank" rel="noopener">edrlab/thorium-web</a></td>
+<td data-label="Stars">115</td>
+<td data-label="Last push">2026-12-16</td>
+<td data-label="What it's good for">Open-source web reader for ebooks and audiobooks.</td>
+<td data-label="Tempo could run?">✅ Yes, in a browser</td>
 </tr>
 </tbody>
 </table></div>
@@ -352,16 +352,16 @@
 <blockquote class="say added"><p class="say-title"><strong>Say it better</strong></p>
 <p><strong>Quick version:</strong> any free speed reader</p>
 <p><strong>Clearer version:</strong> Is there a free, open-source RSVP reader I can open in a browser, for easy text only?</p>
-<p><strong>Why:</strong> Name the specific thing. Free, where it runs, and what you&#x27;ll use it for.</p></blockquote>
+<p><strong>Why:</strong> Name the specific thing. Free, where it runs, and what you'll use it for.</p></blockquote>
 <section class="card words"><h2 id="words-to-own">Words to own</h2><ul>
-<li><strong>DEAD:</strong> no push in over 2 years. <em>Say it:</em> "That repo is DEAD, so I wouldn&#x27;t rely on it."</li>
-<li><strong>quiet:</strong> no push in over 6 months. <em>Say it:</em> "It&#x27;s quiet, but it still works."</li>
-<li><strong>no-clear-license:</strong> check before reusing code. <em>Say it:</em> "It has no clear licence, so I&#x27;ll check before reusing it."</li>
+<li><strong>DEAD:</strong> no push in over 2 years. <em>Say it:</em> "That repo is DEAD, so I wouldn't rely on it."</li>
+<li><strong>quiet:</strong> no push in over 6 months. <em>Say it:</em> "It's quiet, but it still works."</li>
+<li><strong>no-clear-license:</strong> check before reusing code. <em>Say it:</em> "It has no clear licence, so I'll check before reusing it."</li>
 </ul></section>
 <p class="srcnote">Source: <a href="content/repos.md">repos.md</a></p>
 </main>
 <footer class="foot"><p>Tempo · speed and comprehension, always together. Source files are in <a href="sources.html">content/</a> as Markdown copies.</p></footer>
-<script src="store.js" defer></script>
 <script src="app.js" defer></script>
+<script src="site.js" defer></script>
 </body>
 </html>

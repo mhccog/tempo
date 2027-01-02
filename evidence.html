@@ -1,6 +1,4 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
+<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
@@ -10,22 +8,24 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style id="tempo-critical">html,body{background:#f5f5f7;color:#1d1d1f;margin:0}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}</style>
+<link rel="preload" href="styles.css" as="style">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="evidence.html">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="top-in"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">T</span><span>Tempo</span></a><nav class="topnav" aria-label="Sections"><a href="index.html">Home</a><a href="evidence.html" aria-current="page">Evidence</a><a href="drills.html">Test</a><a href="plan.html">Plan</a><a href="progress.html">Progress</a><a href="videos.html">Videos</a><a href="apps.html">Apps</a><a href="map.html">Map</a><a href="repos.html">Repos</a><a href="social.html">Social</a></nav></div></header>
-<nav class="bottom" aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/></svg><span>Home</span></a><a href="evidence.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg><span>Evidence</span></a><a href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><span>Test</span></a><a href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Plan</span></a><a href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="m7 15 4-5 3 3 5-7"/></svg><span>Progress</span></a><button type="button" id="moreBtn" aria-expanded="false" aria-controls="moreSheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>More</span></button></nav>
-<div class="sheet-bg" id="sheetBg" hidden></div>
-<div class="sheet" id="moreSheet" role="dialog" aria-label="More sections" hidden><div class="grab"></div><div class="sheet-grid"><a href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9 4.5 3-4.5 3z"/></svg><span>Videos</span></a><a href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Apps</span></a><a href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><span>Map</span></a><a href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>Repos</span></a><a href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"/></svg><span>Social</span></a><a href="review-capiomind-pace.html"><span>Reel review</span></a><a href="research-speed-reading.html"><span>Research notes</span></a><a href="baseline-test.html"><span>Baseline test (written)</span></a></div></div>
+<header class="top"><div class="top-in"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">T</span><span>Tempo</span></a><nav class="topnav" aria-label="Sections"><a href="index.html">Home</a><a href="evidence.html" aria-current="page">Evidence</a><a href="drills.html">Test</a><a href="visuals.html">Visuals</a><a href="plan.html">Plan</a><a href="progress.html">Progress</a><a href="videos.html">Videos</a><a href="apps.html">Apps</a><a href="map.html">Map</a><a href="repos.html">Repos</a><a href="social.html">Social</a></nav></div></header>
+<nav class="bottom" aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M5.5 10v10h13V10"></path></svg><span>Home</span></a><a href="evidence.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"></path></svg><span>Evidence</span></a><a href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M9.5 2.5h5"></path></svg><span>Test</span></a><a href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><span>Plan</span></a><a href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"></path><path d="M4 20h16"></path><path d="m7 15 4-5 3 3 5-7"></path></svg><span>Progress</span></a><button type="button" id="moreBtn" aria-expanded="false" aria-controls="moreSheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"></circle><circle cx="12" cy="12" r="1.6"></circle><circle cx="19" cy="12" r="1.6"></circle></svg><span>More</span></button></nav>
+<div class="sheet-bg" id="sheetBg" hidden=""></div>
+<div class="sheet" id="moreSheet" role="dialog" aria-label="More sections" hidden=""><div class="grab"></div><div class="sheet-grid"><a href="visuals.html"><span>Visual drills</span></a><a href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m10.5 9 4.5 3-4.5 3z"></path></svg><span>Videos</span></a><a href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"></rect><rect x="13" y="4" width="7" height="7" rx="2"></rect><rect x="4" y="13" width="7" height="7" rx="2"></rect><rect x="13" y="13" width="7" height="7" rx="2"></rect></svg><span>Apps</span></a><a href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"></path><path d="M9 4v14M15 6v14"></path></svg><span>Map</span></a><a href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"></path></svg><span>Repos</span></a><a href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"></path></svg><span>Social</span></a><a href="review-capiomind-pace.html"><span>Reel review</span></a><a href="research-speed-reading.html"><span>Research notes</span></a><a href="baseline-test.html"><span>Baseline test (written)</span></a></div></div>
 <main id="main" class="wrap">
-<div class="page-head"><p class="eyebrow">Evidence</p><h1>The evidence</h1><p class="lead">Speed and understanding trade off. Here's each claim, scored honestly.</p></div>
-<div class="relrow"><a class="chip" href="review-capiomind-pace.html">Reel review</a><a class="chip" href="research-speed-reading.html">Research notes</a></div><div class="card intro"><p><em>Tempo is Cyrus's speed-reading and faster-learning bot, built from the capiomind × PACE speed-reading reel he saved. First draft 16 Dec 2026.</em></p>
+<div class="page-head"><p class="eyebrow">Evidence</p><h1>The evidence</h1><p class="lead">Speed and understanding trade off. Here's each claim, scored honestly.</p></div><section class="card viz" id="evidenceLead"><h2>The findings, at a glance</h2><div class="range" aria-label="Typical adult reading range"><div class="track"></div><div class="band" style="left:25%;width:48.3%"></div><div class="mark" style="left:46%"></div><div class="lab up" style="left:46%">238</div><div class="mark" style="left:53.3%"></div><div class="lab" style="left:53.3%">260</div><div class="lab" style="left:25%">175</div><div class="lab" style="left:73.3%">320</div></div><p class="fine">Most adults fall between about 175 and 320 wpm. Averages: 238 non-fiction, 260 fiction (Brysbaert, 2019). [1]</p><div class="eyes" style="margin-top:14px"><strong>How eyes move</strong><svg class="eyesvg" viewBox="0 0 340 128" role="img" aria-label="Eyes jump from word to word, pause, and sometimes look back"><text x="36" y="28" text-anchor="middle" font-size="13" fill="#1d1d1f">The</text><text x="108" y="28" text-anchor="middle" font-size="13" fill="#1d1d1f">harbour</text><text x="188" y="28" text-anchor="middle" font-size="13" fill="#1d1d1f">lights</text><text x="268" y="28" text-anchor="middle" font-size="13" fill="#1d1d1f">come on</text><circle cx="36" cy="52" r="5" fill="#059669"></circle><circle cx="108" cy="52" r="5" fill="#059669"></circle><circle cx="188" cy="52" r="5" fill="#059669"></circle><circle cx="268" cy="52" r="5" fill="#059669"></circle><path d="M44 52h56" stroke="#059669" stroke-width="2"></path><path d="M116 52h64" stroke="#059669" stroke-width="2"></path><path d="M196 52h64" stroke="#059669" stroke-width="2"></path><path d="M180 68c-22 18-50 18-72 0" fill="none" stroke="#d97706" stroke-width="2"></path><text x="12" y="104" font-size="13" fill="#3a3a3c">Green: jump, then a pause of about 250 ms</text><text x="12" y="122" font-size="13" fill="#3a3a3c">Amber: look back, 10–15% of eye movements</text></svg><p class="fine">Eye movements take no more than about 10% of reading time. [2][3][4]</p></div><p class="fine">Illustrative sketch, not measured data. As speed rises, comprehension usually falls. [2][3]</p><svg class="trade" viewBox="0 0 340 150" role="img" aria-label="Illustrative speed and comprehension trade-off"><text x="12" y="16" font-size="12" fill="#6e6e73">More understood</text><text x="12" y="118" font-size="12" fill="#6e6e73">Less understood</text><polyline points="28,36 100,46 168,62 236,90 312,112" fill="none" stroke="#059669" stroke-width="3"></polyline><text x="28" y="142" font-size="12" fill="#6e6e73">Slower</text><text x="286" y="142" font-size="12" fill="#6e6e73">Faster</text></svg><div class="verdicts"><div class="vrow"><span>Most people read 200–300 wpm</span><b class="badge ok">Supported</b></div><div class="vrow"><span>“You think you read fast? You don’t.”</span><b class="badge no">Not supported</b></div><div class="vrow"><span>“Subvocalization holds you back”</span><b class="badge no">Not supported as a fix</b></div><div class="vrow"><span>“Slow eye movements hold you back”</span><b class="badge mix">Partly supported</b></div><div class="vrow"><span>“Your brain can handle way more”</span><b class="badge mix">Partly supported</b></div><div class="vrow"><span>“You don’t actually need to speak words in your head”</span><b class="badge no">Not supported</b></div><div class="vrow"><span>Flashing-word apps stop the internal voice</span><b class="badge no">Not supported</b></div><div class="vrow"><span>“Within a few weeks you’ll double your reading speed”</span><b class="badge no">Not supported as full reading</b></div><div class="vrow"><span>“With practice you can reach 500–1,000+ wpm”</span><b class="badge mix">Partly on speed, not on understanding</b></div></div><div class="help-tiles" style="margin-top:12px"><div><strong>Vocabulary</strong><span>Familiar words are read faster. [2]</span></div><div><strong>Background</strong><span>Knowing the topic helps. [2]</span></div><div><strong>Read more</strong><span>Practice and varied texts. [2][3]</span></div><div><strong>Skim on purpose</strong><span>Good for gist or a fact. [2]</span></div><div><strong>Change gear</strong><span>Slow down when it matters. [2][3]</span></div><div><strong>Recall</strong><span>Testing beats rereading. [16]</span></div></div></section>
+<div class="relrow"><a class="chip" href="review-capiomind-pace.html">Reel review</a><a class="chip" href="research-speed-reading.html">Research notes</a></div><details class="sec"><summary><span>Notes on this page</span></summary><div class="sec-body"><p><em>Tempo is Cyrus's speed-reading and faster-learning bot, built from the capiomind × PACE speed-reading reel he saved. First draft 16 Dec 2026.</em></p>
 <p><strong>Flags:</strong> ✅ SOLID · ⚠️ CONTESTED · 🚩 MYTH · 🧪 <em>estimate</em> (weak or self-reported number). Numbers in square brackets point to the sources at the bottom.</p>
 <p><strong>Source key:</strong> <strong>High</strong> = peer-reviewed research or academic source · <strong>Medium</strong> = expert article, reputable explainer, or the app maker's own page · <strong>Low</strong> = social posts, marketing, community reports. Only sources that were actually found are listed.</p>
-<hr />
-</div>
-<details class="sec" open><summary><span>The 60-second version</span></summary><div class="sec-body"><ul>
+<hr>
+</div></details>
+<details class="sec"><summary><span>The 60-second version</span></summary><div class="sec-body"><ul>
 <li><strong>Most adults read about 238 words a minute</strong> (non-fiction) and <strong>260</strong> (fiction). Most fall between about 175 and 320 wpm. [1]</li>
 <li><strong>Faster usually means you understand less.</strong> The big 2016 review by Rayner and colleagues found it's unlikely anyone can double or triple their speed (say 250 → 500–750 wpm) and still understand as well as at normal speed. [2][3]</li>
 <li><strong>The inner voice isn't the enemy.</strong> Readers naturally activate word sounds. Blocking that hurts understanding of harder text. [2]</li>
@@ -33,24 +33,24 @@
 <li><strong>What really speeds you up:</strong> knowing more words, knowing more about the topic, reading more, and skimming on purpose when the gist is enough. [2][3]</li>
 <li><strong>The reel is half right.</strong> Practice can make you somewhat faster. The jump to 500–1,000+ wpm with full understanding is not supported.</li>
 </ul>
-<hr />
+<hr>
 </div></details>
 <details class="sec"><summary><span>1. The reel and its claims</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> the reel gets the starting numbers right and oversells the rest.</p>
 <p><strong>The reel:</strong> capiomind, in collaboration with pace.reading: <a href="https://www.instagram.com/p/DcmUG0vNBEK/" target="_blank" rel="noopener">instagram.com/p/DcmUG0vNBEK</a>. Cyrus saved it on 5 Sep.</p>
 <ul>
-<li><strong>On-screen text:</strong> &quot;You think you read fast? You don't. Your brain can handle way more&quot;.</li>
+<li><strong>On-screen text:</strong> "You think you read fast? You don't. Your brain can handle way more".</li>
 <li><strong>Caption (as recorded when it was viewed earlier):</strong> most people read 200–300 wpm, subvocalization and slow eye movements hold you back, and practice can take you to 500–1,000+ wpm.</li>
 <li><strong>More caption detail, from a parallel Tempo review</strong> (<code>reviews/capiomind-pace.md</code>, which read the caption earlier on 16 Dec):
 <ul>
-<li>&quot;You don't actually need to 'speak' words in your head to understand them.&quot;</li>
-<li>&quot;If you stop the internal voice and let your eyes move faster, you can easily read 500–1,000 words per minute or more.&quot;</li>
-<li>Apps that flash words one at a time make &quot;your brain naturally stop the internal voice&quot;.</li>
-<li>&quot;Within a few weeks you'll double your reading speed.&quot;</li>
-<li>The cover shows one word at a time in the Spritz style, labelled &quot;360 wpm&quot;.</li>
+<li>"You don't actually need to 'speak' words in your head to understand them."</li>
+<li>"If you stop the internal voice and let your eyes move faster, you can easily read 500–1,000 words per minute or more."</li>
+<li>Apps that flash words one at a time make "your brain naturally stop the internal voice".</li>
+<li>"Within a few weeks you'll double your reading speed."</li>
+<li>The cover shows one word at a time in the Spritz style, labelled "360 wpm".</li>
 <li>That review says the caption talks about flashing-word apps but <strong>names no app</strong>.</li>
 </ul>
 </li>
-<li>⚠️ <strong>Access note:</strong> on 16 Dec 2026 the reel's public embed page said &quot;The link to this photo or video may be broken, or the post may have been removed.&quot; So the claims above come from the earlier viewing, not a fresh read of the caption.</li>
+<li>⚠️ <strong>Access note:</strong> on 16 Dec 2026 the reel's public embed page said "The link to this photo or video may be broken, or the post may have been removed." So the claims above come from the earlier viewing, not a fresh read of the caption.</li>
 </ul>
 </div></details>
 <details class="sec"><summary><span>2. How fast do people actually read? (norms)</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> most adults read about 238 words a minute for non-fiction. That's the honest baseline to compare yourself against.</p>
@@ -58,10 +58,10 @@
 <li><strong>Brysbaert (2019)</strong>, a meta-analysis of <strong>190 studies and 18,573 participants</strong>: average adult silent reading in English is <strong>238 wpm for non-fiction</strong> and <strong>260 wpm for fiction</strong>. The difference is mostly explained by longer words in non-fiction. [1] ✅</li>
 <li><strong>Typical ranges:</strong> for non-fiction, most adults fall between <strong>175 and 300 wpm</strong>. For fiction, <strong>200–320 wpm</strong>. Reading aloud averages <strong>183 wpm</strong>. Rates are lower for children, older adults and second-language readers. [1]</li>
 <li><strong>Rayner et al. (2016):</strong> college-educated adults who are good readers usually read at about <strong>200 to 400 wpm</strong>. [2]</li>
-<li><strong>Listening is about as fast as reading.</strong> Brysbaert notes reading rates are &quot;in line with maximum listening speed&quot;. A 2021 study found the most efficient listening rate was about <strong>269 wpm</strong>, close to the readers' own reading rate. Comprehension held at 270 wpm and dropped sharply at 315 wpm. [1][11]</li>
+<li><strong>Listening is about as fast as reading.</strong> Brysbaert notes reading rates are "in line with maximum listening speed". A 2021 study found the most efficient listening rate was about <strong>269 wpm</strong>, close to the readers' own reading rate. Comprehension held at 270 wpm and dropped sharply at 315 wpm. [1][11]</li>
 </ul>
 <blockquote class="means">
-<p><strong>What this means for you:</strong> if you read around 200–300 wpm, you're normal, not slow. The reel's &quot;you don't read fast&quot; framing compares you with a promise, not with real readers.</p><br>
+<p><strong>What this means for you:</strong> if you read around 200–300 wpm, you're normal, not slow. The reel's "you don't read fast" framing compares you with a promise, not with real readers.</p><br>
 </blockquote>
 <blockquote class="say">
 <p class="say-title"><strong>Say it better</strong><br>
@@ -70,29 +70,29 @@
 <strong>Why:</strong> Name the specific thing. A number with comprehension beside it beats a feeling.</p><br>
 </blockquote>
 </div></details>
-<details class="sec"><summary><span>3. The 2016 Rayner review: &quot;So much to read, so little time&quot;</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> the biggest review of the science says speed and understanding trade off, and skill with language matters most.</p>
+<details class="sec"><summary><span>3. The 2016 Rayner review: "So much to read, so little time"</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> the biggest review of the science says speed and understanding trade off, and skill with language matters most.</p>
 <p>Rayner, Schotter, Masson, Potter &amp; Treiman, <em>Psychological Science in the Public Interest</em>, 2016. It reviews decades of eye-movement and comprehension research. [2][3]</p>
 <p>Key conclusions, in their words or close to them:</p>
 <ul>
-<li>&quot;There is a trade-off between speed and accuracy.&quot; It's <strong>unlikely</strong> readers can &quot;double or triple their reading speeds (e.g., from around 250 to 500–750 words per minute)&quot; and still understand the text as well as at normal speed. [2]</li>
-<li>If full understanding isn't the goal, &quot;speed reading or skimming the text will allow the reader to get through it faster with moderate comprehension.&quot; [2]</li>
-<li>&quot;The way to maintain high comprehension and get through text faster is to practice reading and to become a more skilled language user (e.g., through increased vocabulary). This is because language skill is at the heart of reading speed.&quot; [2]</li>
-<li>&quot;There is no such magic bullet.&quot; [2]</li>
+<li>"There is a trade-off between speed and accuracy." It's <strong>unlikely</strong> readers can "double or triple their reading speeds (e.g., from around 250 to 500–750 words per minute)" and still understand the text as well as at normal speed. [2]</li>
+<li>If full understanding isn't the goal, "speed reading or skimming the text will allow the reader to get through it faster with moderate comprehension." [2]</li>
+<li>"The way to maintain high comprehension and get through text faster is to practice reading and to become a more skilled language user (e.g., through increased vocabulary). This is because language skill is at the heart of reading speed." [2]</li>
+<li>"There is no such magic bullet." [2]</li>
 </ul>
 <p><strong>What trained speed readers actually do:</strong></p>
 <ul>
-<li><strong>Just, Masson &amp; Carpenter (1980)</strong>, as reviewed by Rayner: speed readers (about 600–700 wpm) beat skimmers on gist questions but did <strong>worse than normal readers</strong> (about 250 wpm). On detail questions, speed readers were no better than skimmers. On technical <em>Scientific American</em> texts, where readers lacked background knowledge, the speed readers lost even their gist advantage. The authors concluded speed-reading students &quot;are essentially being taught to skim&quot;. [2]</li>
+<li><strong>Just, Masson &amp; Carpenter (1980)</strong>, as reviewed by Rayner: speed readers (about 600–700 wpm) beat skimmers on gist questions but did <strong>worse than normal readers</strong> (about 250 wpm). On detail questions, speed readers were no better than skimmers. On technical <em>Scientific American</em> texts, where readers lacked background knowledge, the speed readers lost even their gist advantage. The authors concluded speed-reading students "are essentially being taught to skim". [2]</li>
 <li><strong>Calef et al. (1999):</strong> after a speed-reading course, readers went from about 280 to about 400 wpm, but comprehension fell from 81% to 74%. [2]</li>
-<li><strong>Homa (1983):</strong> two graduates of a speed-reading programme &quot;read&quot; a college textbook in under 6 minutes (15,000+ wpm), but scored poorly on comprehension. Their special skill was &quot;a remarkable dexterity in page-turning&quot;. [2]</li>
+<li><strong>Homa (1983):</strong> two graduates of a speed-reading programme "read" a college textbook in under 6 minutes (15,000+ wpm), but scored poorly on comprehension. Their special skill was "a remarkable dexterity in page-turning". [2]</li>
 </ul>
 </div></details>
 <details class="sec"><summary><span>4. Subvocalization: the inner voice</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> the voice in your head isn't the problem. It helps you understand harder text.</p>
 <ul>
-<li><strong>What it is:</strong> the inner &quot;saying&quot; or &quot;hearing&quot; of words while you read silently. Speed-reading courses often call it a drag on speed. [2]</li>
-<li><strong>Readers use word sounds automatically.</strong> In Van Orden (1987), people wrongly accepted &quot;meet&quot; as a food (sound-alike of &quot;meat&quot;) about 19% of the time, against 3% for &quot;melt&quot;. In Treiman et al. (1983), readers accepted &quot;She has blonde hare&quot; about 12% of the time, against 5% for &quot;harm&quot;. So sound is part of how meaning is reached. [2] ✅</li>
+<li><strong>What it is:</strong> the inner "saying" or "hearing" of words while you read silently. Speed-reading courses often call it a drag on speed. [2]</li>
+<li><strong>Readers use word sounds automatically.</strong> In Van Orden (1987), people wrongly accepted "meet" as a food (sound-alike of "meat") about 19% of the time, against 3% for "melt". In Treiman et al. (1983), readers accepted "She has blonde hare" about 12% of the time, against 5% for "harm". So sound is part of how meaning is reached. [2] ✅</li>
 <li><strong>Blocking it hurts harder texts.</strong> With biofeedback to reduce speech-muscle activity, comprehension was unaffected for easy text but <strong>impaired for difficult text</strong> (Hardyck &amp; Petrinovich, 1970). Repeating an irrelevant word aloud while reading also hurt comprehension (Daneman &amp; Newson, 1992). [2]</li>
-<li><strong>Rayner's verdict:</strong> &quot;inner speech is not a nuisance activity that must be eliminated… translating visual information into phonological form… helps readers to understand it.&quot; [2]</li>
-<li><strong>Scott Young changed his mind too.</strong> After years of promoting speed reading, he wrote in 2015: &quot;I was wrong. Subvocalization shouldn't be avoided.&quot; [13]</li>
+<li><strong>Rayner's verdict:</strong> "inner speech is not a nuisance activity that must be eliminated… translating visual information into phonological form… helps readers to understand it." [2]</li>
+<li><strong>Scott Young changed his mind too.</strong> After years of promoting speed reading, he wrote in 2015: "I was wrong. Subvocalization shouldn't be avoided." [13]</li>
 <li>⚠️ <strong>Nuance:</strong> a slow, word-by-word inner voice is common in newer or weaker readers. As words become more familiar, reading gets smoother and the inner voice less effortful. That's a result of skill, not a trick you switch on.</li>
 </ul>
 <blockquote class="means">
@@ -109,24 +109,24 @@
 <ul>
 <li><strong>How eyes read:</strong> they jump (<strong>saccades</strong>) and pause (<strong>fixations</strong>). Fixations last about <strong>250 ms</strong> in experienced adults. New visual information comes in during fixations, not during saccades. [2]</li>
 <li><strong>Fast readers</strong> make shorter fixations, longer saccades and fewer regressions than slow readers, but this reflects language skill more than eye control. [2]</li>
-<li><strong>Eye movements are a small slice of reading time.</strong> They &quot;account for no more than 10% of the overall time we spend reading&quot;. [3]</li>
+<li><strong>Eye movements are a small slice of reading time.</strong> They "account for no more than 10% of the overall time we spend reading". [3]</li>
 <li><strong>Looking back is useful.</strong> Readers make <strong>regressions</strong> (going back to reread) about <strong>10–15%</strong> of the time. When Schotter, Tran &amp; Rayner (2014) masked each word once the eyes left it, so rereading was impossible, comprehension dropped, even for straightforward sentences. [4][5] ✅</li>
-<li><strong>Seeing more words at once is limited.</strong> The eye takes in only a small span: about 2–3 letters left of fixation and 7–8 to the right in English. Claims that you can learn to take in &quot;10–14 words&quot; in one fixation are &quot;clearly at odds with the evidence&quot;. [12]</li>
+<li><strong>Seeing more words at once is limited.</strong> The eye takes in only a small span: about 2–3 letters left of fixation and 7–8 to the right in English. Claims that you can learn to take in "10–14 words" in one fixation are "clearly at odds with the evidence". [12]</li>
 <li><strong>Modelling the ceiling.</strong> A 2026 Conversation article reports E-Z Reader simulations: perfect eye placement gave only about a <strong>3.6%</strong> gain (307 → 318 wpm). Removing eye movements <em>and</em> attention shifts gave about <strong>40%</strong> (to 429 wpm), but with a predicted drop in comprehension. [12]</li>
 </ul>
 </div></details>
 <details class="sec"><summary><span>6. RSVP apps (Spritz and similar)</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> flashing words one at a time feels fast, but you can't glance back, so understanding drops.</p>
 <ul>
-<li><strong>What RSVP is:</strong> rapid serial visual presentation. Words flash one at a time in one spot, so your eyes don't move. Spritz added a highlighted &quot;optimal&quot; letter in each word. [2][6]</li>
-<li><strong>Benedetto et al. (2015), &quot;The case of Spritz&quot;:</strong> compared with normal reading, <strong>literal comprehension was lower</strong> with Spritz. It removes preview of upcoming words and the ability to reread. Eye blinks dropped sharply, which &quot;might contribute to the increase of visual fatigue&quot;. Inferential comprehension didn't differ. [6] ✅</li>
-<li><strong>Older RSVP studies</strong> (Potter et al., 1980; Juola et al., 1982), as reviewed by Rayner: comprehension was similar to normal reading at around 200 wpm, but fell by about half as the rate rose. RSVP can help you <em>see</em> all the text in limited time, &quot;at the cost of relatively poor comprehension and memory&quot;. It also stops you controlling your own pace. [2]</li>
-<li><strong>Another 2017 study</strong>, &quot;Modern Speed-Reading Apps Do Not Foster Reading Comprehension&quot;, found static text gave better comprehension than RSVP apps. (Known from the abstract/summary only; the full text wasn't opened.) [14] ⚠️</li>
+<li><strong>What RSVP is:</strong> rapid serial visual presentation. Words flash one at a time in one spot, so your eyes don't move. Spritz added a highlighted "optimal" letter in each word. [2][6]</li>
+<li><strong>Benedetto et al. (2015), "The case of Spritz":</strong> compared with normal reading, <strong>literal comprehension was lower</strong> with Spritz. It removes preview of upcoming words and the ability to reread. Eye blinks dropped sharply, which "might contribute to the increase of visual fatigue". Inferential comprehension didn't differ. [6] ✅</li>
+<li><strong>Older RSVP studies</strong> (Potter et al., 1980; Juola et al., 1982), as reviewed by Rayner: comprehension was similar to normal reading at around 200 wpm, but fell by about half as the rate rose. RSVP can help you <em>see</em> all the text in limited time, "at the cost of relatively poor comprehension and memory". It also stops you controlling your own pace. [2]</li>
+<li><strong>Another 2017 study</strong>, "Modern Speed-Reading Apps Do Not Foster Reading Comprehension", found static text gave better comprehension than RSVP apps. (Known from the abstract/summary only; the full text wasn't opened.) [14] ⚠️</li>
 <li><strong>Where RSVP is fine:</strong> short, easy, low-stakes text, or a focus aid. Reddit users often say the same: comfortable for familiar or casual reading, weaker for dense or technical text (see <code>social.md</code>). [Low]</li>
 </ul>
 </div></details>
 <details class="sec"><summary><span>7. The speed–comprehension trade-off</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> read faster and you understand less. The trick is choosing when that's worth it.</p>
 <ul>
-<li>Speed and accuracy trade off &quot;as there is in all forms of behavior&quot;. Spending less time on the text means understanding less of it. [2][3] ✅</li>
+<li>Speed and accuracy trade off "as there is in all forms of behavior". Spending less time on the text means understanding less of it. [2][3] ✅</li>
 <li><strong>Skimming</strong> can be two to four times faster than normal reading, with lower comprehension. [2]</li>
 <li><strong>A 2023 training study</strong> (Klimovich, Tiffin-Richards &amp; Richter, <em>Journal of Research in Reading</em>): app-based speed-reading training and metacognitive training both raised reading speed compared with no training, <strong>but neither gave dramatic gains</strong>, and <strong>comprehension was unchanged</strong>. (From search summaries of the abstract; the publisher page returned 403.) [15] ⚠️</li>
 <li><strong>Feeling fast isn't the same as understanding.</strong> In a NASA-funded look at PhotoReading, an expert rated her understanding 4.5 out of 5 <em>before</em> the test, then scored at or near chance on the exam. [7]</li>
@@ -135,7 +135,7 @@
 <p class="say-title"><strong>Say it better</strong><br>
 <strong>Quick version:</strong> i'll just read faster<br>
 <strong>Clearer version:</strong> I'll skim the easy parts and slow down on the parts I need to remember, so I save time without losing what matters.<br>
-<strong>Why:</strong> Finish the &quot;so&quot;. The reason shows you're choosing a gear, not just rushing.</p><br>
+<strong>Why:</strong> Finish the "so". The reason shows you're choosing a gear, not just rushing.</p><br>
 </blockquote>
 </div></details>
 <details class="sec"><summary><span>8. What genuinely improves reading</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> practice, vocabulary, knowing why you're reading, and recalling it afterwards. Not tricks.</p>
@@ -149,57 +149,57 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Vocabulary</strong></td>
-<td>Common words get shorter fixations. The more often you meet a word, the faster you read it.</td>
-<td>[2] ✅</td>
+<td data-label="What helps"><strong>Vocabulary</strong></td>
+<td data-label="Why">Common words get shorter fixations. The more often you meet a word, the faster you read it.</td>
+<td data-label="Evidence">[2] ✅</td>
 </tr>
 <tr>
-<td><strong>Background knowledge</strong></td>
-<td>You predict what's coming and fill gaps. Speed readers' gist advantage disappeared on technical texts they didn't know.</td>
-<td>[2] ✅</td>
+<td data-label="What helps"><strong>Background knowledge</strong></td>
+<td data-label="Why">You predict what's coming and fill gaps. Speed readers' gist advantage disappeared on technical texts they didn't know.</td>
+<td data-label="Evidence">[2] ✅</td>
 </tr>
 <tr>
-<td><strong>Reading more, and reading varied texts</strong></td>
-<td>Builds vocabulary and expectations. &quot;Reading more, and reading varied texts, will increase your vocabulary&quot;.</td>
-<td>[2][3] ✅</td>
+<td data-label="What helps"><strong>Reading more, and reading varied texts</strong></td>
+<td data-label="Why">Builds vocabulary and expectations. "Reading more, and reading varied texts, will increase your vocabulary".</td>
+<td data-label="Evidence">[2][3] ✅</td>
 </tr>
 <tr>
-<td><strong>Skimming strategy</strong></td>
-<td>Headings, the start and end of paragraphs, and choosing what to read carefully. Good when you need the gist or a fact.</td>
-<td>[2] ✅</td>
+<td data-label="What helps"><strong>Skimming strategy</strong></td>
+<td data-label="Why">Headings, the start and end of paragraphs, and choosing what to read carefully. Good when you need the gist or a fact.</td>
+<td data-label="Evidence">[2] ✅</td>
 </tr>
 <tr>
-<td><strong>Changing gear on purpose</strong></td>
-<td>Slow down for hard or important text. Speed up only when moderate understanding is enough.</td>
-<td>[2][3] ✅</td>
+<td data-label="What helps"><strong>Changing gear on purpose</strong></td>
+<td data-label="Why">Slow down for hard or important text. Speed up only when moderate understanding is enough.</td>
+<td data-label="Evidence">[2][3] ✅</td>
 </tr>
 <tr>
-<td><strong>Retrieval and spacing</strong> (for remembering)</td>
-<td>Practice testing and distributed practice are rated &quot;high utility&quot; learning techniques.</td>
-<td>[16] ✅</td>
+<td data-label="What helps"><strong>Retrieval and spacing</strong> (for remembering)</td>
+<td data-label="Why">Practice testing and distributed practice are rated "high utility" learning techniques.</td>
+<td data-label="Evidence">[16] ✅</td>
 </tr>
 </tbody>
 </table></div>
 </div></details>
 <details class="sec"><summary><span>9. Woody Allen and the World Speed Reading Championships</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> the funniest evidence: very fast 'readers' often can't say what they read.</p>
 <ul>
-<li><strong>Woody Allen's line</strong>, as quoted by Rayner et al.: &quot;I took a speed reading course where you run your finger down the middle of the page and was able to read War and Peace in 20 minutes. It's about Russia.&quot; [2] It's a joke, but it captures the point: speed without understanding.</li>
+<li><strong>Woody Allen's line</strong>, as quoted by Rayner et al.: "I took a speed reading course where you run your finger down the middle of the page and was able to read War and Peace in 20 minutes. It's about Russia." [2] It's a joke, but it captures the point: speed without understanding.</li>
 <li><strong>Championship claims:</strong>
 <ul>
 <li>In 2007, six-time World Speed Reading Champion <strong>Anne Jones</strong> read the latest Harry Potter book in about 47 minutes, over <strong>4,200 wpm</strong>. [2]</li>
 <li><strong>Howard Berg</strong> has claimed up to <strong>30,000 wpm</strong>. [2]</li>
-<li>Wikipedia notes top competitors &quot;typically read around 1,000 to 2,000 words per minute with approximately 50% comprehension or above&quot;. [7] 🧪</li>
+<li>Wikipedia notes top competitors "typically read around 1,000 to 2,000 words per minute with approximately 50% comprehension or above". [7] 🧪</li>
 </ul>
 </li>
 <li><strong>Why researchers are cautious:</strong>
 <ul>
 <li>Jones had read the earlier books in the series, so she brought a lot of background knowledge. [2][8]</li>
-<li>&quot;A more thorough assessment of comprehension achieved by speed readers like Jones and Berg… is lacking.&quot; [2]</li>
+<li>"A more thorough assessment of comprehension achieved by speed readers like Jones and Berg… is lacking." [2]</li>
 <li>Carver argued the fastest college readers top out around <strong>600 wpm</strong>. [7]</li>
-<li>Reading scientist Mark Seidenberg: people are &quot;as likely to read thousands of words per minute as they are to run faster than the speed of light&quot;, unless &quot;reading&quot; is redefined to drop comprehension. [9]</li>
+<li>Reading scientist Mark Seidenberg: people are "as likely to read thousands of words per minute as they are to run faster than the speed of light", unless "reading" is redefined to drop comprehension. [9]</li>
 </ul>
 </li>
-<li><strong>Record claims:</strong> Guinness &quot;terminated adding speed readers to its honor list&quot;, and critics note records can be beaten by flipping through pre-read text. [7]</li>
+<li><strong>Record claims:</strong> Guinness "terminated adding speed readers to its honor list", and critics note records can be beaten by flipping through pre-read text. [7]</li>
 </ul>
 </div></details>
 <details class="sec"><summary><span>10. Verdict on each claim in the reel</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> here's each claim, scored honestly.</p>
@@ -214,58 +214,58 @@
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td>Most people read <strong>200–300 wpm</strong></td>
-<td>✅ <strong>Supported</strong></td>
-<td>Brysbaert: 238 (non-fiction), 260 (fiction). Most adults fall between 175 and 320. [1]</td>
+<td data-label="#">1</td>
+<td data-label="Reel claim">Most people read <strong>200–300 wpm</strong></td>
+<td data-label="Verdict">✅ <strong>Supported</strong></td>
+<td data-label="Why">Brysbaert: 238 (non-fiction), 260 (fiction). Most adults fall between 175 and 320. [1]</td>
 </tr>
 <tr>
-<td>2</td>
-<td>&quot;You think you read fast? You don't.&quot;</td>
-<td>❌ <strong>Not supported</strong></td>
-<td>Normal is about 240–260 wpm. Being in that range means you're typical, not slow. [1][2]</td>
+<td data-label="#">2</td>
+<td data-label="Reel claim">"You think you read fast? You don't."</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong></td>
+<td data-label="Why">Normal is about 240–260 wpm. Being in that range means you're typical, not slow. [1][2]</td>
 </tr>
 <tr>
-<td>3</td>
-<td>&quot;<strong>Subvocalization</strong> holds you back&quot;</td>
-<td>❌ <strong>Not supported</strong> (as a fix)</td>
-<td>Inner speech helps comprehension, and blocking it hurts harder text. [2][13]</td>
+<td data-label="#">3</td>
+<td data-label="Reel claim">"<strong>Subvocalization</strong> holds you back"</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong> (as a fix)</td>
+<td data-label="Why">Inner speech helps comprehension, and blocking it hurts harder text. [2][13]</td>
 </tr>
 <tr>
-<td>4</td>
-<td>&quot;<strong>Slow eye movements</strong> hold you back&quot;</td>
-<td>🟡 <strong>Partly supported</strong></td>
-<td>Eye movements are real, but they're ≤10% of reading time. Looking back aids understanding. Language processing is the real limit. [3][4]</td>
+<td data-label="#">4</td>
+<td data-label="Reel claim">"<strong>Slow eye movements</strong> hold you back"</td>
+<td data-label="Verdict">🟡 <strong>Partly supported</strong></td>
+<td data-label="Why">Eye movements are real, but they're ≤10% of reading time. Looking back aids understanding. Language processing is the real limit. [3][4]</td>
 </tr>
 <tr>
-<td>5</td>
-<td>&quot;<strong>Your brain can handle way more</strong>&quot;</td>
-<td>🟡 <strong>Partly supported</strong></td>
-<td>You can go faster by skimming, but understanding drops as speed rises. [2][12]</td>
+<td data-label="#">5</td>
+<td data-label="Reel claim">"<strong>Your brain can handle way more</strong>"</td>
+<td data-label="Verdict">🟡 <strong>Partly supported</strong></td>
+<td data-label="Why">You can go faster by skimming, but understanding drops as speed rises. [2][12]</td>
 </tr>
 <tr>
-<td>6a</td>
-<td>&quot;You don't actually need to 'speak' words in your head to understand them&quot;</td>
-<td>❌ <strong>Not supported</strong></td>
-<td>Inner speech is part of getting to meaning, and blocking it hurts harder text. [2]</td>
+<td data-label="#">6a</td>
+<td data-label="Reel claim">"You don't actually need to 'speak' words in your head to understand them"</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong></td>
+<td data-label="Why">Inner speech is part of getting to meaning, and blocking it hurts harder text. [2]</td>
 </tr>
 <tr>
-<td>6b</td>
-<td>Flashing-word apps make &quot;your brain naturally stop the internal voice&quot;</td>
-<td>❌ <strong>Not supported</strong></td>
-<td>Even with RSVP at 720 wpm, readers appeared to form sound-based representations of words (Rayner et al., citing Petrick, 1981). [2]</td>
+<td data-label="#">6b</td>
+<td data-label="Reel claim">Flashing-word apps make "your brain naturally stop the internal voice"</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong></td>
+<td data-label="Why">Even with RSVP at 720 wpm, readers appeared to form sound-based representations of words (Rayner et al., citing Petrick, 1981). [2]</td>
 </tr>
 <tr>
-<td>6c</td>
-<td>&quot;Within a few weeks you'll <strong>double</strong> your reading speed&quot;</td>
-<td>❌ <strong>Not supported</strong> as full reading</td>
-<td>Practice helps &quot;slowly and does not cause drastic increases in speed&quot;. A 2023 training study found modest gains, not the advertised ones. [2][15]</td>
+<td data-label="#">6c</td>
+<td data-label="Reel claim">"Within a few weeks you'll <strong>double</strong> your reading speed"</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong> as full reading</td>
+<td data-label="Why">Practice helps "slowly and does not cause drastic increases in speed". A 2023 training study found modest gains, not the advertised ones. [2][15]</td>
 </tr>
 <tr>
-<td>6</td>
-<td>&quot;With <strong>practice</strong> you can reach <strong>500–1,000+ wpm</strong>&quot;</td>
-<td>🟡 <strong>Partly supported</strong> on speed, ❌ on understanding</td>
-<td>Practice gives modest gains. 500+ wpm is mostly skimming, with moderate comprehension and lost detail. 1,000+ wpm with full understanding isn't supported. [2][12][15]</td>
+<td data-label="#">6</td>
+<td data-label="Reel claim">"With <strong>practice</strong> you can reach <strong>500–1,000+ wpm</strong>"</td>
+<td data-label="Verdict">🟡 <strong>Partly supported</strong> on speed, ❌ on understanding</td>
+<td data-label="Why">Practice gives modest gains. 500+ wpm is mostly skimming, with moderate comprehension and lost detail. 1,000+ wpm with full understanding isn't supported. [2][12][15]</td>
 </tr>
 </tbody>
 </table></div>
@@ -273,9 +273,9 @@
 </div></details>
 <details class="sec"><summary><span>11. How the PACE app compares with the reel</span></summary><div class="sec-body"><p class="point"><strong>The point:</strong> PACE itself promises less than the reel, and that's a good sign.</p>
 <ul>
-<li>PACE's own site and App Store page are <strong>more careful than the reel</strong>: &quot;Pace won't promise 1,000 words a minute.&quot; Its pacer runs <strong>80–400 wpm</strong>, and the target rises by at most 5% at a time, only when comprehension is <strong>80% or better</strong>. [10]</li>
+<li>PACE's own site and App Store page are <strong>more careful than the reel</strong>: "Pace won't promise 1,000 words a minute." Its pacer runs <strong>80–400 wpm</strong>, and the target rises by at most 5% at a time, only when comprehension is <strong>80% or better</strong>. [10]</li>
 <li>Its method page cites Brysbaert (2019) and Rayner et al. (2016). [10]</li>
-<li>⚠️ I couldn't confirm that the App Store &quot;Pace: Speed Reading Trainer&quot; is the same product as the Instagram account <strong>pace.reading</strong> named in the reel. The parallel review adds that the visible caption names no app at all. Treat the link as unconfirmed.</li>
+<li>⚠️ I couldn't confirm that the App Store "Pace: Speed Reading Trainer" is the same product as the Instagram account <strong>pace.reading</strong> named in the reel. The parallel review adds that the visible caption names no app at all. Treat the link as unconfirmed.</li>
 </ul>
 <blockquote class="say">
 <p class="say-title"><strong>Say it better</strong><br>
@@ -283,7 +283,7 @@
 <strong>Clearer version:</strong> Is PACE worth $3.99 a month after the trial, given it only speeds me up while I keep 80% comprehension?<br>
 <strong>Why:</strong> Name the specific thing. Price plus the feature you care about makes the decision easy to answer.</p><br>
 </blockquote>
-<hr />
+<hr>
 </div></details>
 <details class="sec"><summary><span>Sources</span></summary><div class="sec-body"><div class="tw"><table>
 <thead>
@@ -296,119 +296,118 @@
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td>Brysbaert (2019), <em>How many words do we read per minute?</em> Journal of Memory and Language 109 (abstract read via Ghent University biblio)</td>
-<td><a href="https://biblio.ugent.be/publication/8647789" target="_blank" rel="noopener">https://biblio.ugent.be/publication/8647789</a></td>
-<td>High</td>
+<td data-label="#">1</td>
+<td data-label="Source">Brysbaert (2019), <em>How many words do we read per minute?</em> Journal of Memory and Language 109 (abstract read via Ghent University biblio)</td>
+<td data-label="URL"><a href="https://biblio.ugent.be/publication/8647789" target="_blank" rel="noopener">https://biblio.ugent.be/publication/8647789</a></td>
+<td data-label="Rating">High</td>
 </tr>
 <tr>
-<td>2</td>
-<td>Rayner, Schotter, Masson, Potter &amp; Treiman (2016), <em>So Much to Read, So Little Time</em>, PSPI 17(1) (full text read via PDF copy)</td>
-<td><a href="https://journals.sagepub.com/doi/full/10.1177/1529100615623267" target="_blank" rel="noopener">https://journals.sagepub.com/doi/full/10.1177/1529100615623267</a> · PDF copy: <a href="https://www.helvry.com/wp-content/uploads/2020/06/So-Much-to-Read-So-Little-Time-How-Do-We-Read-and-Can-Speed-Reading-Help.pdf" target="_blank" rel="noopener">https://www.helvry.com/wp-content/uploads/2020/06/So-Much-to-Read-So-Little-Time-How-Do-We-Read-and-Can-Speed-Reading-Help.pdf</a></td>
-<td>High</td>
+<td data-label="#">2</td>
+<td data-label="Source">Rayner, Schotter, Masson, Potter &amp; Treiman (2016), <em>So Much to Read, So Little Time</em>, PSPI 17(1) (full text read via PDF copy)</td>
+<td data-label="URL"><a href="https://journals.sagepub.com/doi/full/10.1177/1529100615623267" target="_blank" rel="noopener">https://journals.sagepub.com/doi/full/10.1177/1529100615623267</a> · PDF copy: <a href="https://www.helvry.com/wp-content/uploads/2020/06/So-Much-to-Read-So-Little-Time-How-Do-We-Read-and-Can-Speed-Reading-Help.pdf" target="_blank" rel="noopener">https://www.helvry.com/wp-content/uploads/2020/06/So-Much-to-Read-So-Little-Time-How-Do-We-Read-and-Can-Speed-Reading-Help.pdf</a></td>
+<td data-label="Rating">High</td>
 </tr>
 <tr>
-<td>3</td>
-<td>Association for Psychological Science press release (2016), <em>Speed Reading Promises Are Too Good to Be True</em></td>
-<td><a href="https://www.psychologicalscience.org/news/releases/speed-reading-promises-are-too-good-to-be-true-scientists-find.html" target="_blank" rel="noopener">https://www.psychologicalscience.org/news/releases/speed-reading-promises-are-too-good-to-be-true-scientists-find.html</a></td>
-<td>High</td>
+<td data-label="#">3</td>
+<td data-label="Source">Association for Psychological Science press release (2016), <em>Speed Reading Promises Are Too Good to Be True</em></td>
+<td data-label="URL"><a href="https://www.psychologicalscience.org/news/releases/speed-reading-promises-are-too-good-to-be-true-scientists-find.html" target="_blank" rel="noopener">https://www.psychologicalscience.org/news/releases/speed-reading-promises-are-too-good-to-be-true-scientists-find.html</a></td>
+<td data-label="Rating">High</td>
 </tr>
 <tr>
-<td>4</td>
-<td>UC San Diego news (2014) on Schotter, Tran &amp; Rayner, <em>Don't Believe What You Read (Only Once)</em></td>
-<td><a href="https://today.ucsd.edu/story/dont_believe_what_you_read_only_once_speed_reading_apps_may_impair_reading" target="_blank" rel="noopener">https://today.ucsd.edu/story/dont_believe_what_you_read_only_once_speed_reading_apps_may_impair_reading</a></td>
-<td>High</td>
+<td data-label="#">4</td>
+<td data-label="Source">UC San Diego news (2014) on Schotter, Tran &amp; Rayner, <em>Don't Believe What You Read (Only Once)</em></td>
+<td data-label="URL"><a href="https://today.ucsd.edu/story/dont_believe_what_you_read_only_once_speed_reading_apps_may_impair_reading" target="_blank" rel="noopener">https://today.ucsd.edu/story/dont_believe_what_you_read_only_once_speed_reading_apps_may_impair_reading</a></td>
+<td data-label="Rating">High</td>
 </tr>
 <tr>
-<td>5</td>
-<td>Schotter, Tran &amp; Rayner (2014), <em>Psychological Science</em></td>
-<td><a href="https://journals.sagepub.com/doi/10.1177/0956797614531148" target="_blank" rel="noopener">https://journals.sagepub.com/doi/10.1177/0956797614531148</a></td>
-<td>High</td>
+<td data-label="#">5</td>
+<td data-label="Source">Schotter, Tran &amp; Rayner (2014), <em>Psychological Science</em></td>
+<td data-label="URL"><a href="https://journals.sagepub.com/doi/10.1177/0956797614531148" target="_blank" rel="noopener">https://journals.sagepub.com/doi/10.1177/0956797614531148</a></td>
+<td data-label="Rating">High</td>
 </tr>
 <tr>
-<td>6</td>
-<td>Benedetto et al. (2015), <em>Rapid serial visual presentation in reading: The case of Spritz</em>, Computers in Human Behavior 45</td>
-<td><a href="https://tsw.it/wp-content/uploads/Rapid-serial-visual-presentation-in-reading-The-case-of-Spritz-1.pdf" target="_blank" rel="noopener">https://tsw.it/wp-content/uploads/Rapid-serial-visual-presentation-in-reading-The-case-of-Spritz-1.pdf</a></td>
-<td>High</td>
+<td data-label="#">6</td>
+<td data-label="Source">Benedetto et al. (2015), <em>Rapid serial visual presentation in reading: The case of Spritz</em>, Computers in Human Behavior 45</td>
+<td data-label="URL"><a href="https://tsw.it/wp-content/uploads/Rapid-serial-visual-presentation-in-reading-The-case-of-Spritz-1.pdf" target="_blank" rel="noopener">https://tsw.it/wp-content/uploads/Rapid-serial-visual-presentation-in-reading-The-case-of-Spritz-1.pdf</a></td>
+<td data-label="Rating">High</td>
 </tr>
 <tr>
-<td>7</td>
-<td>Wikipedia, <em>Speed reading</em> (secondary; cites Carver, McNamara/NASA, championship figures)</td>
-<td><a href="https://en.wikipedia.org/wiki/Speed_reading" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Speed_reading</a></td>
-<td>Medium</td>
+<td data-label="#">7</td>
+<td data-label="Source">Wikipedia, <em>Speed reading</em> (secondary; cites Carver, McNamara/NASA, championship figures)</td>
+<td data-label="URL"><a href="https://en.wikipedia.org/wiki/Speed_reading" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Speed_reading</a></td>
+<td data-label="Rating">Medium</td>
 </tr>
 <tr>
-<td>8</td>
-<td>Dr Jen Martin (2017), <em>The fiction and facts of speed reading</em></td>
-<td><a href="https://scidocmartin.com/2017/02/15/the-fiction-and-facts-of-speed-reading/" target="_blank" rel="noopener">https://scidocmartin.com/2017/02/15/the-fiction-and-facts-of-speed-reading/</a></td>
-<td>Medium</td>
+<td data-label="#">8</td>
+<td data-label="Source">Dr Jen Martin (2017), <em>The fiction and facts of speed reading</em></td>
+<td data-label="URL"><a href="https://scidocmartin.com/2017/02/15/the-fiction-and-facts-of-speed-reading/" target="_blank" rel="noopener">https://scidocmartin.com/2017/02/15/the-fiction-and-facts-of-speed-reading/</a></td>
+<td data-label="Rating">Medium</td>
 </tr>
 <tr>
-<td>9</td>
-<td>Mark Seidenberg (2017), <em>Sorry, But Speed Reading Won't Help You Read More</em>, WIRED</td>
-<td><a href="https://www.wired.com/2017/01/make-resolution-read-speed-reading-wont-help/" target="_blank" rel="noopener">https://www.wired.com/2017/01/make-resolution-read-speed-reading-wont-help/</a></td>
-<td>Medium</td>
+<td data-label="#">9</td>
+<td data-label="Source">Mark Seidenberg (2017), <em>Sorry, But Speed Reading Won't Help You Read More</em>, WIRED</td>
+<td data-label="URL"><a href="https://www.wired.com/2017/01/make-resolution-read-speed-reading-wont-help/" target="_blank" rel="noopener">https://www.wired.com/2017/01/make-resolution-read-speed-reading-wont-help/</a></td>
+<td data-label="Rating">Medium</td>
 </tr>
 <tr>
-<td>10</td>
-<td>PACE: site, method page, App Store listing</td>
-<td><a href="https://pace.webmoose.io/" target="_blank" rel="noopener">https://pace.webmoose.io/</a> · <a href="https://pace.webmoose.io/methodology/" target="_blank" rel="noopener">https://pace.webmoose.io/methodology/</a> · <a href="https://apps.apple.com/us/app/pace-speed-reading-trainer/id6796383323" target="_blank" rel="noopener">https://apps.apple.com/us/app/pace-speed-reading-trainer/id6796383323</a></td>
-<td>Medium (maker's own claims)</td>
+<td data-label="#">10</td>
+<td data-label="Source">PACE: site, method page, App Store listing</td>
+<td data-label="URL"><a href="https://pace.webmoose.io/" target="_blank" rel="noopener">https://pace.webmoose.io/</a> · <a href="https://pace.webmoose.io/methodology/" target="_blank" rel="noopener">https://pace.webmoose.io/methodology/</a> · <a href="https://apps.apple.com/us/app/pace-speed-reading-trainer/id6796383323" target="_blank" rel="noopener">https://apps.apple.com/us/app/pace-speed-reading-trainer/id6796383323</a></td>
+<td data-label="Rating">Medium (maker's own claims)</td>
 </tr>
 <tr>
-<td>11</td>
-<td><em>A lingering question addressed: Reading rate and most efficient listening rate are highly similar</em> (2021), via PubMed listing</td>
-<td><a href="https://pubmed.ncbi.nlm.nih.gov/34516216/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/34516216/</a></td>
-<td>High (abstract via search summary)</td>
+<td data-label="#">11</td>
+<td data-label="Source"><em>A lingering question addressed: Reading rate and most efficient listening rate are highly similar</em> (2021), via PubMed listing</td>
+<td data-label="URL"><a href="https://pubmed.ncbi.nlm.nih.gov/34516216/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/34516216/</a></td>
+<td data-label="Rating">High (abstract via search summary)</td>
 </tr>
 <tr>
-<td>12</td>
-<td>The Conversation (Aug 2026), <em>Some speed-reading apps make big claims. But how fast can we actually read?</em></td>
-<td><a href="https://theconversation.com/some-speed-reading-apps-make-big-claims-but-how-fast-can-humans-actually-read-287497" target="_blank" rel="noopener">https://theconversation.com/some-speed-reading-apps-make-big-claims-but-how-fast-can-humans-actually-read-287497</a></td>
-<td>Medium</td>
+<td data-label="#">12</td>
+<td data-label="Source">The Conversation (Aug 2026), <em>Some speed-reading apps make big claims. But how fast can we actually read?</em></td>
+<td data-label="URL"><a href="https://theconversation.com/some-speed-reading-apps-make-big-claims-but-how-fast-can-humans-actually-read-287497" target="_blank" rel="noopener">https://theconversation.com/some-speed-reading-apps-make-big-claims-but-how-fast-can-humans-actually-read-287497</a></td>
+<td data-label="Rating">Medium</td>
 </tr>
 <tr>
-<td>13</td>
-<td>Scott H Young (2015), <em>I Was Wrong About Speed Reading</em></td>
-<td><a href="https://www.scotthyoung.com/blog/2015/01/19/speed-reading-redo/" target="_blank" rel="noopener">https://www.scotthyoung.com/blog/2015/01/19/speed-reading-redo/</a></td>
-<td>Medium</td>
+<td data-label="#">13</td>
+<td data-label="Source">Scott H Young (2015), <em>I Was Wrong About Speed Reading</em></td>
+<td data-label="URL"><a href="https://www.scotthyoung.com/blog/2015/01/19/speed-reading-redo/" target="_blank" rel="noopener">https://www.scotthyoung.com/blog/2015/01/19/speed-reading-redo/</a></td>
+<td data-label="Rating">Medium</td>
 </tr>
 <tr>
-<td>14</td>
-<td><em>Modern Speed-Reading Apps Do Not Foster Reading Comprehension</em> (2017), American Journal of Psychology</td>
-<td><a href="https://doi.org/10.5406/amerjpsyc.130.2.0183" target="_blank" rel="noopener">https://doi.org/10.5406/amerjpsyc.130.2.0183</a></td>
-<td>High (summary only)</td>
+<td data-label="#">14</td>
+<td data-label="Source"><em>Modern Speed-Reading Apps Do Not Foster Reading Comprehension</em> (2017), American Journal of Psychology</td>
+<td data-label="URL"><a href="https://doi.org/10.5406/amerjpsyc.130.2.0183" target="_blank" rel="noopener">https://doi.org/10.5406/amerjpsyc.130.2.0183</a></td>
+<td data-label="Rating">High (summary only)</td>
 </tr>
 <tr>
-<td>15</td>
-<td>Klimovich, Tiffin-Richards &amp; Richter (2023), <em>Does speed-reading training work, and if so, why?</em>, Journal of Research in Reading</td>
-<td><a href="https://doi.org/10.1111/1467-9817.12417" target="_blank" rel="noopener">https://doi.org/10.1111/1467-9817.12417</a></td>
-<td>High (summary only)</td>
+<td data-label="#">15</td>
+<td data-label="Source">Klimovich, Tiffin-Richards &amp; Richter (2023), <em>Does speed-reading training work, and if so, why?</em>, Journal of Research in Reading</td>
+<td data-label="URL"><a href="https://doi.org/10.1111/1467-9817.12417" target="_blank" rel="noopener">https://doi.org/10.1111/1467-9817.12417</a></td>
+<td data-label="Rating">High (summary only)</td>
 </tr>
 <tr>
-<td>16</td>
-<td>Dunlosky et al. (2013), <em>Improving Students' Learning With Effective Learning Techniques</em>, PSPI</td>
-<td><a href="https://doi.org/10.1177/1529100612453266" target="_blank" rel="noopener">https://doi.org/10.1177/1529100612453266</a></td>
-<td>High</td>
+<td data-label="#">16</td>
+<td data-label="Source">Dunlosky et al. (2013), <em>Improving Students' Learning With Effective Learning Techniques</em>, PSPI</td>
+<td data-label="URL"><a href="https://doi.org/10.1177/1529100612453266" target="_blank" rel="noopener">https://doi.org/10.1177/1529100612453266</a></td>
+<td data-label="Rating">High</td>
 </tr>
 </tbody>
 </table></div>
 </div></details>
 <details class="sec"><summary><span>Words to own</span></summary><div class="sec-body"><ul>
-<li><strong>wpm (words per minute):</strong> reading speed. <em>Say it:</em> &quot;I'm about 250 wpm on non-fiction, with 80% comprehension.&quot;</li>
-<li><strong>Comprehension:</strong> how much you actually understood. <em>Say it:</em> &quot;Speed means nothing without a comprehension score.&quot;</li>
-<li><strong>Subvocalization:</strong> the inner voice while you read. <em>Say it:</em> &quot;I don't fight my subvocalization; it helps on hard text.&quot;</li>
-<li><strong>Saccade / fixation:</strong> the eye's jump / the eye's pause. <em>Say it:</em> &quot;Reading happens in the fixations, not the jumps.&quot;</li>
-<li><strong>Speed–accuracy trade-off:</strong> going faster costs accuracy. <em>Say it:</em> &quot;It's a speed–accuracy trade-off, so I'll pick my gear.&quot;</li>
-<li><strong>Skimming:</strong> fast reading for the gist, not detail. <em>Say it:</em> &quot;Above 500 wpm I'm really skimming, and that's fine for news.&quot;</li>
-<li><strong>RSVP:</strong> words flashed one at a time in one spot. <em>Say it:</em> &quot;RSVP feels quick, but I can't look back, so I lose detail.&quot;</li>
+<li><strong>wpm (words per minute):</strong> reading speed. <em>Say it:</em> "I'm about 250 wpm on non-fiction, with 80% comprehension."</li>
+<li><strong>Comprehension:</strong> how much you actually understood. <em>Say it:</em> "Speed means nothing without a comprehension score."</li>
+<li><strong>Subvocalization:</strong> the inner voice while you read. <em>Say it:</em> "I don't fight my subvocalization; it helps on hard text."</li>
+<li><strong>Saccade / fixation:</strong> the eye's jump / the eye's pause. <em>Say it:</em> "Reading happens in the fixations, not the jumps."</li>
+<li><strong>Speed–accuracy trade-off:</strong> going faster costs accuracy. <em>Say it:</em> "It's a speed–accuracy trade-off, so I'll pick my gear."</li>
+<li><strong>Skimming:</strong> fast reading for the gist, not detail. <em>Say it:</em> "Above 500 wpm I'm really skimming, and that's fine for news."</li>
+<li><strong>RSVP:</strong> words flashed one at a time in one spot. <em>Say it:</em> "RSVP feels quick, but I can't look back, so I lose detail."</li>
 </ul>
 </div></details>
 
 <p class="srcnote">Source: <a href="content/evidence.md">evidence.md</a></p>
 </main>
 <footer class="foot"><p>Tempo · speed and comprehension, always together. Source files are in <a href="sources.html">content/</a> as Markdown copies.</p></footer>
-<script src="store.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>

@@ -139,6 +139,7 @@ td a { word-break: break-word; }
 
 /* Map */
 .mapfig { margin: 0; padding: 12px; }
+.mapfig picture { display: contents; }
 .mapfig img { width: 100%; height: auto; border-radius: 14px; display: block; }
 .mapfig figcaption { font-size: 13px; color: var(--muted); padding: 10px 6px 2px; }
 
@@ -352,6 +353,7 @@ td a { word-break: break-word; }
 .scene .spot { cursor: pointer; }
 .photo-wrap { position: relative; border-radius: 16px; overflow: auto; background: #111; max-height: 68vh; -webkit-overflow-scrolling: touch; }
 .photo-stage { position: relative; display: inline-block; min-width: 100%; }
+.photo-wrap picture { display: contents; }
 .photo-wrap img { width: 100%; height: auto; display: block; }
 @media (max-width: 640px) {
   .photo-wrap[data-zoom] img { width: 140%; max-width: none; }

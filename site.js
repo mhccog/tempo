@@ -35,9 +35,49 @@
     return "";
   }
 
+  function bindCatalog() {
+    var wrapCards = document.getElementById("catCards");
+    var filters = document.getElementById("catFilters");
+    var kinds = document.getElementById("catKinds");
+    var empty = document.getElementById("catEmpty");
+    if (!wrapCards || !filters) return;
+    var cards = Array.prototype.slice.call(wrapCards.querySelectorAll(".pcard"));
+    var rate = "all";
+    var kind = "all";
+    function apply() {
+      var shown = 0;
+      cards.forEach(function (c) {
+        var rateOk = rate === "all" || c.dataset.rate === rate;
+        var kindOk = kind === "all" || c.dataset.cat === kind;
+        c.hidden = !(rateOk && kindOk);
+        if (!c.hidden) shown += 1;
+      });
+      if (empty) empty.hidden = shown !== 0;
+    }
+    filters.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        filters.querySelectorAll("button").forEach(function (x) { x.classList.remove("on"); });
+        b.classList.add("on");
+        rate = b.dataset.f || "all";
+        apply();
+      });
+    });
+    var sel = kinds && kinds.querySelector("select");
+    if (sel) {
+      sel.addEventListener("change", function () {
+        kind = sel.value;
+        apply();
+      });
+    }
+  }
+
   function catalogify() {
     var pages = { "videos.html": 1, "apps.html": 1, "repos.html": 1, "social.html": 1 };
     if (!pages[page]) return;
+    if (document.getElementById("catCards")) {
+      bindCatalog();
+      return;
+    }
     var tables = main.querySelectorAll("details.sec .tw table");
     if (!tables.length && page !== "social.html") return;
     var wrap = document.createElement("section");
@@ -208,6 +248,7 @@
   function evidenceLead() {
     if (page !== "evidence.html" && page !== "index.html") return;
     if (page === "index.html") return;
+    if (document.getElementById("evidenceLead")) return;
     var block = el(
       '<section class="card viz" id="evidenceLead">' +
       "<h2>The findings, at a glance</h2>" +
@@ -355,6 +396,7 @@
 
   function mapLead() {
     if (page !== "map.html") return;
+    if (main.querySelector(".rings")) return;
     var html = '<section class="card"><h2>Where Tempo can grow</h2><div class="rings">' +
       '<div class="ring core"><h3>Core</h3><p>Speed reading, tested honestly: norms, trade-off, RSVP, subvocalization.</p></div>' +
       '<div class="ring read"><h3>Reading smarter</h3><ul><li>Comprehension</li><li>Skimming and scanning</li><li>Vocabulary and background knowledge</li><li>Reading more</li></ul></div>' +
@@ -381,22 +423,24 @@
     if (page !== "plan.html") return;
     var boxes = document.querySelectorAll(".daybox");
     if (!boxes.length) return;
-    var path = document.createElement("div");
-    path.className = "plan-path";
-    path.setAttribute("aria-label", "30-day path");
-    boxes.forEach(function (b) {
-      var btn = document.createElement("button");
-      btn.type = "button";
-      btn.textContent = b.dataset.day;
-      btn.addEventListener("click", function () {
-        showDay(b);
-        paint();
+    var path = document.querySelector(".plan-path");
+    var detail = document.getElementById("planDay");
+    if (!path) {
+      path = document.createElement("div");
+      path.className = "plan-path";
+      path.setAttribute("aria-label", "30-day path");
+      boxes.forEach(function (b) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = b.dataset.day;
+        path.appendChild(btn);
       });
-      path.appendChild(btn);
-    });
-    var detail = document.createElement("div");
-    detail.className = "plan-day";
-    detail.id = "planDay";
+    }
+    if (!detail) {
+      detail = document.createElement("div");
+      detail.className = "plan-day";
+      detail.id = "planDay";
+    }
     var selected = null;
     function showDay(b) {
       selected = b;
@@ -415,9 +459,15 @@
       Array.prototype.forEach.call(path.children, function (c) { c.classList.remove("now"); });
       if (firstOpen !== null) path.children[firstOpen].classList.add("now");
     }
+    Array.prototype.forEach.call(path.children, function (btn, idx) {
+      btn.addEventListener("click", function () {
+        showDay(boxes[idx]);
+        paint();
+      });
+    });
     boxes.forEach(function (b) { b.addEventListener("change", paint); });
     var bar = document.querySelector(".planbar");
-    if (bar) {
+    if (bar && !bar.contains(path)) {
       bar.appendChild(path);
       bar.appendChild(detail);
     }
@@ -469,6 +519,22 @@
       var p = h && h.nextElementSibling;
       return p && p.tagName === "P" ? p.innerHTML : fallback;
     }
+    function bindHide() {
+      host.querySelectorAll("[data-hide]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          var box = b.closest(".try");
+          var p = box.querySelector("p");
+          var ans = box.querySelector("[data-ans]");
+          if (p) p.hidden = true;
+          b.hidden = true;
+          if (ans) ans.hidden = false;
+        });
+      });
+    }
+    if (host.querySelector(".pcard")) {
+      bindHide();
+      return;
+    }
     host.innerHTML = items.map(function (it) {
       var tryBox = "";
       if (it[0] === "1") {
@@ -482,16 +548,7 @@
         tryBox +
         '<details class="mini"><summary>How to do it</summary><p>' + drillBody(it[0], it[3]) + "</p></details></article>";
     }).join("");
-    host.querySelectorAll("[data-hide]").forEach(function (b) {
-      b.addEventListener("click", function () {
-        var box = b.closest(".try");
-        var p = box.querySelector("p");
-        var ans = box.querySelector("[data-ans]");
-        if (p) p.hidden = true;
-        b.hidden = true;
-        if (ans) ans.hidden = false;
-      });
-    });
+    bindHide();
   }
 
   function baselineLead() {

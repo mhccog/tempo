@@ -66,12 +66,6 @@
   }
   addVisualsNav();
 
-  if (!document.querySelector('script[src="site.js"]')) {
-    var s = document.createElement("script");
-    s.src = "site.js";
-    document.body.appendChild(s);
-  }
-
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
     window.addEventListener("load", function () {
       navigator.serviceWorker.register("sw.js").catch(function () {});

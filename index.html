@@ -1,6 +1,4 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
+<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
@@ -10,14 +8,16 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style id="tempo-critical">html,body{background:#f5f5f7;color:#1d1d1f;margin:0}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}</style>
+<link rel="preload" href="styles.css" as="style">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="index.html">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="top-in"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">T</span><span>Tempo</span></a><nav class="topnav" aria-label="Sections"><a href="index.html" aria-current="page">Home</a><a href="evidence.html">Evidence</a><a href="drills.html">Test</a><a href="plan.html">Plan</a><a href="progress.html">Progress</a><a href="videos.html">Videos</a><a href="apps.html">Apps</a><a href="map.html">Map</a><a href="repos.html">Repos</a><a href="social.html">Social</a></nav></div></header>
-<nav class="bottom" aria-label="Main"><a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/></svg><span>Home</span></a><a href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg><span>Evidence</span></a><a href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><span>Test</span></a><a href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Plan</span></a><a href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="m7 15 4-5 3 3 5-7"/></svg><span>Progress</span></a><button type="button" id="moreBtn" aria-expanded="false" aria-controls="moreSheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>More</span></button></nav>
-<div class="sheet-bg" id="sheetBg" hidden></div>
-<div class="sheet" id="moreSheet" role="dialog" aria-label="More sections" hidden><div class="grab"></div><div class="sheet-grid"><a href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9 4.5 3-4.5 3z"/></svg><span>Videos</span></a><a href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Apps</span></a><a href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><span>Map</span></a><a href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>Repos</span></a><a href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"/></svg><span>Social</span></a><a href="review-capiomind-pace.html"><span>Reel review</span></a><a href="research-speed-reading.html"><span>Research notes</span></a><a href="baseline-test.html"><span>Baseline test (written)</span></a></div></div>
+<header class="top"><div class="top-in"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">T</span><span>Tempo</span></a><nav class="topnav" aria-label="Sections"><a href="index.html" aria-current="page">Home</a><a href="evidence.html">Evidence</a><a href="drills.html">Test</a><a href="visuals.html">Visuals</a><a href="plan.html">Plan</a><a href="progress.html">Progress</a><a href="videos.html">Videos</a><a href="apps.html">Apps</a><a href="map.html">Map</a><a href="repos.html">Repos</a><a href="social.html">Social</a></nav></div></header>
+<nav class="bottom" aria-label="Main"><a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M5.5 10v10h13V10"></path></svg><span>Home</span></a><a href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"></path></svg><span>Evidence</span></a><a href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M9.5 2.5h5"></path></svg><span>Test</span></a><a href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><span>Plan</span></a><a href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"></path><path d="M4 20h16"></path><path d="m7 15 4-5 3 3 5-7"></path></svg><span>Progress</span></a><button type="button" id="moreBtn" aria-expanded="false" aria-controls="moreSheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"></circle><circle cx="12" cy="12" r="1.6"></circle><circle cx="19" cy="12" r="1.6"></circle></svg><span>More</span></button></nav>
+<div class="sheet-bg" id="sheetBg" hidden=""></div>
+<div class="sheet" id="moreSheet" role="dialog" aria-label="More sections" hidden=""><div class="grab"></div><div class="sheet-grid"><a href="visuals.html"><span>Visual drills</span></a><a href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m10.5 9 4.5 3-4.5 3z"></path></svg><span>Videos</span></a><a href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"></rect><rect x="13" y="4" width="7" height="7" rx="2"></rect><rect x="4" y="13" width="7" height="7" rx="2"></rect><rect x="13" y="13" width="7" height="7" rx="2"></rect></svg><span>Apps</span></a><a href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"></path><path d="M9 4v14M15 6v14"></path></svg><span>Map</span></a><a href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"></path></svg><span>Repos</span></a><a href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"></path></svg><span>Social</span></a><a href="review-capiomind-pace.html"><span>Reel review</span></a><a href="research-speed-reading.html"><span>Research notes</span></a><a href="baseline-test.html"><span>Baseline test (written)</span></a></div></div>
 <main id="main" class="wrap">
 <div class="page-head"><p class="eyebrow">Home</p><h1>Tempo</h1><p class="lead">Speed and understanding, always together.</p></div>
 
@@ -32,9 +32,9 @@
 </section>
 
 <section class="act-grid" aria-label="Start here">
-  <a class="act" href="drills.html#test"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="14" fill="none" stroke="#059669" stroke-width="3"/><path d="M24 18v8l5 3" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round"/></svg><div><strong>Baseline test</strong><span>Time the passage. Answer 5 questions.</span></div></a>
-  <a class="act" href="visuals.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4" fill="#e8f8f1" stroke="#059669" stroke-width="2"/><path d="M14 28h8M14 22h20" stroke="#047857" stroke-width="2"/></svg><div><strong>Visual drills</strong><span>Scan, skim, recall. 20 short rounds.</span></div></a>
-  <a class="act" href="plan.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="12" width="28" height="26" rx="4" fill="none" stroke="#059669" stroke-width="3"/><path d="M10 20h28M18 8v8M30 8v8" stroke="#059669" stroke-width="3"/></svg><div><strong>30-day plan</strong><span>About 10–15 minutes a day.</span></div></a>
+  <a class="act" href="drills.html#test"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="14" fill="none" stroke="#059669" stroke-width="3"></circle><path d="M24 18v8l5 3" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round"></path></svg><div><strong>Baseline test</strong><span>Time the passage. Answer 5 questions.</span></div></a>
+  <a class="act" href="visuals.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4" fill="#e8f8f1" stroke="#059669" stroke-width="2"></rect><path d="M14 28h8M14 22h20" stroke="#047857" stroke-width="2"></path></svg><div><strong>Visual drills</strong><span>Scan, skim, recall. 20 short rounds.</span></div></a>
+  <a class="act" href="plan.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="12" width="28" height="26" rx="4" fill="none" stroke="#059669" stroke-width="3"></rect><path d="M10 20h28M18 8v8M30 8v8" stroke="#059669" stroke-width="3"></path></svg><div><strong>30-day plan</strong><span>About 10–15 minutes a day.</span></div></a>
 </section>
 
 <section class="card">
@@ -48,11 +48,11 @@
   <div class="btnrow"><a class="btn" href="evidence.html">Full evidence</a><a class="btn" href="review-capiomind-pace.html">Reel review</a></div>
 </section>
 
-<section><h2 class="section-title">Explore</h2><div class="tiles"><a class="tile" href="visuals.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 15h4M7 11h10"/></svg><strong>Visual drills</strong><span>Tap the picture. Time and accuracy together.</span></a><a class="tile" href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><strong>Baseline test</strong><span>Time the passage, answer 5 questions, get WPM and comprehension.</span></a><a class="tile" href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg><strong>Evidence</strong><span>Norms, the 2016 Rayner review, the inner voice, RSVP.</span></a><a class="tile" href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><strong>30-day plan</strong><span>About 10–15 minutes a day, on your phone.</span></a><a class="tile" href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="m7 15 4-5 3 3 5-7"/></svg><strong>Progress</strong><span>Your saved results, stored on this device.</span></a><a class="tile" href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9 4.5 3-4.5 3z"/></svg><strong>Videos and creators</strong><span>38 entries, each with an evidence rating.</span></a><a class="tile" href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><strong>Apps and tools</strong><span>PACE, Spritz, Anki and more, with prices and verdicts.</span></a><a class="tile" href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><strong>Expansion map</strong><span>Where Tempo can grow next.</span></a><a class="tile" href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"/></svg><strong>Social</strong><span>X, Reddit, Instagram, TikTok and YouTube.</span></a><a class="tile" href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><strong>Repos</strong><span>Open-source readers, tests and Anki tools.</span></a></div></section>
+<section><h2 class="section-title">Explore</h2><div class="tiles"><a class="tile" href="visuals.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="M7 15h4M7 11h10"></path></svg><strong>Visual drills</strong><span>Tap the picture. Time and accuracy together.</span></a><a class="tile" href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M9.5 2.5h5"></path></svg><strong>Baseline test</strong><span>Time the passage, answer 5 questions, get WPM and comprehension.</span></a><a class="tile" href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"></path></svg><strong>Evidence</strong><span>Norms, the 2016 Rayner review, the inner voice, RSVP.</span></a><a class="tile" href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><strong>30-day plan</strong><span>About 10–15 minutes a day, on your phone.</span></a><a class="tile" href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"></path><path d="M4 20h16"></path><path d="m7 15 4-5 3 3 5-7"></path></svg><strong>Progress</strong><span>Your saved results, stored on this device.</span></a><a class="tile" href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m10.5 9 4.5 3-4.5 3z"></path></svg><strong>Videos and creators</strong><span>38 entries, each with an evidence rating.</span></a><a class="tile" href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"></rect><rect x="13" y="4" width="7" height="7" rx="2"></rect><rect x="4" y="13" width="7" height="7" rx="2"></rect><rect x="13" y="13" width="7" height="7" rx="2"></rect></svg><strong>Apps and tools</strong><span>PACE, Spritz, Anki and more, with prices and verdicts.</span></a><a class="tile" href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"></path><path d="M9 4v14M15 6v14"></path></svg><strong>Expansion map</strong><span>Where Tempo can grow next.</span></a><a class="tile" href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"></path></svg><strong>Social</strong><span>X, Reddit, Instagram, TikTok and YouTube.</span></a><a class="tile" href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"></path></svg><strong>Repos</strong><span>Open-source readers, tests and Anki tools.</span></a></div></section>
 <details class="sec"><summary><span>About Tempo, the reel, and the files</span></summary><div class="sec-body"><section class="card"><h2 id="what-tempo-is">What Tempo is</h2>
 <p>Cyrus saved an Instagram reel from <strong>capiomind × pace.reading</strong>: <a href="https://www.instagram.com/p/DcmUG0vNBEK/" target="_blank" rel="noopener">instagram.com/p/DcmUG0vNBEK</a>.</p>
 <ul>
-<li>On-screen: &quot;You think you read fast? You don't. Your brain can handle way more&quot;.</li>
+<li>On-screen: "You think you read fast? You don't. Your brain can handle way more".</li>
 <li>Caption: most people read 200–300 wpm, subvocalization and slow eye movements hold you back, and practice can take you to 500–1,000+ wpm.</li>
 </ul>
 <p>He asked for a bot that works on what that video tries to do, researches more information, data and videos like it, and can expand. Tempo is that bot.</p>
@@ -81,58 +81,58 @@
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td>Most people read <strong>200–300 wpm</strong></td>
-<td>✅ <strong>Supported</strong></td>
-<td>Brysbaert: 238 (non-fiction), 260 (fiction). Most adults fall between 175 and 320. [1]</td>
+<td data-label="#">1</td>
+<td data-label="Reel claim">Most people read <strong>200–300 wpm</strong></td>
+<td data-label="Verdict">✅ <strong>Supported</strong></td>
+<td data-label="Why">Brysbaert: 238 (non-fiction), 260 (fiction). Most adults fall between 175 and 320. [1]</td>
 </tr>
 <tr>
-<td>2</td>
-<td>&quot;You think you read fast? You don't.&quot;</td>
-<td>❌ <strong>Not supported</strong></td>
-<td>Normal is about 240–260 wpm. Being in that range means you're typical, not slow. [1][2]</td>
+<td data-label="#">2</td>
+<td data-label="Reel claim">"You think you read fast? You don't."</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong></td>
+<td data-label="Why">Normal is about 240–260 wpm. Being in that range means you're typical, not slow. [1][2]</td>
 </tr>
 <tr>
-<td>3</td>
-<td>&quot;<strong>Subvocalization</strong> holds you back&quot;</td>
-<td>❌ <strong>Not supported</strong> (as a fix)</td>
-<td>Inner speech helps comprehension, and blocking it hurts harder text. [2][13]</td>
+<td data-label="#">3</td>
+<td data-label="Reel claim">"<strong>Subvocalization</strong> holds you back"</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong> (as a fix)</td>
+<td data-label="Why">Inner speech helps comprehension, and blocking it hurts harder text. [2][13]</td>
 </tr>
 <tr>
-<td>4</td>
-<td>&quot;<strong>Slow eye movements</strong> hold you back&quot;</td>
-<td>🟡 <strong>Partly supported</strong></td>
-<td>Eye movements are real, but they're ≤10% of reading time. Looking back aids understanding. Language processing is the real limit. [3][4]</td>
+<td data-label="#">4</td>
+<td data-label="Reel claim">"<strong>Slow eye movements</strong> hold you back"</td>
+<td data-label="Verdict">🟡 <strong>Partly supported</strong></td>
+<td data-label="Why">Eye movements are real, but they're ≤10% of reading time. Looking back aids understanding. Language processing is the real limit. [3][4]</td>
 </tr>
 <tr>
-<td>5</td>
-<td>&quot;<strong>Your brain can handle way more</strong>&quot;</td>
-<td>🟡 <strong>Partly supported</strong></td>
-<td>You can go faster by skimming, but understanding drops as speed rises. [2][12]</td>
+<td data-label="#">5</td>
+<td data-label="Reel claim">"<strong>Your brain can handle way more</strong>"</td>
+<td data-label="Verdict">🟡 <strong>Partly supported</strong></td>
+<td data-label="Why">You can go faster by skimming, but understanding drops as speed rises. [2][12]</td>
 </tr>
 <tr>
-<td>6a</td>
-<td>&quot;You don't actually need to 'speak' words in your head to understand them&quot;</td>
-<td>❌ <strong>Not supported</strong></td>
-<td>Inner speech is part of getting to meaning, and blocking it hurts harder text. [2]</td>
+<td data-label="#">6a</td>
+<td data-label="Reel claim">"You don't actually need to 'speak' words in your head to understand them"</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong></td>
+<td data-label="Why">Inner speech is part of getting to meaning, and blocking it hurts harder text. [2]</td>
 </tr>
 <tr>
-<td>6b</td>
-<td>Flashing-word apps make &quot;your brain naturally stop the internal voice&quot;</td>
-<td>❌ <strong>Not supported</strong></td>
-<td>Even with RSVP at 720 wpm, readers appeared to form sound-based representations of words (Rayner et al., citing Petrick, 1981). [2]</td>
+<td data-label="#">6b</td>
+<td data-label="Reel claim">Flashing-word apps make "your brain naturally stop the internal voice"</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong></td>
+<td data-label="Why">Even with RSVP at 720 wpm, readers appeared to form sound-based representations of words (Rayner et al., citing Petrick, 1981). [2]</td>
 </tr>
 <tr>
-<td>6c</td>
-<td>&quot;Within a few weeks you'll <strong>double</strong> your reading speed&quot;</td>
-<td>❌ <strong>Not supported</strong> as full reading</td>
-<td>Practice helps &quot;slowly and does not cause drastic increases in speed&quot;. A 2023 training study found modest gains, not the advertised ones. [2][15]</td>
+<td data-label="#">6c</td>
+<td data-label="Reel claim">"Within a few weeks you'll <strong>double</strong> your reading speed"</td>
+<td data-label="Verdict">❌ <strong>Not supported</strong> as full reading</td>
+<td data-label="Why">Practice helps "slowly and does not cause drastic increases in speed". A 2023 training study found modest gains, not the advertised ones. [2][15]</td>
 </tr>
 <tr>
-<td>6</td>
-<td>&quot;With <strong>practice</strong> you can reach <strong>500–1,000+ wpm</strong>&quot;</td>
-<td>🟡 <strong>Partly supported</strong> on speed, ❌ on understanding</td>
-<td>Practice gives modest gains. 500+ wpm is mostly skimming, with moderate comprehension and lost detail. 1,000+ wpm with full understanding isn't supported. [2][12][15]</td>
+<td data-label="#">6</td>
+<td data-label="Reel claim">"With <strong>practice</strong> you can reach <strong>500–1,000+ wpm</strong>"</td>
+<td data-label="Verdict">🟡 <strong>Partly supported</strong> on speed, ❌ on understanding</td>
+<td data-label="Why">Practice gives modest gains. 500+ wpm is mostly skimming, with moderate comprehension and lost detail. 1,000+ wpm with full understanding isn't supported. [2][12][15]</td>
 </tr>
 </tbody>
 </table></div>
@@ -141,16 +141,16 @@
 <div class="btnrow"><a class="btn" href="evidence.html">Full evidence</a><a class="btn" href="review-capiomind-pace.html">Reel review</a></div>
 </section>
 
-<section><h2 class="section-title">Explore</h2><div class="tiles"><a class="tile" href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><strong>Baseline test</strong><span>Time the passage, answer 5 questions, get WPM and comprehension.</span></a><a class="tile" href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg><strong>Evidence</strong><span>Norms, the 2016 Rayner review, the inner voice, RSVP.</span></a><a class="tile" href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><strong>30-day plan</strong><span>About 10–15 minutes a day, on your phone.</span></a><a class="tile" href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="m7 15 4-5 3 3 5-7"/></svg><strong>Progress</strong><span>Your saved results, stored on this device.</span></a><a class="tile" href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9 4.5 3-4.5 3z"/></svg><strong>Videos and creators</strong><span>38 entries, each with an evidence rating.</span></a><a class="tile" href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><strong>Apps and tools</strong><span>PACE, Spritz, Anki and more, with prices and verdicts.</span></a><a class="tile" href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><strong>Expansion map</strong><span>Where Tempo can grow next.</span></a><a class="tile" href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"/></svg><strong>Social</strong><span>X, Reddit, Instagram, TikTok and YouTube.</span></a><a class="tile" href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><strong>Repos</strong><span>Open-source readers, tests and Anki tools.</span></a></div></section>
+<section><h2 class="section-title">Explore</h2><div class="tiles"><a class="tile" href="drills.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M9.5 2.5h5"></path></svg><strong>Baseline test</strong><span>Time the passage, answer 5 questions, get WPM and comprehension.</span></a><a class="tile" href="evidence.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"></path></svg><strong>Evidence</strong><span>Norms, the 2016 Rayner review, the inner voice, RSVP.</span></a><a class="tile" href="plan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><strong>30-day plan</strong><span>About 10–15 minutes a day, on your phone.</span></a><a class="tile" href="progress.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"></path><path d="M4 20h16"></path><path d="m7 15 4-5 3 3 5-7"></path></svg><strong>Progress</strong><span>Your saved results, stored on this device.</span></a><a class="tile" href="videos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m10.5 9 4.5 3-4.5 3z"></path></svg><strong>Videos and creators</strong><span>38 entries, each with an evidence rating.</span></a><a class="tile" href="apps.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"></rect><rect x="13" y="4" width="7" height="7" rx="2"></rect><rect x="4" y="13" width="7" height="7" rx="2"></rect><rect x="13" y="13" width="7" height="7" rx="2"></rect></svg><strong>Apps and tools</strong><span>PACE, Spritz, Anki and more, with prices and verdicts.</span></a><a class="tile" href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"></path><path d="M9 4v14M15 6v14"></path></svg><strong>Expansion map</strong><span>Where Tempo can grow next.</span></a><a class="tile" href="social.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4h-.5"></path></svg><strong>Social</strong><span>X, Reddit, Instagram, TikTok and YouTube.</span></a><a class="tile" href="repos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"></path></svg><strong>Repos</strong><span>Open-source readers, tests and Anki tools.</span></a></div></section>
 
 <section class="card"><h2 id="how-to-use-tempo">How to use Tempo</h2>
 <ul>
-<li><strong>&quot;Test my reading speed&quot;</strong>: Tempo walks you through the protocol in <a href="drills.html"><code>drills.md</code></a> and logs wpm <strong>and</strong> comprehension.</li>
-<li><strong>&quot;Is this video true?&quot;</strong>: send a reel, TikTok or YouTube link. Tempo finds the claims and rates them against <code>evidence.md</code>, in the style of <a href="videos.html"><code>videos-and-creators.md</code></a>.</li>
-<li><strong>&quot;Which app should I use?&quot;</strong>: see <a href="apps.html"><code>apps-and-tools.md</code></a>.</li>
-<li><strong>&quot;Start my 30 days&quot;</strong>: follow <a href="plan.html"><code>plan.md</code></a>.</li>
-<li><strong>&quot;Expand into…&quot;</strong>: pick a neighbouring topic from <a href="map.html"><code>expansion-map.md</code></a>.</li>
-<li><strong>&quot;What's new on social?&quot;</strong>: see <a href="social.html"><code>social.md</code></a>, then add new finds with ratings.</li>
+<li><strong>"Test my reading speed"</strong>: Tempo walks you through the protocol in <a href="drills.html"><code>drills.md</code></a> and logs wpm <strong>and</strong> comprehension.</li>
+<li><strong>"Is this video true?"</strong>: send a reel, TikTok or YouTube link. Tempo finds the claims and rates them against <code>evidence.md</code>, in the style of <a href="videos.html"><code>videos-and-creators.md</code></a>.</li>
+<li><strong>"Which app should I use?"</strong>: see <a href="apps.html"><code>apps-and-tools.md</code></a>.</li>
+<li><strong>"Start my 30 days"</strong>: follow <a href="plan.html"><code>plan.md</code></a>.</li>
+<li><strong>"Expand into…"</strong>: pick a neighbouring topic from <a href="map.html"><code>expansion-map.md</code></a>.</li>
+<li><strong>"What's new on social?"</strong>: see <a href="social.html"><code>social.md</code></a>, then add new finds with ratings.</li>
 </ul>
 
 </section>
@@ -167,44 +167,44 @@ Built for Cyrus · 16 Dec 2026.</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="evidence.html"><code>evidence.md</code></a></td>
-<td>What the science says, in plain English: norms, the 2016 Rayner review, subvocalization, eye movements, RSVP apps, the trade-off, what really helps, Woody Allen, championship claims, and a verdict on each reel claim.</td>
+<td data-label="File"><a href="evidence.html"><code>evidence.md</code></a></td>
+<td data-label="What it is">What the science says, in plain English: norms, the 2016 Rayner review, subvocalization, eye movements, RSVP apps, the trade-off, what really helps, Woody Allen, championship claims, and a verdict on each reel claim.</td>
 </tr>
 <tr>
-<td><a href="videos.html"><code>videos-and-creators.md</code></a></td>
-<td>38 videos and creators across Instagram, TikTok and YouTube, including the capiomind reel. Each has a URL, summary, claim and evidence rating, plus honest takes on Jim Kwik, Tim Ferriss, Justin Sung, Ali Abdaal and Scott Young.</td>
+<td data-label="File"><a href="videos.html"><code>videos-and-creators.md</code></a></td>
+<td data-label="What it is">38 videos and creators across Instagram, TikTok and YouTube, including the capiomind reel. Each has a URL, summary, claim and evidence rating, plus honest takes on Jim Kwik, Tim Ferriss, Justin Sung, Ali Abdaal and Scott Young.</td>
 </tr>
 <tr>
-<td><a href="apps.html"><code>apps-and-tools.md</code></a></td>
-<td>Speed-reading apps (PACE, Spreeder, Spritz, Outread, Iris, Speechify, Bionic, BeeLine and others), memory apps (Anki, Readwise, SuperMemo, Quizlet) and free tests, with prices and verdicts.</td>
+<td data-label="File"><a href="apps.html"><code>apps-and-tools.md</code></a></td>
+<td data-label="What it is">Speed-reading apps (PACE, Spreeder, Spritz, Outread, Iris, Speechify, Bionic, BeeLine and others), memory apps (Anki, Readwise, SuperMemo, Quizlet) and free tests, with prices and verdicts.</td>
 </tr>
 <tr>
-<td><a href="map.html"><code>expansion-map.md</code></a></td>
-<td>Neighbouring topics Tempo can grow into, each with why it matters and links to Signal, Bedrock and Soma.</td>
+<td data-label="File"><a href="map.html"><code>expansion-map.md</code></a></td>
+<td data-label="What it is">Neighbouring topics Tempo can grow into, each with why it matters and links to Signal, Bedrock and Soma.</td>
 </tr>
 <tr>
-<td><a href="assets/expansion-map.png"><code>expansion-map.png</code></a> / <a href="assets/expansion-map.mmd"><code>expansion-map.mmd</code></a></td>
-<td>The map as a diagram, rendered with mermaid-cli.</td>
+<td data-label="File"><a href="assets/expansion-map.png"><code>expansion-map.png</code></a> / <a href="assets/expansion-map.mmd"><code>expansion-map.mmd</code></a></td>
+<td data-label="What it is">The map as a diagram, rendered with mermaid-cli.</td>
 </tr>
 <tr>
-<td><a href="drills.html"><code>drills.md</code></a></td>
-<td>Reading-speed test protocol (wpm + comprehension), 12 phone-friendly drills, and a tracking log.</td>
+<td data-label="File"><a href="drills.html"><code>drills.md</code></a></td>
+<td data-label="What it is">Reading-speed test protocol (wpm + comprehension), 12 phone-friendly drills, and a tracking log.</td>
 </tr>
 <tr>
-<td><a href="plan.html"><code>plan.md</code></a></td>
-<td>30-day plan, about 10–15 minutes a day.</td>
+<td data-label="File"><a href="plan.html"><code>plan.md</code></a></td>
+<td data-label="What it is">30-day plan, about 10–15 minutes a day.</td>
 </tr>
 <tr>
-<td><a href="social.html"><code>social.md</code></a></td>
-<td>What people say on X, Reddit, Instagram, TikTok and YouTube, with links.</td>
+<td data-label="File"><a href="social.html"><code>social.md</code></a></td>
+<td data-label="What it is">What people say on X, Reddit, Instagram, TikTok and YouTube, with links.</td>
 </tr>
 <tr>
-<td><a href="repos.html"><code>repos.md</code></a></td>
-<td>Open-source GitHub repos: RSVP readers, reading tests, Anki and spaced repetition, memory tools, eye-tracking research code.</td>
+<td data-label="File"><a href="repos.html"><code>repos.md</code></a></td>
+<td data-label="What it is">Open-source GitHub repos: RSVP readers, reading tests, Anki and spaced repetition, memory tools, eye-tracking research code.</td>
 </tr>
 <tr>
-<td><code>reviews/capiomind-pace.md</code>, <code>research/speed-reading-evidence.md</code>, <code>drills/baseline-test.md</code>, <code>progress/log.md</code></td>
-<td>Written separately on 16 Dec. They overlap with <code>evidence.md</code> and <code>drills.md</code>. The baseline test comes with a 422-word passage and questions, and the log is ready to fill in. Nothing there was changed.</td>
+<td data-label="File"><code>reviews/capiomind-pace.md</code>, <code>research/speed-reading-evidence.md</code>, <code>drills/baseline-test.md</code>, <code>progress/log.md</code></td>
+<td data-label="What it is">Written separately on 16 Dec. They overlap with <code>evidence.md</code> and <code>drills.md</code>. The baseline test comes with a 422-word passage and questions, and the log is ready to fill in. Nothing there was changed.</td>
 </tr>
 </tbody>
 </table></div>
@@ -224,11 +224,11 @@ Built for Cyrus · 16 Dec 2026.</p>
 
 <blockquote class="say added"><p class="say-title"><strong>Say it better</strong></p>
 <p><strong>Quick version:</strong> the reel says i read slow</p>
-<p><strong>Clearer version:</strong> The reel gets the 200–300 wpm average right, but 500–1,000+ wpm with full understanding isn&#x27;t supported.</p>
-<p><strong>Why:</strong> Clean contrast. Say what&#x27;s right first, then what&#x27;s wrong.</p></blockquote>
+<p><strong>Clearer version:</strong> The reel gets the 200–300 wpm average right, but 500–1,000+ wpm with full understanding isn't supported.</p>
+<p><strong>Why:</strong> Clean contrast. Say what's right first, then what's wrong.</p></blockquote>
 <section class="card words"><h2 id="words-to-own">Words to own</h2><ul>
 <li><strong>Verdict:</strong> a judgement on whether a claim holds up. <em>Say it:</em> "My verdict on that reel: half right."</li>
-<li><strong>Evidence rating:</strong> how strong a source is: High, Medium or Low. <em>Say it:</em> "That&#x27;s a Low-rated source, it&#x27;s just a social post."</li>
+<li><strong>Evidence rating:</strong> how strong a source is: High, Medium or Low. <em>Say it:</em> "That's a Low-rated source, it's just a social post."</li>
 <li><strong>Baseline:</strong> your starting score. <em>Say it:</em> "I want my baseline before I change anything."</li>
 </ul></section>
 <p class="srcnote">Source: <a href="content/README.md">README.md</a> · <a href="content/evidence.md">evidence.md</a></p>
@@ -236,7 +236,6 @@ Built for Cyrus · 16 Dec 2026.</p>
 </div></details>
 </main>
 <footer class="foot"><p>Tempo · speed and comprehension, always together. Source files are in <a href="sources.html">content/</a> as Markdown copies.</p></footer>
-<script src="store.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>
